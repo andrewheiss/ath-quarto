@@ -23,9 +23,31 @@
                 <% if (course.role) { %>
                 | <span class="course-role"><%= course.role %></span>
                 <% } %>
+                <% if (course.formerly) { %>
+                | <span class="course-formerly">Formerly <em><%= course.formerly %></em></span>
+                <% } %>
             </p>
             <p class="course-description"><%= course.description %></p>
 
+            <% if (course.years) { %>
+            <div class="course-years">
+                <% for (const year of course.years) { %>
+                <div class="course-year">
+                    <span class="year-label"><%= year.ay %>:</span>
+                    <ul class="course-semesters">
+                        <% for (const semester of year.semesters) { %>
+                        <li<% if (!semester.url) { %> class="no-link"<% } %>>
+                            <% if (semester.url) { %><a href="<%= semester.url %>"<% if (semester.online) { %> title="Asynchronous online"<% } %>><% } %>
+                            <% if (semester.online) { %><i class="fa-solid fa-laptop"></i><% } else { %><i class="fa-solid fa-building-columns"></i><% } %>
+                            <%= semester.name %>
+                            <% if (semester.url) { %></a><% } %>
+                        </li>
+                        <% } %>
+                    </ul>
+                </div>
+                <% } %>
+            </div>
+            <% } else { %>
             <ul class="course-semesters">
                 <% for (const semester of course.semester) { %>
                 <% if (semester.url) { %>
@@ -35,6 +57,7 @@
                 <% } %>
                 <% } %>
             </ul>
+            <% } %>
         </div>
     </div>
     <% } %>

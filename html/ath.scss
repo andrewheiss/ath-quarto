@@ -582,20 +582,38 @@ p code.sourceCode, li code.sourceCode, td code.sourceCode {
             li {
                 display: inline-block;
                 white-space: nowrap;
-                background-color: $orange;
-                margin: 0 0.2em 0.4em 0;
-                padding: 0.2em 0.4em;
                 font-size: 0.85em;
-                border-radius: 0.25rem;
 
                 &.no-link {
-                    background-color: $white;
-                    border: 1px solid $black;
+                    color: $gray-700;
                 }
+            }
+        }
 
-                a {
-                    color: $white;
-                }
+        .course-years {
+            display: flex;
+            flex-wrap: wrap;
+            column-gap: 1.75em;
+            row-gap: 0.4em;
+            padding: 0.5em 0.75em;
+            background-color: shift-color($orange, -90%);
+        }
+
+        .course-year {
+            display: flex;
+            align-items: baseline;
+            column-gap: 0.4em;
+
+            .year-label {
+                font-weight: 500;
+                font-size: 0.85em;
+                color: $gray-700;
+                white-space: nowrap;
+            }
+
+            ul.course-semesters {
+                display: flex;
+                column-gap: 0.75em;
             }
         }
     }

@@ -1,0 +1,54 @@
+- title: Economy, Society, and Public Policy
+  university: Brigham Young University
+  number: MPA 612
+  formerly: Economic Decision Making for Managers
+  url: https://econw19.classes.andrewheiss.com/
+  logo: logos/econw19.png
+  years:
+  - ay: 2018–19
+    semesters:
+    - name: Winter 2019
+      url: https://econw19.classes.andrewheiss.com/
+    - name: Winter 2019 (executive MPA)
+      url: https://empa-econw19.classes.andrewheiss.com/
+  - ay: 2017–18
+    semesters:
+    - name: Winter 2018
+      url: https://econw18.classes.andrewheiss.com/
+
+- title: Data Science and Statistics for Public Management
+  university: Brigham Young University
+  number: MPA 630
+  url: https://statsf18.classes.andrewheiss.com/
+  logo: logos/statsf18.png
+  years:
+  - ay: 2018–19
+    semesters:
+    - name: Fall 2018
+      url: https://statsf18.classes.andrewheiss.com/
+
+- title: Data Visualization
+  university: Brigham Young University
+  number: MPA 635
+  url: https://datavizf18.classes.andrewheiss.com/
+  logo: logos/datavizf18.png
+  years:
+  - ay: 2018–19
+    semesters:
+    - name: Fall 2018
+      url: https://datavizf18.classes.andrewheiss.com/
+  - ay: 2017–18
+    semesters:
+    - name: Fall 2017
+      url: https://datavizf17.classes.andrewheiss.com/
+
+- title: Telling Stories with Data
+  university: Brigham Young University
+  number: Bus M 491R
+  url: https://storiesf17.classes.andrewheiss.com/
+  logo: logos/storiesf17.png
+  years:
+  - ay: 2017–18
+    semesters:
+    - name: Fall 2017
+      url: https://storiesf17.classes.andrewheiss.com/

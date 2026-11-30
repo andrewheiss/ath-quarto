@@ -1,0 +1,195 @@
+- title: Data Visualization with R
+  description: "Use R, ggplot2, and the principles of graphic design to create beautiful and truthful visualizations of data"
+  university: Georgia State University
+  number: PMAP 8551/4551
+  url: https://datavizsp26.classes.andrewheiss.com/
+  logo: logos/datavizm20.png
+  years:
+  - ay: 2025–26
+    semesters:
+    - name: Fall 2025
+      url: https://datavizf25.classes.andrewheiss.com/
+      online: true
+    - name: Spring 2026
+      url: https://datavizsp26.classes.andrewheiss.com/
+      online: true
+    - name: Summer 2026
+      url: https://datavizs26.classes.andrewheiss.com/
+      online: true
+  - ay: 2024–25
+    semesters:
+    - name: Fall 2024
+      url: https://datavizf24.classes.andrewheiss.com/
+      online: true
+    - name: Spring 2025
+      url: https://datavizsp25.classes.andrewheiss.com/
+      online: true
+    - name: Summer 2025
+      url: https://datavizs25.classes.andrewheiss.com/
+      online: true
+  - ay: 2023–24
+    semesters:
+    - name: Fall 2023
+      url: https://datavizf23.classes.andrewheiss.com/
+      online: true
+    - name: Summer 2024
+      url: https://datavizs24.classes.andrewheiss.com/
+      online: true
+  - ay: 2022–23
+    semesters:
+    - name: Summer 2023
+      url: https://datavizs23.classes.andrewheiss.com/
+      online: true
+  - ay: 2021–22
+    semesters:
+    - name: Summer 2022
+      url: https://datavizs22.classes.andrewheiss.com/
+      online: true
+  - ay: 2020–21
+    semesters:
+    - name: Summer 2021
+      url: https://datavizs21.classes.andrewheiss.com/
+      online: true
+  - ay: 2019–20
+    semesters:
+    - name: May 2020
+      url: https://datavizm20.classes.andrewheiss.com/
+      online: true
+
+- title: Program Evaluation for Public Service
+  description: "Combine research design, causal inference, and econometric tools to measure the effects of social programs"
+  university: Georgia State University
+  number: PMAP 8521
+  url: https://evalsp26.classes.andrewheiss.com/
+  logo: logos/evalsp20.png
+  years:
+  - ay: 2025–26
+    semesters:
+    - name: Spring 2026
+      url: https://evalsp26.classes.andrewheiss.com/
+  - ay: 2024–25
+    semesters:
+    - name: Spring 2025
+      url: https://evalsp25.classes.andrewheiss.com/
+  - ay: 2023–24
+    semesters:
+    - name: Spring 2024
+      url: https://evalsp24.classes.andrewheiss.com/
+  - ay: 2022–23
+    semesters:
+    - name: Fall 2022
+      url: https://evalf22.classes.andrewheiss.com/
+    - name: Spring 2023
+      url: https://evalsp23.classes.andrewheiss.com/
+  - ay: 2021–22
+    semesters:
+    - name: Fall 2021
+      url: https://evalf21.classes.andrewheiss.com/
+    - name: Spring 2022
+      url: https://evalsp22.classes.andrewheiss.com/
+  - ay: 2020–21
+    semesters:
+    - name: Fall 2020
+      url: https://evalf20.classes.andrewheiss.com/
+      online: true
+    - name: Spring 2021
+      url: https://evalsp21.classes.andrewheiss.com/
+      online: true
+  - ay: 2019–20
+    semesters:
+    - name: Fall 2019
+      url: https://evalf19.classes.andrewheiss.com/
+    - name: Spring 2020
+      url: https://evalsp20.classes.andrewheiss.com/
+
+- title: Governance around the world
+  description: "Explore how the public and nonprofit sectors work around the world and learn how political institutions shape government and civil society"
+  university: Georgia State University
+  number: PMAP 8441/4441
+  formerly: Comparative Public Administration
+  url: https://governancef25.classes.andrewheiss.com/
+  logo: logos/compasp23.png
+  years:
+  - ay: 2025–26
+    semesters:
+    - name: Fall 2025
+      url: https://governancef25.classes.andrewheiss.com/
+  - ay: 2024–25
+    semesters:
+    - name: Fall 2024
+      url: https://compaf24.classes.andrewheiss.com/
+  - ay: 2022–23
+    semesters:
+    - name: Spring 2023
+      url: https://compasp23.classes.andrewheiss.com/
+
+- title: Microeconomics for Public Policy
+  description: "Learn how to understand, speak, and do economics in the public sector"
+  university: Georgia State University
+  number: PMAP 8141
+  url: https://econs24.classes.andrewheiss.com/
+  logo: logos/econw19.png
+  years:
+  - ay: 2023–24
+    semesters:
+    - name: Summer 2024
+      url: https://econs24.classes.andrewheiss.com/
+      online: true
+  - ay: 2022–23
+    semesters:
+    - name: Summer 2023
+      url: https://econs23.classes.andrewheiss.com/
+      online: true
+  - ay: 2021–22
+    semesters:
+    - name: Summer 2022
+      url: https://econs22.classes.andrewheiss.com/
+      online: true
+  - ay: 2020–21
+    semesters:
+    - name: Fall 2020
+      url: https://econf20.classes.andrewheiss.com/
+      online: true
+    - name: Spring 2021
+      url: https://econsp21.classes.andrewheiss.com/
+      online: true
+    - name: Summer 2021
+      url: https://econs21.classes.andrewheiss.com/
+      online: true
+  - ay: 2019–20
+    semesters:
+    - name: Fall 2019
+      url: https://econf19.classes.andrewheiss.com/
+    - name: Summer 2020
+      url: https://econs20.classes.andrewheiss.com/
+      online: true
+
+- title: Bayesian Statistics Readings
+  description: "Independent readings course on Bayesian statistics with R and Stan"
+  university: Georgia State University
+  number: PMAP 8911
+  url: https://bayesf22.classes.andrewheiss.com/
+  logo: logos/bayesf22.png
+  years:
+  - ay: 2022–23
+    semesters:
+    - name: Fall 2022
+      url: https://bayesf22.classes.andrewheiss.com/
+    - name: Spring 2023
+      url: https://bayessp23.classes.andrewheiss.com/
+
+- title: Introduction to Nonprofits
+  description: "Discover what nonprofit organizations are, how they work, and how they can improve communities (and the world!)"
+  university: Georgia State University
+  number: PMAP 3210
+  url: https://nonprofitsp22.classes.andrewheiss.com/
+  logo: logos/nonprofitsp22.png
+  years:
+  - ay: 2022–23
+    semesters:
+    - name: Fall 2022
+      url: https://nonprofitf22.classes.andrewheiss.com/
+  - ay: 2021–22
+    semesters:
+    - name: Spring 2022
+      url: https://nonprofitsp22.classes.andrewheiss.com/
