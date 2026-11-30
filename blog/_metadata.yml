@@ -34,6 +34,12 @@ execute:
   message: true
   warning: true
 
+# Add a "Reuse" section to the appendix with the license
+license: "CC BY"
+
+# Add citation_* <meta> tags for Google Scholar
+google-scholar: true
+
 # Default author
 author:
   - name: Andrew Heiss
