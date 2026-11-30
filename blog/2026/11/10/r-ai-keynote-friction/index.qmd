@@ -20,7 +20,7 @@ open-graph:
 categories:
   - ai
   - llms
-  - rstats
+  - r
   - friction
   - humanity
 
