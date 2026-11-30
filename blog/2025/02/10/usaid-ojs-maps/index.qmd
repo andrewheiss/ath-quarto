@@ -20,7 +20,7 @@ format:
   html:
     shift-heading-level-by: 1
     toc-depth: 4
-    highlight-style: arrow
+    syntax-highlighting: arrow
 
     include-in-header:
       - text: |

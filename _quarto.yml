@@ -134,4 +134,4 @@ format:
     fig-cap-location: margin
     reference-location: margin
     footnotes-hover: true
-    highlight-style: monokai
+    syntax-highlighting: monokai
