@@ -7,18 +7,11 @@ title-block-banner: "#771C6D"
 toc: true
 toc-location: left
 toc-title: "Areas to consider"
-engine: knitr
-freeze: false
 bibliography: llms.json
 csl: chicago-notes-bibliography.csl
 link-citations: false
+body-classes: hide-desc
 ---
-
-```{css, echo=FALSE}
-#title-block-header .description {
-    display: none;
-}
-```
 
 ::: {.fs-3}
 Everything on this website, in my research, and in my courses is written by me, personally—not by an AI. 

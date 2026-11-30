@@ -85,15 +85,8 @@ date-format: "MMMM D, YYYY"
 code-tools: false
 comments: false
 include-after-body: ../html/listing-filter.html
-engine: knitr
-freeze: false
+body-classes: hide-desc
 ---
-
-```{css, echo=FALSE}
-#title-block-header .description {
-    display: none;
-}
-```
 
 ## 2026
 
