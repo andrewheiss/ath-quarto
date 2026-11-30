@@ -4,10 +4,6 @@ date: 2025-02-10
 description: "Manipulate geographic data, change projections, get live data from a database, and make interactive plots with Observable JS"
 
 image: img/final-plot.png
-twitter-card: 
-    image: "img/final-plot.png"
-open-graph: 
-    image: "img/final-plot.png"
 
 categories:
   - ojs

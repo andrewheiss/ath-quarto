@@ -3,10 +3,6 @@ title: "Manually generate predicted values for logistic regression with matrix m
 date: 2023-08-15
 description: "This is like basic stats stuff, but I can never remember how to do it—here's how to use matrix multiplication to replicate the results of `predict()`"
 image: social-image.png
-twitter-card:
-  image: "social-image.png"
-open-graph:
-  image: "social-image.png"
 categories:
   - r
   - statistics

@@ -12,10 +12,6 @@ abstract: |
   AI can eliminate all kinds of friction, producing output that looks polished and convincing whether it’s grounded in human understanding or hollow underneath. How can we tell what friction is worth keeping? This talk explores the difference between friction that gets in our way and friction that makes us who we are, and what keeps us human when our work becomes effortless.
 
 image: "img/andrew-heiss-keynote.png"
-twitter-card:
-  image: "img/andrew-heiss-keynote.png"
-open-graph:
-  image: "img/andrew-heiss-keynote.png"
 
 categories:
   - ai

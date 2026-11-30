@@ -4,10 +4,6 @@ date: 2025-07-03
 description: "Positron is great for code, but macOS has better programs specifically for writing with Markdown. Quickly open a Quarto file in an external program with tasks."
 
 image: img/quarto-typora-side-by-side.png
-twitter-card: 
-    image: "img/quarto-typora-side-by-side.png"
-open-graph: 
-    image: "img/quarto-typora-side-by-side.png"
 
 categories:
   - positron

@@ -4,10 +4,6 @@ date: 2025-02-19
 description: "Land isn't unemployed—people are. Here's how to use R, {ggplot2}, {sf}, and {patchwork} to create a histogram legend in a choropleth map to better see the distribution of values."
 
 image: index_files/figure-html/plot-histogram-legend-1.png
-twitter-card: 
-    image: "index_files/figure-html/plot-histogram-legend-1.png"
-open-graph: 
-    image: "index_files/figure-html/plot-histogram-legend-1.png"
 
 categories:
   - r

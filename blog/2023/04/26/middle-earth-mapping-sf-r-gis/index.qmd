@@ -3,10 +3,6 @@ title: "Making Middle Earth maps with R"
 date: 2023-04-26
 description: "Explore Tolkien's Middle Earth with R-based GIS tools, including {ggplot2} and {sf}"
 image: index_files/figure-html/shire-zoomed-in-fancy-1.png
-twitter-card: 
-    image: "index_files/figure-html/shire-zoomed-in-fancy-1.png"
-open-graph: 
-    image: "index_files/figure-html/shire-zoomed-in-fancy-1.png"
 categories:
   - r
   - tidyverse

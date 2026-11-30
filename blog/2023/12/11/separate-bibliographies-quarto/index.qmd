@@ -3,10 +3,6 @@ title: "How to create separate bibliographies in a Quarto document"
 date: 2023-12-11
 description: "Use multibib and Quarto to create separate bibliographies for a document and an appendix"
 image: "img/card.png"
-twitter-card:
-  image: "img/card.png"
-open-graph:
-  image: "img/card.png"
 categories:
   - quarto
   - pandoc

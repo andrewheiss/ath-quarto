@@ -4,10 +4,6 @@ date: 2025-07-22
 description: "Add a Quick Action workflow so that you can right click on a folder in Finder to open it in Positron."
 
 image: img/open-folder-in-positron.png
-twitter-card: 
-    image: "img/open-folder-in-positron.png"
-open-graph: 
-    image: "img/open-folder-in-positron.png"
 
 resources: 
   - open-in-positron.zip

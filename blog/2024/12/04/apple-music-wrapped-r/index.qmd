@@ -3,10 +3,6 @@ title: "Apple Music Wrapped with R"
 date: 2024-12-04
 description: "Use R to parse Apple Music XML files and create your own Spotify Wrapped-like stats"
 image: "img/social-image.png"
-twitter-card:
-  image: "img/social-image.png"
-open-graph:
-  image: "img/social-image.png"
 categories:
   - r
   - tidyverse

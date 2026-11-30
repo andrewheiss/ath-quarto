@@ -3,10 +3,6 @@ title: "DIY API with Make and {plumber}"
 date: 2024-01-12
 description: "Use Make and {plumber} to create your own API and show live data in Quarto with R and Observable JS"
 image: "img/card.png"
-twitter-card:
-  image: "img/card.png"
-open-graph:
-  image: "img/card.png"
 categories:
   - r
   - tidyverse

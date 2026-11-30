@@ -3,10 +3,6 @@ title: "Guide to understanding the intuition behind the Dirichlet distribution"
 date: 2023-09-18
 description: "Learn about the Dirichlet distribution and explore how it's just a fancier version of the Beta distribution"
 image: "index_files/figure-html/plot-3-7-2-betas-1.png"
-twitter-card:
-  image: "index_files/figure-html/plot-3-7-2-betas-1.png"
-open-graph:
-  image: "index_files/figure-html/plot-3-7-2-betas-1.png"
 categories:
   - r
   - statistics

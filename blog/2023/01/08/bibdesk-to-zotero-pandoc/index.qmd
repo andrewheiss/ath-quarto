@@ -3,10 +3,6 @@ title: "How to migrate from BibDesk to Zotero for pandoc-based writing"
 date: 2023-01-08
 description: "Tips, tricks, and rationale for converting from a single big BibTeX file to a Zotero database"
 image: img/zotero-final.png
-twitter-card: 
-    image: "img/zotero-final.png"
-open-graph: 
-    image: "img/zotero-final.png"
 categories:
   - writing
   - markdown

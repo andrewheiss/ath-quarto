@@ -4,10 +4,6 @@ date: 2023-08-12
 date-modified: 2024-09-24
 description: "Learn how to use R, {brms}, {marginaleffects}, and {tidybayes} to analyze discrete choice conjoint data with fully specified hierarchical multilevel multinomial models"
 image: index_files/figure-html/plot-amces-minivans-carpool-1.png
-twitter-card:
-  image: "index_files/figure-html/plot-amces-minivans-carpool-1.png"
-open-graph:
-  image: "index_files/figure-html/plot-amces-minivans-carpool-1.png"
 categories:
   - r
   - tidyverse

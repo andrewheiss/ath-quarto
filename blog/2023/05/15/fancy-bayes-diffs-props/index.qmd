@@ -3,10 +3,6 @@ title: "A guide to Bayesian proportion tests with R and {brms}"
 date: 2023-05-15
 description: "Use R, Stan, and {brms} to calculate differences between categorical proportions in a principled Bayesian way"
 image: index_files/figure-html/q2-plot-final-1.png
-twitter-card: 
-    image: "index_files/figure-html/q2-plot-final-1.png"
-open-graph: 
-    image: "index_files/figure-html/q2-plot-final-1.png"
 categories:
   - r
   - tidyverse

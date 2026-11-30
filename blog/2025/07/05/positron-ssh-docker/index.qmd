@@ -4,10 +4,6 @@ date: 2025-07-05
 description: "Running R in Docker containers is great for reproducible projects, but writing and running code in the container can be a hassle. Use Positron to SSH into local Docker containers instead!"
 
 image: img/positron-remote-session.png
-twitter-card: 
-    image: "img/positron-remote-session.png"
-open-graph: 
-    image: "img/positron-remote-session.png"
 
 categories:
   - positron

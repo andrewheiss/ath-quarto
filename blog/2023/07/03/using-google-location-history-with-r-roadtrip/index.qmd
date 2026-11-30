@@ -3,10 +3,6 @@ title: "Road trip analysis! How to use and play with Google Location History in 
 date: 2023-07-03
 description: "Learn how to use R to load and clean and play with all the location history data Google keeps about you and look at some neat plots and tables about our 5,000-mile summer road trip along the way"
 image: index_files/figure-html/fig-map-with-dates-1.png
-twitter-card:
-  image: "index_files/figure-html/fig-map-with-dates-1.png"
-open-graph:
-  image: "index_files/figure-html/fig-map-with-dates-1.png"
 categories:
   - r
   - tidyverse

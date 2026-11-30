@@ -4,10 +4,6 @@ date: 2025-07-10
 description: "Positron's Connections Pane makes it really convenient to work with most types of databases—here's how to connect to lighting fast DuckDB files."
 
 image: img/connection-duckdb-nicer-data.png
-twitter-card: 
-    image: "img/connection-duckdb-nicer-data.png"
-open-graph: 
-    image: "img/connection-duckdb-nicer-data.png"
 
 categories:
   - positron

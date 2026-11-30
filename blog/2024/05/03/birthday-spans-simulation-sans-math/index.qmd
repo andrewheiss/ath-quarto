@@ -3,10 +3,6 @@ title: "Calculating birthday probabilities with R instead of math"
 date: 2024-05-03
 description: "Probability math is hard. Use brute force simulation to find the probability that a household has a cluster of birthdays."
 image: "index_files/figure-html/plot-heiss-birthday-cycle-1.png"
-twitter-card:
-  image: "index_files/figure-html/plot-heiss-birthday-cycle-1.png"
-open-graph:
-  image: "index_files/figure-html/plot-heiss-birthday-cycle-1.png"
 categories:
   - r
   - tidyverse

@@ -3,10 +3,6 @@ title: "Fun with Positron"
 date: 2024-07-08
 description: "Combine the best of RStudio and Visual Studio Code in Posit's new Positron IDE"
 image: "img/positron-logo.png"
-twitter-card:
-  image: "img/positron-logo.png"
-open-graph:
-  image: "img/positron-logo.png"
 categories:
   - r
   - python

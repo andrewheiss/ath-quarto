@@ -3,10 +3,6 @@ title: "Calculating the proportion of US state borders that are coastlines"
 date: 2024-05-08
 description: "Measuring coastlines is hard and causes fractal paradoxes, but we can use R and {sf} to try!"
 image: "index_files/figure-html/plot-nc-census-coastal-borders-1.png"
-twitter-card:
-  image: "index_files/figure-html/plot-nc-census-coastal-borders-1.png"
-open-graph:
-  image: "index_files/figure-html/plot-nc-census-coastal-borders-1.png"
 categories:
   - r
   - tidyverse

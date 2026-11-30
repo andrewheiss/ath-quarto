@@ -3,10 +3,6 @@ title: "The ultimate practical guide to conjoint analysis with R"
 date: 2023-07-25
 description: "Learn how to use R, {brms}, and {marginaleffects} to analyze conjoint data and find causal and descriptive quantities of interest, both frequentistly and Bayesianly"
 image: index_files/figure-html/amce-mfx-bayes-plot-excerpt-1.png
-twitter-card:
-  image: "index_files/figure-html/amce-mfx-bayes-plot-excerpt-1.png"
-open-graph:
-  image: "index_files/figure-html/amce-mfx-bayes-plot-excerpt-1.png"
 categories:
   - r
   - tidyverse

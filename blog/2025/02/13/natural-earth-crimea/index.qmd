@@ -4,10 +4,6 @@ date: 2025-02-13
 description: "Natural Earth's de facto on-the-ground policy conflicts with de jure boundaries. Use {sf} and R to relocate parts of country shapes."
 
 image: index_files/figure-html/plot-eastern-europe-50-1.png
-twitter-card: 
-    image: "index_files/figure-html/plot-eastern-europe-50-1.png"
-open-graph: 
-    image: "index_files/figure-html/plot-eastern-europe-50-1.png"
 
 categories:
   - r

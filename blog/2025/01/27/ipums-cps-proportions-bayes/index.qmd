@@ -4,10 +4,6 @@ date: 2025-01-27
 description: "Download CPS demographic data from IPUMS and use R and {brms} to calculate differences between sample and national proportions with Bayesian ROPE-based inference"
 
 image: index_files/figure-html/fig-prop-test-bayes-diffs-1.png
-twitter-card: 
-    image: "index_files/figure-html/fig-prop-test-bayes-diffs-1.png"
-open-graph: 
-    image: "index_files/figure-html/fig-prop-test-bayes-diffs-1.png"
 
 categories:
   - r

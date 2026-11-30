@@ -4,10 +4,6 @@ date: 2026-04-13
 description: "See how one call to set.seed() in R creates an entire predetermined universe of pseudorandom numbers"
 
 image: "img/lava-lamps-thumb.jpg"
-twitter-card:
-  image: "img/lava-lamps-thumb.jpg"
-open-graph:
-  image: "img/lava-lamps-thumb.jpg"
 
 categories:
   - statistics

@@ -4,10 +4,6 @@ date: 2026-01-13
 description: "Links and resources from my time on Posit's Data Science Lab in January 2026"
 
 image: "img/dsl-header.png"
-twitter-card:
-  image: "img/dsl-header.png"
-open-graph:
-  image: "img/dsl-header.png"
 
 categories:
   - positron

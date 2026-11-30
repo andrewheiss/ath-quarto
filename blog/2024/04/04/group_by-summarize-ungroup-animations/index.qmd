@@ -3,10 +3,6 @@ title: "Visualizing {dplyr}'s mutate(), summarize(), group_by(), and ungroup() w
 date: 2024-04-04
 description: "Visually explore how {dplyr}'s more complex core functions work together to wrangle data"
 image: "downloads/PNG/grp-summarize-02@4x.png"
-twitter-card:
-  image: "downloads/PNG/grp-summarize-02@4x.png"
-open-graph:
-  image: "downloads/PNG/grp-summarize-02@4x.png"
 categories:
   - r
   - tidyverse
