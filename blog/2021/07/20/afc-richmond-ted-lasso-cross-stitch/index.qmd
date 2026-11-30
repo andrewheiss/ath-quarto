@@ -2,7 +2,7 @@
 title: "AFC Richmond / Ted Lasso cross stitch pattern"
 date: 2021-07-20
 description: "Make your own Ted Lasso AFC Richmond crest cross stitch with a free pattern and an Illustrator template"
-imageasdf: card-image.jpg
+image: card-image.jpg
 categories: 
   - art
   - cross stitch
