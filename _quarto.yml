@@ -31,6 +31,7 @@ csl: files/bib/chicago-author-date.csl
 # Metadata stuff
 pagetitle: "{{< meta title >}}"
 author-meta: "Andrew Heiss"
+canonical-url: true
 
 website:
   title: "Andrew Heiss"
