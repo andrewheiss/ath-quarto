@@ -6,6 +6,7 @@ published-title: Last updated
 title-block-banner: "#771C6D"
 toc: false
 body-classes: hide-desc
+author-meta: "Andrew Heiss"
 ---
 
 As of November 30, 2026, I'm spending all my time on these things:

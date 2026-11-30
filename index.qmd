@@ -9,6 +9,7 @@ format:
   html:
     quarto-template-params:
       banner-header-class: "home"
+author-meta: "Andrew Heiss"
 ---
 
 ::: {.grid}

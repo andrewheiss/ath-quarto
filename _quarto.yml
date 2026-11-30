@@ -30,12 +30,11 @@ csl: files/bib/chicago-author-date.csl
 
 # Metadata stuff
 pagetitle: "{{< meta title >}}"
-author-meta: "Andrew Heiss"
 canonical-url: true
 
 website:
   title: "Andrew Heiss"
-  description: "Andrew Heiss is an assistant professor at Georgia State University, researching international NGOs and teaching data science & economics."
+  description: "Andrew Heiss is an assistant professor at Georgetown University in Qatar, researching international NGOs and teaching data science."
   favicon: "/files/favicon-512.png"
   site-url: "https://www.andrewheiss.com"
   repo-url: "https://github.com/andrewheiss/ath-quarto"
@@ -50,8 +49,6 @@ website:
   twitter-card: 
     image: "/files/profiles/twitter-card-large.png"
     card-style: summary_large_image
-    creator: "@andrewheiss"
-    site: "@andrewheiss"
 
   open-graph: 
     image: "/files/profiles/twitter-card-large.png"

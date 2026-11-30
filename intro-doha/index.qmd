@@ -9,6 +9,7 @@ engine: knitr
 freeze: false
 image: 2026-01-04_family.jpg  
 body-classes: hide-desc
+author-meta: "Andrew Heiss"
 ---
 
 ```{r}

@@ -11,6 +11,7 @@ bibliography: llms.json
 csl: chicago-notes-bibliography.csl
 link-citations: false
 body-classes: hide-desc
+author-meta: "Andrew Heiss"
 ---
 
 ::: {.fs-3}

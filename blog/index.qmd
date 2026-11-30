@@ -86,6 +86,7 @@ code-tools: false
 comments: false
 include-after-body: ../html/listing-filter.html
 body-classes: hide-desc
+author-meta: "Andrew Heiss"
 ---
 
 ## 2026

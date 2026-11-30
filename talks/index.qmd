@@ -55,6 +55,7 @@ toc: true
 toc-location: right
 toc-title: Year
 date-format: "MMMM D, YYYY"
+author-meta: "Andrew Heiss"
 ---
 
 This page contains the source code, links, and slides for various workshops, talks, lectures, and presentations I've given. Research presentations given at conferences are typically stored in their respective repositories on GitHub; one-off workshops and talks can all be found in a [catch-all GitHub repository](https://github.com/andrewheiss/talks).
