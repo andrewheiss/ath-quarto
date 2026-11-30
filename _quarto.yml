@@ -29,7 +29,7 @@ bibliography: files/bib/references.bib
 csl: files/bib/chicago-author-date.csl
 
 # Metadata stuff
-pagetitle: "{{< meta title >}} | Andrew Heiss"
+pagetitle: "{{< meta title >}}"
 author-meta: "Andrew Heiss"
 
 website:
