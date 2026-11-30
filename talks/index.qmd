@@ -62,7 +62,7 @@ This page contains the source code, links, and slides for various workshops, tal
 ::: {.callout-note}
 ### Copyright
 
-Except where noted, all content is © Andrew Heiss and licensed under [Creative Commons](https://creativecommons.org/licenses/by-sa/4.0/).
+Except where noted, all content is © Andrew Heiss and licensed under [Creative Commons CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 :::
 
 ## 2026
