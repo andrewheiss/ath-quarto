@@ -195,11 +195,11 @@ font_opts <- list(dvisvgm.opts = "--font-format=woff")
 ::: {.column-body-outset}
 
 ```{tikz, clustered-structure, engine.opts=font_opts}
-#| echo: false
-#| fig-cap: "Individuals grouped into clusters"
-#| fig-align: center
-#| fig-ext: svg
-#| out-width: 100%
+%| echo: false
+%| fig-cap: "Individuals grouped into clusters"
+%| fig-align: center
+%| fig-ext: svg
+%| out-width: 100%
 \usetikzlibrary{positioning}
 \usetikzlibrary{shapes.geometric}
 \begin{tikzpicture}[{every node/.append style}=draw]
