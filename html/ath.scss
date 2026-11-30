@@ -530,6 +530,33 @@ p code.sourceCode, li code.sourceCode, td code.sourceCode {
     }
 }
 
+// Status bar for category filtering on multi-listing pages (html/listing-filter.html)
+.listing-filter-status {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.4em 1em;
+    margin: 1.5em 0;
+    padding: 0.6em 1em;
+    background-color: $gray-100;
+    border-left: 4px solid $link-color;
+    font-family: $headings-font-family;
+    scroll-margin-top: 5rem;
+
+    &[hidden] {
+        display: none;
+    }
+
+    .listing-filter-count {
+        font-weight: 300;
+        color: $gray-700;
+    }
+
+    .listing-filter-clear {
+        margin-left: auto;
+    }
+}
+
 .teaching {
     .course-entry {
         display: flex;

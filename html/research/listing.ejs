@@ -10,7 +10,7 @@
             <% if(item.categories) { %>
             <div class="project-categories">
                 <% for (const cat of item.categories) { %>
-                    <div class="project-category"><a href="#category=<%= cat %>">
+                    <div class="project-category"><a href="#category=<%= encodeURIComponent(cat) %>" onclick="window.quartoListingCategory('<%= utils.b64encode(cat) %>'); return false;">
                             <%= cat %>
                         </a></div>
                     <% } %>

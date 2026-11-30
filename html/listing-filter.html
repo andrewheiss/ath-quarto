@@ -1,0 +1,98 @@
+<script>
+// Companion to Quarto's category filtering for pages with multiple listings
+// (blog, research). Quarto filters every listing on the page but leaves empty
+// sections behind and has no obvious way to clear the filter. This:
+//
+// - hides any section (and its TOC entry) whose listing has no matching items
+// - shows a status bar with the active category, a count, and a "Show all" button
+window.document.addEventListener("DOMContentLoaded", () => {
+  const listings = window["quarto-listings"];
+  if (!listings) return;
+
+  const firstListing = document.querySelector(".quarto-listing");
+  const anchor = firstListing?.closest("section") ?? firstListing;
+  if (!anchor) return;
+
+  // Status bar, inserted just before the first listing section
+  const bar = document.createElement("div");
+  bar.className = "listing-filter-status";
+  bar.hidden = true;
+  bar.innerHTML = `
+    <span class="listing-filter-label">Filtered to <strong class="listing-filter-category"></strong></span>
+    <span class="listing-filter-count"></span>
+    <button type="button" class="listing-filter-clear btn btn-sm btn-outline-secondary">
+      <i class="bi bi-x-lg"></i> Show all
+    </button>`;
+  anchor.parentNode.insertBefore(bar, anchor);
+
+  bar.querySelector(".listing-filter-clear").addEventListener("click", () => {
+    window.quartoListingCategory(""); // btoa(encodeURIComponent("")) === ""
+    // Drop the leftover "#category=" from the URL
+    history.replaceState(null, "", window.location.pathname + window.location.search);
+    refresh();
+  });
+
+  const currentCategory = () => {
+    const match = window.location.hash.match(/(?:^#|&)category=([^&]*)/);
+    return match ? decodeURIComponent(match[1]) : "";
+  };
+
+  let lastCategory = null;
+
+  const refresh = () => {
+    const category = currentCategory();
+    let total = 0;
+
+    for (const [id, list] of Object.entries(listings)) {
+      const listingEl = document.getElementById(id);
+      const section = listingEl?.closest("section");
+      const count = list.matchingItems.length;
+      total += count;
+
+      if (section) {
+        const empty = category !== "" && count === 0;
+        section.hidden = empty;
+        // Quarto rewrites TOC hrefs to absolute URLs, but keeps the bare
+        // "#id" in data-scroll-target
+        const tocItem = document
+          .querySelector(`#TOC a[data-scroll-target="#${CSS.escape(section.id)}"]`)
+          ?.closest("li");
+        if (tocItem) tocItem.hidden = empty;
+      }
+    }
+
+    bar.hidden = category === "";
+    bar.querySelector(".listing-filter-category").textContent = category;
+    bar.querySelector(".listing-filter-count").textContent =
+      `${total} ${total === 1 ? "item" : "items"}`;
+
+    // When a new category is picked from far down the page, jump back up to
+    // the results instead of leaving the reader in now-empty space
+    if (category !== "" && lastCategory !== null && category !== lastCategory &&
+        bar.getBoundingClientRect().top < 0) {
+      bar.scrollIntoView({ block: "start" });
+    }
+    lastCategory = category;
+  };
+
+  // Quarto filters the list first and updates the URL hash right after, so
+  // wait a tick before reading the hash
+  let scheduled = false;
+  const scheduleRefresh = () => {
+    if (scheduled) return;
+    scheduled = true;
+    setTimeout(() => {
+      scheduled = false;
+      refresh();
+    });
+  };
+
+  for (const list of Object.values(listings)) {
+    list.on("updated", scheduleRefresh);
+  }
+  window.addEventListener("hashchange", scheduleRefresh);
+
+  // Handle a category already in the URL on page load
+  scheduleRefresh();
+});
+</script>

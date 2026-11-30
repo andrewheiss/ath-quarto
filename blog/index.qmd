@@ -84,6 +84,7 @@ toc-location: right
 date-format: "MMMM D, YYYY"
 code-tools: false
 comments: false
+include-after-body: ../html/listing-filter.html
 engine: knitr
 freeze: false
 ---
