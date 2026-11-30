@@ -5,15 +5,8 @@ description: Andrew Heiss is working on a bunch of exciting and groundbreaking p
 published-title: Last updated
 title-block-banner: "#771C6D"
 toc: false
-engine: knitr
-freeze: false
+body-classes: hide-desc
 ---
-
-```{css, echo=FALSE}
-#title-block-header .description {
-    display: none;
-}
-```
 
 As of November 30, 2026, I'm spending all my time on these things:
 

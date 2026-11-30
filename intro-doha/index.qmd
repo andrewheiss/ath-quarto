@@ -8,13 +8,8 @@ toc: false
 engine: knitr
 freeze: false
 image: 2026-01-04_family.jpg  
+body-classes: hide-desc
 ---
-
-```{css, echo=FALSE}
-#title-block-header .description {
-    display: none;
-}
-```
 
 ```{r}
 #| label: setup
