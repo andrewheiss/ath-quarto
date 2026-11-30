@@ -40,7 +40,7 @@ You can download PDF, SVG, and PNG versions of the marginal effects diagrams in 
 - [PDFs, SVGs, and PNGs](http://files.andrewheiss.com/marginal-effects-diagrams/marginal-effects-output.zip)
 - [Illustrator .ai file](http://files.andrewheiss.com/marginal-effects-diagrams/marginal-effects.ai)
 
-Do whatever you want with them! They're licensed under [Creative Commons Attribution-ShareAlike (BY-SA 4.0)](http://creativecommons.org/licenses/by-sa/4.0/).
+Do whatever you want with them! They're licensed under [Creative Commons Attribution (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
 :::
 
 
@@ -1694,7 +1694,7 @@ You can download PDF, SVG, and PNG versions of the marginal effects diagrams in 
 - [PDFs, SVGs, and PNGs](http://files.andrewheiss.com/marginal-effects-diagrams/marginal-effects-output.zip)
 - [Illustrator .ai file](http://files.andrewheiss.com/marginal-effects-diagrams/marginal-effects.ai)
 
-Do whatever you want with them! They're licensed under [Creative Commons Attribution-ShareAlike (BY-SA 4.0)](http://creativecommons.org/licenses/by-sa/4.0/).
+Do whatever you want with them! They're licensed under [Creative Commons Attribution (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
 :::
 
 
