@@ -2,13 +2,12 @@
 title: Create a cheap, disposable supercomputer with R, DigitalOcean, and future
 date: 2018-07-30
 description: Use the future R package to run computationally intensive R commands on a cluster of remote computers
-caategories: 
+categories:
   - r
   - docker
   - tidyverse
   - future
   - digitalocean
-  - docker
 ---
 
 ```{r setup, include=FALSE}

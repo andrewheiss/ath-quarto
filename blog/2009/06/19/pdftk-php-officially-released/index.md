@@ -2,7 +2,7 @@
 title: pdftk-php Officially Released
 date: 2009-06-19
 description: After almost two years, I've officially developed and released pdftk-php--a script that lets you inject form data into a PDF with PHP.
-tags: 
+categories:
   - pdf
   - pdftk
   - pdftk-php

@@ -3,7 +3,7 @@ title: "A guide to modeling outcomes that have lots of zeros with Bayesian hurdl
 date: 2022-05-09
 description: "Create, manipulate, understand, analyze, interpret, and plot Bayesian hurdle regression models (and a custom hurdle Gaussian model!) using R, the tidyverse, emmeans, brms, and Stan"
 image: index_files/figure-html/plot-emmeans-mfx-gdp-1.png
-tags:
+categories:
   - r
   - tidyverse
   - regression

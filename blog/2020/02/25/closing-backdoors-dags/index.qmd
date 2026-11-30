@@ -3,7 +3,7 @@ title: Ways to close backdoors in DAGs
 date: 2020-02-25
 description: Use regression, inverse probability weighting, and matching to close confounding backdoors and find causation in observational data
 image: load-libraries-make-dag-1.png
-tags: 
+categories:
   - r
   - ggplot
   - tidyverse

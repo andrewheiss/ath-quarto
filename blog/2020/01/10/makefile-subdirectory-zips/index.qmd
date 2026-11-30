@@ -3,7 +3,7 @@ title: "Automatically zip up subdirectories with Make"
 date: 2020-01-10
 description: Use a Makefile to automatically zip up all subdirectories in a given folder <em>while also</em> accounting for dependencies
 image: makefile-subdirectory-zips.png
-tags: 
+categories:
   - blogdown
   - r
   - rmarkdown
