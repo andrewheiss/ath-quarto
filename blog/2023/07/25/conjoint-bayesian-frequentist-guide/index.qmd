@@ -15,7 +15,7 @@ toc-depth: 5
 format:
   html:
     fig-cap-location: bottom
-bibliography: references.json
+bibliography: references.bib
 doi: 10.59350/xgwjy-dyj66
 citation: true
 ---
@@ -1428,11 +1428,11 @@ candidate %>%
 This means that we have a natural multilevel structure in our data. Individual candidate selection choices are nested inside respondents:
 
 ```{tikz respondent-conjoint-structure, engine.opts=font_opts}
-#| echo: false
-#| fig-cap: "Multilevel conjoint data structure, with candidate choices $y$ nested in respondents"
-#| fig-align: center
-#| fig-ext: svg
-#| out-width: 100%
+%| echo: false
+%| fig-cap: "Multilevel conjoint data structure, with candidate choices $y$ nested in respondents"
+%| fig-align: center
+%| fig-ext: svg
+%| out-width: 100%
 \usetikzlibrary{positioning}
 \usetikzlibrary{shapes.geometric}
 \begin{tikzpicture}[{every node/.append style}=draw]

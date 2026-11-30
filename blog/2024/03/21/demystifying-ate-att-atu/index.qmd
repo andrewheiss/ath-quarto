@@ -11,7 +11,7 @@ categories:
   - inverse probability weighting
 resources:
   - "mosquito_nets_v2.csv"
-bibliography: references.json
+bibliography: references.bib
 csl: chicago-author-date.csl
 format:
   html: 

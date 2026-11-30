@@ -15,7 +15,7 @@ categories:
 doi: 10.59350/1z4vr-nss70
 citation: true
 
-bibliography: references.json
+bibliography: references.bib
 
 execute:
   echo: false

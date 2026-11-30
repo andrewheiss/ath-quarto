@@ -15,7 +15,7 @@ toc-depth: 4
 format:
   html:
     fig-cap-location: bottom
-bibliography: references.json
+bibliography: references.bib
 resources:
   - "img/parks-rec-ols.mp4"
 doi: 10.59350/2mz75-rrc46
@@ -394,11 +394,11 @@ We can also fit this model in a Bayesian way using {brms}. Stan has a categorica
 The data has a natural hierarchical structure to it, with 8 choices (for alternatives A through H) nested inside each of the 10 subjects.
 
 ```{tikz chocolate-multilevel-structure, engine.opts=font_opts}
-#| echo: false
-#| fig-cap: "Multilevel experimental structure, with candy choices $y_{\\text{A}\\dots\\text{H}}$ nested in subjects"
-#| fig-align: center
-#| fig-ext: svg
-#| out-width: 100%
+%| echo: false
+%| fig-cap: "Multilevel experimental structure, with candy choices $y_{\\text{A}\\dots\\text{H}}$ nested in subjects"
+%| fig-align: center
+%| fig-ext: svg
+%| out-width: 100%
 \usetikzlibrary{positioning}
 \usetikzlibrary{shapes.geometric}
 \begin{tikzpicture}[{every node/.append style}=draw]
@@ -1002,12 +1002,12 @@ model_parameters(model_minivans_mclogit, digits = 4, p_digits = 4)
 We can also fit this multinomial model in a Bayesian way using {brms}. Stan has a categorical family for dealing with mulitnomial/categorical outcomes. But first, we'll look at the nested structure of this data and incorporate that into the model, since we won't be using the weird {mlogit}-style indexed data frame. As with the chocolate experiment, the data has a natural hierarchy in it, with three questions nested inside 15 separate question sets, nested inside each of the 200 respondents.
 
 ```{tikz minivan-multilevel-structure, engine.opts=font_opts}
-#| echo: false
-#| fig-cap: "Multilevel experimental structure, with minivan choices $\\{y_1, y_2, y_3\\}$ nested in sets of questions in respondents"
-#| fig-align: center
-#| fig-ext: svg
-#| column: page
-#| out-width: 100%
+%| echo: false
+%| fig-cap: "Multilevel experimental structure, with minivan choices $\\{y_1, y_2, y_3\\}$ nested in sets of questions in respondents"
+%| fig-align: center
+%| fig-ext: svg
+%| column: page
+%| out-width: 100%
 \usetikzlibrary{positioning}
 \usetikzlibrary{shapes.geometric}
 \begin{tikzpicture}[{every node/.append style}=draw]
@@ -1846,12 +1846,12 @@ In the minivan data, we have data on feature levels (`seat`, `cargo`, `eng`, `pr
 We can visualize where these different columns are measured by returning to the hierarchical model diagram:
 
 ```{tikz minivan-multilevel-structure-annotated, engine.opts=font_opts}
-#| echo: false
-#| fig-cap: "Multilevel experimental structure, with minivan choices $\\{y_1, y_2, y_3\\}$ nested in sets of questions in respondents, w ith variables measured at different levels"
-#| fig-align: center
-#| fig-ext: svg
-#| column: page
-#| out-width: 100%
+%| echo: false
+%| fig-cap: "Multilevel experimental structure, with minivan choices $\\{y_1, y_2, y_3\\}$ nested in sets of questions in respondents, w ith variables measured at different levels"
+%| fig-align: center
+%| fig-ext: svg
+%| column: page
+%| out-width: 100%
 \usetikzlibrary{positioning}
 \usetikzlibrary{shapes.geometric}
 \usetikzlibrary{backgrounds}
