@@ -1,6 +1,9 @@
 ---
 title: "Andrew Heiss's blog"
 search: false
+# Set this as a draft so that it still renders but is unlinked in the sitemap 
+# and search and other places
+draft: true
 listing:
   sort: "date desc"
   feed: 
