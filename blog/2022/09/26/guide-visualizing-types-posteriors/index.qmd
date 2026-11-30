@@ -31,7 +31,7 @@ options(digits = 3, width = 110, knitr.kable.NA = "")
 
 You can download PDF, SVG, and PNG versions of the diagrams and cheat sheets in this post, as well as the original Adobe Illustrator and InDesign files, <a href="#tldr-diagrams-and-cheat-sheets">at the bottom of this post</a>
 
-Do whatever you want with them! They're licensed under [Creative Commons Attribution-ShareAlike (BY-SA 4.0)](http://creativecommons.org/licenses/by-sa/4.0/).
+Do whatever you want with them! They're licensed under [Creative Commons Attribution (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
 :::
 
 I've been working with Bayesian models and the Stan-based **brms** ecosystem (**tidybayes**, **ggdist**, **marginaleffects**, and friends) for a few years now, and I'm currently finally working through formal materials on Bayesianism and running an [independent readings class](https://bayesf22.classes.andrewheiss.com/) with a PhD student at GSU where we're reading [Richard McElreath's *Statistical Rethinking*](https://xcelab.net/rm/statistical-rethinking/) and [Alicia Johnson, Miles Ott, and Mine Dogucu's *Bayes Rules!*](https://www.bayesrulesbook.com/), both of which are fantastic books (check out [my translation of their materials to tidyverse/brms here](https://bayesf22-notebook.classes.andrewheiss.com/)).
