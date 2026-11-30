@@ -1,5 +1,6 @@
 ---
 title: "‘Some State Officials Want Your Services’: International NGO Responses to Authoritarian Program Capture Regulations"
+description: "How international NGOs respond when authoritarian governments use regulations to steer their programming toward state priorities."
 date: 2023-02-20
 author:
   - name: Andrew Heiss

@@ -1,5 +1,6 @@
 ---
 title: "NGOs and Authoritarianism"
+description: "A review of how domestic and international NGOs operate in authoritarian regimes and why autocrats permit, and regulate, them."
 date: 2019-04-30
 author:
   - name: Andrew Heiss

@@ -1,5 +1,6 @@
 ---
 title: "Internal, Interactive, and Institutional Factors: Towards a Unified Theory of INGO Behavior"
+description: "A review essay proposing a framework of internal, interactive, and institutional factors for explaining the behavior of international NGOs."
 date: 2016-03-01
 author:
   - name: Andrew Heiss

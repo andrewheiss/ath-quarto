@@ -1,5 +1,6 @@
 ---
 title: "Liberal Institutionalism"
+description: "An overview of liberal institutionalism, the theory that institutions foster cooperation and peace between states, at a time when it appears to be in jeopardy."
 date: 2017-05-01
 author:
   - name: Tana Johnson

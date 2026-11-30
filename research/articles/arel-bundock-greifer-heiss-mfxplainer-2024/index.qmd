@@ -1,5 +1,6 @@
 ---
 title: "How to Interpret Statistical Models Using {marginaleffects} in R and Python"
+description: "A simple framework for interpreting statistical models through predictions, comparisons, and slopes, with the {marginaleffects} package for R and Python."
 date: 2024-10-01
 author:
   - name: Vincent Arel-Bundock
@@ -15,10 +16,10 @@ author:
     orcid: 0000-0002-3948-3914
     affiliation: Andrew Young School of Policy Studies, Georgia State University
 categories:
-  - regression
-  - marginal effect
-  - slope
-  - prediction
+  - Regression
+  - Marginal effect
+  - Slope
+  - Prediction
 pub-info:
   reference: >-
     <a href="https://arelbundock.com/">Vincent Arel-Bundock</a>, <a href="https://ngreifer.github.io/">Noah Greifer</a>, and <strong>Andrew Heiss</strong>, “How to Interpret Statistical Models Using {marginaleffects} in R and Python,” <em>Journal of Statistical Software</em> forthcoming (2024), doi: <a href="https://doi.org/10.18637/jss.v111.i09"><code>10.18637/jss.v111.i09</code></a>

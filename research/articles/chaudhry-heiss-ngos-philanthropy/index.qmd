@@ -1,5 +1,6 @@
 ---
 title: "Dynamics of International Giving: How Heuristics Shape Individual Donor Preferences"
+description: "A survey experiment finds that learning about crackdowns on NGOs abroad makes likely donors more generous toward legally besieged nonprofits."
 date: 2020-11-16
 author:
   - name: Suparna Chaudhry

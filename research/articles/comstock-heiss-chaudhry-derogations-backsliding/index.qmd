@@ -1,5 +1,6 @@
 ---
 title: "Derogations, Democratic Backsliding, and International Human Rights During the COVID-19 Pandemic"
+description: "Backsliding states were more likely to issue human rights treaty derogations during COVID-19, and those derogations helped temper abusive emergency policies."
 date: 2024-12-14
 author:
   - name: Audrey L. Comstock

@@ -1,5 +1,6 @@
 ---
 title: "What Kills Idealism? Review of <em>The Death of Idealism: Development and Anti-Politics in the Peace Corps</em>, by Meghan Elizabeth Kallman"
+description: "A review of Meghan Elizabeth Kallman's The Death of Idealism, on development work and anti-politics in the Peace Corps."
 date: 2020-12-18
 author:
   - name: Andrew Heiss

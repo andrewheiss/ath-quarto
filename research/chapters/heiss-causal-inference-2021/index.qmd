@@ -1,5 +1,6 @@
 ---
 title: "Causal Inference"
+description: "An introduction to causal inference with observational data using DAGs, do-calculus, and statistical adjustment, from R for Political Data Science."
 date: 2020-11-28
 author:
   - name: Andrew Heiss

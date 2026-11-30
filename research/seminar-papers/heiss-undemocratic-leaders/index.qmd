@@ -1,5 +1,6 @@
 ---
 title: "Explaining Support for Undemocratic Leaders in Democracies in the Middle East"
+description: "A replication and extension of Jamal and Tessler (2008) explaining support for undemocratic leaders in Middle Eastern democracies."
 date: 2013-04-30
 author:
   - name: Andrew Heiss

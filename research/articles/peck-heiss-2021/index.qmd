@@ -1,5 +1,6 @@
 ---
 title: "Can Constraint Closure Provide a Generalized Understanding of Community Dynamics in Ecosystems?"
+description: "An agent-based model combining Vellend's ecological processes with constraint closure to explore the stability of ecological communities."
 date: 2021-04-16
 author:
   - name: Steven L. Peck

@@ -1,5 +1,6 @@
 ---
 title: "Do Democracies Discourage NGO Cooperation?"
+description: "A seminar paper on whether democratic institutions discourage cooperation among NGOs."
 date: 2014-04-20
 author:
   - name: Andrew Heiss

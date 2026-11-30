@@ -1,5 +1,6 @@
 ---
 title: "Nonprofit collaboration and the resurrection of market failure: How a resource sharing environment can suppress social objectives"
+description: "Agent-based simulations show that encouraging nonprofit collaboration helps when goals are widely shared but can do worse than markets when they aren't."
 date: 2016-02-01
 author:
   - name: Eva Witesman

@@ -1,5 +1,6 @@
 ---
 title: "Closing Space and the Restructuring of Global Activism: Causes and Consequences of the Global Crackdown on NGOs"
+description: "A chapter on the causes and consequences of the global crackdown on NGOs and how it is reshaping transnational activism."
 date: 2020-12-31
 author:
   - name: Suparna Chaudhry

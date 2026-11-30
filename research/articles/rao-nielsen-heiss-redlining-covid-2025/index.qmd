@@ -1,5 +1,6 @@
 ---
 title: "Historical Redlining and COVID-19 Outcomes in Atlanta, Georgia: A Multilevel Approach to Place-Based Research"
+description: "Historically redlined areas of Atlanta had higher and faster-rising COVID-19 mortality, and a larger share of Black residents predicted more deaths even after accounting for redlining."
 date: 2025-08-13
 author:
   - name: Nikita Rao
@@ -20,10 +21,10 @@ author:
     affiliation: School of Public Health, Georgia State University
 categories:
   - COVID-19
-  - multilevel models
-  - redlining
-  - mortality
-  - health equity
+  - Multilevel models
+  - Redlining
+  - Mortality
+  - Health equity
 pub-info:
   reference: >-
     Nikita Rao, Karen Nielsen, <strong>Andrew Heiss</strong>, Therese Pigott, and Daniel Whitaker, “Historical Redlining and COVID-19 Outcomes in Atlanta, Georgia: A Multilevel Approach to Place-Based Research,” <em>Race and Social Problems</em> (2025), doi: <a href="https://doi.org/10.1007/s12552-025-09447-z"><code>10.1007/s12552-025-09447-z</code></a>.

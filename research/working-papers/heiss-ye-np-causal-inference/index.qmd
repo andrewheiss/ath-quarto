@@ -1,5 +1,6 @@
 ---
 title: "Clarifying Correlation and Causation: A Guide to Modern Quantitative Causal Inference in Nonprofit Studies"
+description: "A hands-on guide to observational causal inference for nonprofit studies, covering DAGs, matching, IPW, difference-in-differences, RDD, and instrumental variables."
 date: 2021-10-03
 author:
   - name: Andrew Heiss

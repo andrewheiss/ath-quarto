@@ -1,5 +1,6 @@
 ---
 title: "Between a Rock and a Hard Place: International NGOs and the Dual Pressures of Donors and Host Governments"
+description: "A review essay on how donors and host governments jointly constrain the strategies, activities, and effectiveness of international NGOs."
 date: 2017-01-24
 author:
   - name: Andrew Heiss

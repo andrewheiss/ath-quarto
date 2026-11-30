@@ -1,5 +1,6 @@
 ---
 title: "Pandemic Pass? Treaty Derogations and Human Rights Practices During COVID-19"
+description: "States that formally derogated from human rights treaties during COVID-19 used emergency powers as intended; states that didn't derogate were more abusive."
 date: 2024-10-22
 author:
   - name: Suparna Chaudhry

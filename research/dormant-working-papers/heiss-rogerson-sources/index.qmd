@@ -1,5 +1,6 @@
 ---
 title: "Sources of Advocacy: When Does the Media Give Voice to Egyptian Advocacy NGOs?"
+description: "An analysis of when Egyptian news media give voice to advocacy NGOs."
 date: 2014-08-20
 author:
   - name: Andrew Heiss

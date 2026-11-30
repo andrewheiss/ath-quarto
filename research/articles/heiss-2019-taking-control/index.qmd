@@ -1,5 +1,6 @@
 ---
 title: "Taking Control of Regulations: How International Advocacy NGOs Shape the Regulatory Environments of their Target Countries"
+description: "Case studies of Article 19 and AMERA International show how programmatic flexibility lets advocacy INGOs adapt to, and even reshape, restrictive regulations."
 date: 2019-09-17
 author:
   - name: Andrew Heiss

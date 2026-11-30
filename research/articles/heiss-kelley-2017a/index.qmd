@@ -1,5 +1,6 @@
 ---
 title: "From the Trenches: A Global Survey of Anti-TIP NGOs and their Views of US Efforts"
+description: "A global survey of nearly 500 anti-trafficking NGOs in 133 countries finds broad support for US efforts to combat human trafficking."
 date: 2016-06-01
 author:
   - name: Andrew Heiss

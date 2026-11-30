@@ -1,5 +1,6 @@
 ---
 title: Wadaʿan Ayatuha al-Samaaʾ / Farewell, Heaven
+description: "English translation of Hamid Abdel Samad's “Farewell, Heaven,” published in The Literary Life of Cairo (AUC Press, 2011)."
 date: 2011-01-01
 author:
   - name: Andrew Heiss

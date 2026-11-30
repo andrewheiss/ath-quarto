@@ -1,5 +1,6 @@
 ---
 title: "Are Donors Really Responding? Analyzing the Impact of Global Restrictions on NGOs"
+description: "Donors respond to anti-NGO laws not by withdrawing aid but by redirecting it away from politically sensitive issues and toward domestic NGOs."
 date: 2023-02-25
 author:
   - name: Suparna Chaudhry

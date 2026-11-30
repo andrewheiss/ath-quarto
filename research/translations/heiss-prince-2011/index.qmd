@@ -1,5 +1,6 @@
 ---
 title: Thalatha Haqaʾib lil-Safar / Three Suitcases for Departure
+description: "English translation of Mona Prince's “Three Suitcases for Departure,” published in The Literary Life of Cairo (AUC Press, 2011)."
 date: 2011-01-01
 author:
   - name: Andrew Heiss

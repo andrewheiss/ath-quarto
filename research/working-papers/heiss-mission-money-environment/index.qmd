@@ -1,5 +1,6 @@
 ---
 title: "‘We Changed Our Strategy… Without Losing Our Values, Vision and Mission’: Mission, Money, and the Practical Operating Environment for International NGOs"
+description: "How international NGOs adjust their strategies to funding pressures and restrictive operating environments without abandoning their missions."
 date: 2023-02-01
 author:
   - name: Andrew Heiss

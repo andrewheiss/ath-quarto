@@ -1,5 +1,6 @@
 ---
 title: "Taking Uncertainty Seriously: Bayesian Marginal Structural Models for Causal Inference in Political Science"
+description: "A two-step Bayesian approach to marginal structural models that propagates uncertainty in causal inference with panel data."
 date: 2023-02-01
 author:
   - name: Andrew Heiss

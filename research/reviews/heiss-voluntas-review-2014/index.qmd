@@ -1,5 +1,6 @@
 ---
 title: "Review of <em>Manufacturing Civil Society: Principles, Practices, and Effects</em>, ed. Taco Brandsen, Willem Trommel, and Bram Verschuere"
+description: "A review of Manufacturing Civil Society, edited by Taco Brandsen, Willem Trommel, and Bram Verschuere."
 date: 2015-04-01
 author:
   - name: Andrew Heiss

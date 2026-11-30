@@ -11,13 +11,8 @@
             <p class="subtitle lead">$subtitle$</p>
             $endif$
 
-            $if(description)$
-            <div>
-                <div class="description">
-                    $description$
-                </div>
-            </div>
-            $endif$
+            $-- `description` is deliberately not shown here; it's only used for
+            $-- <meta name="description">, og:description, and twitter:description
 
             $if(haiku)$
             <div class="haiku">

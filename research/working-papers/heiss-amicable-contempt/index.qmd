@@ -1,5 +1,6 @@
 ---
 title: "Amicable Contempt: A Conceptual Framework for Understanding International NGO Behavior in the Era of Closing Civic Space"
+description: "A theory of “amicable contempt” explaining how international NGOs and authoritarian regimes tolerate each other, tested with a global survey of INGOs."
 date: 2023-02-28
 author:
   - name: Andrew Heiss

@@ -1,5 +1,6 @@
 ---
 title: "Who Cares About Crackdowns? Exploring the Role of Trust in Individual Philanthropy"
+description: "A simulated donation market shows how social trust shapes whether individual donors keep supporting international NGOs that face government crackdowns."
 date: 2021-04-27
 author:
   - name: Suparna Chaudhry

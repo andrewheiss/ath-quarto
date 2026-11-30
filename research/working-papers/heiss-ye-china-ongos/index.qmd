@@ -1,5 +1,6 @@
 ---
 title: "The Implementation of China’s Overseas NGO Law and the Operating Space for International Civil Society"
+description: "Using data on 635 INGO offices, this paper examines whether service-providing NGOs get more room to operate than advocacy groups under China's 2017 Overseas NGO Law."
 date: 2023-02-02
 author:
   - name: Andrew Heiss

@@ -1,5 +1,6 @@
 ---
 title: "Navigating Hostility: The Effect of Nonprofit Transparency and Accountability on Donor Preferences in the Face of Shrinking Civic Space"
+description: "A conjoint experiment finds that host-government hostility makes US donors less willing to give to nonprofits abroad, but transparency and accountability offset it."
 date: 2025-07-16
 author:
   - name: Suparna Chaudhry

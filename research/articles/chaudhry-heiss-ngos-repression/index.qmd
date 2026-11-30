@@ -1,5 +1,6 @@
 ---
 title: "NGO Repression as a Predictor of Worsening Human Rights Abuses"
+description: "De facto crackdowns on NGOs, more than anti-NGO laws on paper, predict future declines in physical integrity rights and civil liberties."
 date: 2022-04-29
 author:
   - name: Suparna Chaudhry

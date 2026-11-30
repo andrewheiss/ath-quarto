@@ -1,5 +1,6 @@
 ---
 title: "Derogations and Democratic Backsliding: Exploring the Pandemic's Effects on Civic Spaces"
+description: "Exploring how COVID-19 emergency restrictions and human rights treaty derogations affected civic space and democratic backsliding."
 date: 2021-03-26
 author:
   - name: Suparna Chaudhry

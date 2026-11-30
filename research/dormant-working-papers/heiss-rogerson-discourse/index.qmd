@@ -1,5 +1,6 @@
 ---
 title: "Discovering Discourse: The Relationship between Media and NGOs in Egypt between 2011–13"
+description: "A study of the relationship between Egyptian news media and NGOs during Egypt's 2011–13 political transition."
 date: 2014-03-20
 author:
   - name: Andrew Heiss
