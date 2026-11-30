@@ -8,6 +8,7 @@ cv:
   pdf: "2026-01-29_andrew-heiss-cv.pdf"
 body-classes: hide-desc
 author-meta: "Andrew Heiss"
+image-alt: "Andrew Heiss's logo: the letters AH in white serif type over a red and orange hexagon on a dark purple background"
 ---
 
 ```{=html}

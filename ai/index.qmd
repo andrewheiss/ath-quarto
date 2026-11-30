@@ -12,6 +12,7 @@ csl: chicago-notes-bibliography.csl
 link-citations: false
 body-classes: hide-desc
 author-meta: "Andrew Heiss"
+image-alt: "Andrew Heiss's logo: the letters AH in white serif type over a red and orange hexagon on a dark purple background"
 ---
 
 ::: {.fs-3}

@@ -9,6 +9,7 @@ toc-location: left
 toc-title: "Contents"
 body-classes: hide-desc
 author-meta: "Andrew Heiss"
+image-alt: "Andrew Heiss's logo: the letters AH in white serif type over a red and orange hexagon on a dark purple background"
 ---
 
 People often ask me what programs I use for my writing and design. In truth, my workflow tends to look like [this](https://xkcd.com/1579/) or [this](https://xkcd.com/1172/), but here's a more detailed list of all the interconnected programs I use.

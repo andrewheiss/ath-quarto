@@ -7,6 +7,7 @@ title-block-banner: "#771C6D"
 toc: false
 body-classes: hide-desc
 author-meta: "Andrew Heiss"
+image-alt: "Andrew Heiss's logo: the letters AH in white serif type over a red and orange hexagon on a dark purple background"
 ---
 
 As of November 30, 2026, I'm spending all my time on these things:

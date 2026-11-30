@@ -87,6 +87,7 @@ comments: false
 include-after-body: ../html/listing-filter.html
 body-classes: hide-desc
 author-meta: "Andrew Heiss"
+image-alt: "Andrew Heiss's logo: the letters AH in white serif type over a red and orange hexagon on a dark purple background"
 ---
 
 ## 2026

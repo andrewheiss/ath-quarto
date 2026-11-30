@@ -46,11 +46,20 @@ website:
 
   draft-mode: unlinked
 
-  twitter-card: 
+  # Default social card image for pages without their own `image:`.
+  #
+  # This needs to be set here instead of with `website: image:`, which is only
+  # a last resort after Quarto auto-detects an image on the page—and it prefers
+  # inline data: images, like the ORCID icon in author bylines.
+  #
+  # Alt text for this logo is set with `image-alt` on the pages that use it
+  # (research/_metadata.yml and the standalone pages). Setting it here would
+  # carry over to posts that have their own `image:`.
+  twitter-card:
     image: "/files/profiles/twitter-card-large.png"
     card-style: summary_large_image
 
-  open-graph: 
+  open-graph:
     image: "/files/profiles/twitter-card-large.png"
     locale: en_US
   
@@ -132,3 +141,7 @@ format:
     reference-location: margin
     footnotes-hover: true
     syntax-highlighting: monokai
+    # Feed autodiscovery on every page (Quarto only adds this to the feed's own listing page)
+    include-in-header:
+      - text: |
+          <link rel="alternate" type="application/rss+xml" title="Andrew Heiss's blog" href="https://www.andrewheiss.com/atom.xml">
