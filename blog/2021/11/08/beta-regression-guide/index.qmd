@@ -16,6 +16,7 @@ format:
     toc-depth: 4
 doi: 10.59350/7p1a4-0tw75
 citation: true
+bibliography: references.bib
 ---
 
 ```{r setup, include=FALSE}

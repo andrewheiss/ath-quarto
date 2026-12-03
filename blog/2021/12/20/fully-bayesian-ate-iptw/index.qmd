@@ -18,6 +18,7 @@ categories:
   - stan
 doi: 10.59350/gyvjk-hrx68
 citation: true
+bibliography: references.bib
 ---
 
 ```{css, echo=FALSE}

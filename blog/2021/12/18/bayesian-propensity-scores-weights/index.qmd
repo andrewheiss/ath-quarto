@@ -17,6 +17,7 @@ categories:
   - stan
 doi: 10.59350/nrwsd-3jz20
 citation: true
+bibliography: references.bib
 ---
 
 ```{r setup, include=FALSE}

@@ -13,6 +13,7 @@ categories:
   - panel data
 doi: 10.59350/yrbym-m0y62
 citation: true
+bibliography: references.bib
 ---
 
 ```{r setup, include=FALSE}
