@@ -26,7 +26,8 @@
         </div>
         <% if (post.image) { %>
         <div class="thumbnail">
-            <img src="<%= post.image %>" loading="lazy" alt="<%= post.title %>" title="<%= post.title %>" />
+            <% /* Use a post's image-alt when it has one, otherwise use its title */ %>
+            <img src="<%= post.image %>" loading="lazy" alt="<%= post['image-alt'] || post.title %>" title="<%= post.title %>" />
         </div>
         <% } %>
     </div>
