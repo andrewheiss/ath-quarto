@@ -148,3 +148,7 @@ format:
     include-in-header:
       - text: |
           <link rel="alternate" type="application/rss+xml" title="Andrew Heiss's blog" href="https://www.andrewheiss.com/atom.xml">
+    # Add .active class to navbar items on subpages (like, highlight "Blog" 
+    # when on a blog post)
+    include-after-body:
+      - html/navbar-active.html

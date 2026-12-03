@@ -1,0 +1,29 @@
+<script>
+// Quarto only marks a navbar link as active on the exact page it points to
+// (e.g. /blog/), not on pages inside that section (e.g. /blog/2026/...).
+// Highlight the navbar link whose folder contains the current page.
+document.addEventListener("DOMContentLoaded", () => {
+  const links = document.querySelectorAll("#quarto-header a.nav-link");
+  if ([...links].some(a => a.classList.contains("active"))) return;
+
+  const path = window.location.pathname;
+  let best = null;
+  let bestLength = 0;
+
+  links.forEach(a => {
+    const url = new URL(a.getAttribute("href"), window.location.href);
+    if (url.origin !== window.location.origin) return;
+    const dir = url.pathname.replace(/index\.html$/, "");
+    if (dir === "/") return;  // The home page would match everything
+    if (path.startsWith(dir) && dir.length > bestLength) {
+      best = a;
+      bestLength = dir.length;
+    }
+  });
+
+  if (best) {
+    best.classList.add("active");
+    best.setAttribute("aria-current", "true");
+  }
+});
+</script>
