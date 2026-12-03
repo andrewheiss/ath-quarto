@@ -21,8 +21,6 @@ categories:
   - Slope
   - Prediction
 pub-info:
-  # Keep lowercase in the generated reference (html/research/build-references.lua)
-  # title-nocase: [marginaleffects]
   links:
     - name: Preprint
       url: mfxplainer.pdf
@@ -43,7 +41,7 @@ haiku:
   - Stop! Hard to understand! Use
   - "{marginaleffects}."
 citation:
-  title: "How to interpret statistical models using marginaleffects for R and Python"
+  title: "How to interpret statistical models using [marginaleffects]{.nocase} for R and Python"
   type: "article-journal"
   container-title: "Journal of Statistical Software"
   volume: 111

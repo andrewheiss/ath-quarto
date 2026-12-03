@@ -1,5 +1,5 @@
 ---
-title: "The Failed Management of a Dying Regime: Hosni Mubarak, Egypt’s National Democratic Party, and the January 25 Revolution"
+title: "The Failed Management of a Dying Regime: Hosni Mubarak, Egypt's National Democratic Party, and the January 25 Revolution"
 description: "Mubarak's fall in Egypt's January 25 revolution analyzed as a failure of public management, tracing his strategy with the National Democratic Party over 30 years."
 date: 2012-04-01
 author:
@@ -28,7 +28,7 @@ haiku:
   - "meets political science:"
   - "Mubarak messed up."
 citation:
-  title: "The failed management of a dying regime: Hosni Mubarak, Egypt’s National Democratic Party, and the January 25 Revolution"
+  title: "The failed management of a dying regime: Hosni Mubarak, Egypt's National Democratic Party, and the January 25 Revolution"
   type: "article-journal"
   container-title: "Journal of Third World Studies"
   volume: 28

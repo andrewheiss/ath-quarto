@@ -83,30 +83,6 @@ local function nocase(s)
   return pandoc.Inlines({ pandoc.Span(pandoc.Inlines(s), pandoc.Attr("", { "nocase" })) })
 end
 
--- Protect the words listed in an item's `pub-info.title-nocase` (like package
--- names) from citeproc's title-casing.
--- `citation.title` is a plain string in Quarto (it also feeds the citation_*
--- meta tags and BibTeX), so this can't be done with markdown in the title itself.
--- Matches whole words only, so "R" doesn't match inside "Interpret".
-local function format_title(s, nocase_words)
-  local inlines = pandoc.Inlines({})
-  local rest = s
-  while #nocase_words > 0 do
-    local first, last, word
-    for _, w in ipairs(nocase_words) do
-      local pat = "%f[%w]" .. w:gsub("%p", "%%%0") .. "%f[%W]"
-      local i, j = rest:find(pat)
-      if i and (not first or i < first) then first, last, word = i, j, w end
-    end
-    if not first then break end
-    if first > 1 then inlines:extend(pandoc.Inlines(rest:sub(1, first - 1))) end
-    inlines:insert(pandoc.Span({ pandoc.Str(word) }, pandoc.Attr("", { "nocase" })))
-    rest = rest:sub(last + 1)
-  end
-  if #rest > 0 then inlines:extend(pandoc.Inlines(rest)) end
-  return inlines
-end
-
 local function build_reference(meta)
   local cit = meta.citation
   local authors = names(cit.author or meta.author)
@@ -121,9 +97,9 @@ local function build_reference(meta)
   local item = {
     id = "item",
     type = str(cit.type),
-    title = format_title(str(cit.title) or str(meta.title),
-      meta["pub-info"] and meta["pub-info"]["title-nocase"]
-        and pandoc.List(meta["pub-info"]["title-nocase"]):map(str) or {}),
+    -- Pass the title as parsed Markdown (not a plain string) so things like
+    -- [marginaleffects]{.nocase} keep citeproc from title-casing them
+    title = cit.title or meta.title,
     author = csl_names(authors),
     ["container-title"] = str(cit["container-title"]),
     volume = str(cit.volume),
