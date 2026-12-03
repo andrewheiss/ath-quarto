@@ -9,7 +9,7 @@ categories:
 ---
 
 
-My awesome wife [just wrote up a fantastic poem](http://www.heissatopia.com/2011/02/in-tahrir-square.html) dedicated to the #Jan25 Tahrir protestors. This past week has been riveting and emotional for us, even though we live far from Egypt now. Cairo was our home for two years—we drank from the Nile <span class="rtl">(شربنا من النيل)</span> and feel part of it. This horrific carnage is absolutely sickening.
+My awesome wife [just wrote up a fantastic poem](http://www.heissatopia.com/2011/02/in-tahrir-square.html) dedicated to the #Jan25 Tahrir protestors. This past week has been riveting and emotional for us, even though we live far from Egypt now. Cairo was our home for two years—we drank from the Nile <span dir="rtl" lang="ar">(شربنا من النيل)</span> and feel part of it. This horrific carnage is absolutely sickening.
 
 Ta7ya Masr!
 
