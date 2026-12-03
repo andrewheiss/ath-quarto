@@ -119,6 +119,8 @@ website:
         href: https://www.linkedin.com/in/andrewheiss
         rel: me
   
+  # Using {{< fa >}} shortcodes here is a trick to force Font Awesome to load on
+  # every page are what load Font Awesome on every page
   page-footer:
     left: |
       <span class="faux-block">{{< fa brands creative-commons >}} {{< var years >}} Andrew Heiss</span>

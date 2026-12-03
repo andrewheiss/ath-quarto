@@ -176,8 +176,8 @@ That's a ton of information and it's all really abstract. Let's try this out wit
 
 For this example, we'll use some data I generated with the **fabricatr** package, which makes it really easy to build multilevel and nested structures like country- and year-level variables. The actual code to generate this is a little long, mostly because it's heavily annotated and has a ton of intermediate variables. You can download the data here if you want to follow along with the rest of the code:
 
-- [<i class="fas fa-file-csv"></i> `happiness_data.csv`](happiness_data.csv)
-- [<i class="fab fa-r-project"></i> `happiness_simulation.R`](happiness_simulation.R)
+- [{{< fa file-csv >}} `happiness_data.csv`](happiness_data.csv)
+- [{{< fa brands r-project >}} `happiness_simulation.R`](happiness_simulation.R)
 
 It contains a bunch of different columns:
 
