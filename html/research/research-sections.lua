@@ -157,7 +157,7 @@ local function citation_section(meta)
         '<p class="buttons" style="text-align:center;">' ..
         '<a class="btn btn-danger" target="_blank" href="' .. str(link.url) .. '">' ..
         '<i class="fa-solid fa-book-bookmark"></i>&emsp;Add to Zotero ' ..
-        '<i class="fa-solid fa-square-arrow-up-right"></i></a></p>'))
+        '</a></p>'))
     end
   end
 
