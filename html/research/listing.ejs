@@ -4,6 +4,9 @@
     <% for (const item of items) { %>
         <li class="project" <%=metadataAttrs(item) %>>
             <div class="project-content listing-pub-info">
+                <% if (item['pub-status']) { %>
+                <p class="pub-status"><span class="pub-status-badge pub-status-<%- item['pub-status'].class %>"><i class="<%- item['pub-status'].icon %>"></i> <%= item['pub-status'].status %></span></p>
+                <% } %>
                 <p><%= item['pub-reference'] %></p>
             </div>
 

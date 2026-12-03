@@ -439,6 +439,11 @@ p code.sourceCode, li code.sourceCode, td code.sourceCode {
 
             p {
                 margin: 0;
+
+                // Space between the pub-status badge and the reference
+                &.pub-status {
+                    margin-bottom: 0.5em;
+                }
             }
         }
     }
@@ -704,5 +709,29 @@ p code.sourceCode, li code.sourceCode, td code.sourceCode {
 
     @media (max-width: map-get($grid-breakpoints, md)) {
         left: 0;
+    }
+}
+
+// Research publication status badges (`pub-status:` in working papers). Same
+// shape as the listing category tags, but tinted with the status color
+.publication-content p.pub-status {
+    margin-bottom: 0.5em;
+}
+
+.pub-status .pub-status-badge {
+    display: inline-block;
+    font-size: 0.65em;
+    text-transform: uppercase;
+    padding: 0.15em 0.5em;
+    border: 1px solid $gray-300;
+    border-radius: 0.25rem;
+    background-color: $white;
+    color: $gray-600;
+
+    @each $name, $color in ("success": $success, "info": $info, "warning": $warning) {
+        &.pub-status-#{$name} {
+            color: shade-color($color, 25%);
+            border-color: tint-color($color, 60%);
+        }
     }
 }

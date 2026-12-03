@@ -23,7 +23,7 @@ pub-info:
 pub-status: 
   status: Under review
   class: success
-  icon: fas fa-glasses
+  icon: fa-solid fa-glasses
 citation:
   title: "Amicable contempt: A conceptual framework for understanding international NGO behavior in the era of closing civic space"
   type: "manuscript"

@@ -35,6 +35,9 @@
     $if(pub-info)$
     <div class="project-details">
         <div class="publication-content">
+            $if(pub-status)$
+            <p class="pub-status"><span class="pub-status-badge pub-status-$pub-status.class$"><i class="$pub-status.icon$"></i> $pub-status.status$</span></p>
+            $endif$
             $if(pub-reference)$
             <p>$pub-reference$</p>
             $endif$
