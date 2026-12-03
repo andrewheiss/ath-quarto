@@ -1,5 +1,6 @@
 ---
 title: "Blog"
+google-scholar: false
 description: "Andrew Heiss's blog"
 listing:
   - id: posts_2026

@@ -1,5 +1,6 @@
 ---
 title: "Research"
+google-scholar: false
 listing:
   - id: articles
     contents: "articles/*/index.qmd"
