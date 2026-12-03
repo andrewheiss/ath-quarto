@@ -1568,7 +1568,7 @@ sample_cps_props_draws |>
     data = rope_details, 
     aes(x = 0.9, y = variable, label = p_rope), 
     inherit.aes = FALSE,
-    hjust = 1, vjust = -0.1, size = 8, size.unit = "pt", label.size = 0, fill = "grey95"
+    hjust = 1, vjust = -0.1, size = 8, size.unit = "pt", linewidth = 0, fill = "grey95"
   ) +
   guides(color = guide_legend(order = 1), fill = guide_legend(order = 2)) +
   scale_x_continuous(labels = label_percent()) +
@@ -1612,7 +1612,7 @@ sample_cps_props_draws |>
     data = rope_details, 
     aes(x = 0.4, y = variable, label = p_rope), 
     inherit.aes = FALSE,
-    hjust = 1, vjust = -0.1, size = 8, size.unit = "pt", label.size = 0, fill = "grey95"
+    hjust = 1, vjust = -0.1, size = 8, size.unit = "pt", linewidth = 0, fill = "grey95"
   ) +
   guides(color = guide_legend(order = 1), fill = guide_legend(order = 2)) +
   scale_x_continuous(labels = label_pp) +

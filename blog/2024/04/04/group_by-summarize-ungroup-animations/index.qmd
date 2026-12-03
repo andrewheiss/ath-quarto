@@ -327,7 +327,7 @@ penguins |>
   summarize(total = n())
 ```
 
-When grouping by multiple things, {dplyr} will automatically ungroup the last of the groups (i.e. the right-most group), but keep everything else grouped. This has six rows and is grouped by species (hence the `Groups: species [3]`), and R gives you an extra message alerting you to the fact that it's still grouped by something: `` `summarise()` has grouped output by 'species'.``
+When grouping by multiple things, {dplyr} will automatically ungroup the last of the groups (i.e. the right-most group), but keep everything else grouped. This has six rows and is grouped by species (hence the `Groups: species [3]`), and R gives you an extra message alerting you to the fact that it's still grouped by something: `` `summarise()` has regrouped the output. ℹ Output is grouped by species.``
 
 ```{r}
 #| label: summ-species-sex

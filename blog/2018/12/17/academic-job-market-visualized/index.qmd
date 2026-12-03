@@ -116,7 +116,7 @@ Between August 31, 2016 and November 18, 2018, I applied for `r total_jobs` tenu
 
 That's it. That's a `r percent(rejections / total_jobs, accuracy = 0.1)` rejection rate. Here's what the weight of rejection looks like:
 
-```{r plot-waffle-total, fig.width=7, fig.height=5}
+```{r plot-waffle-total, fig.width=7, fig.height=5, warning=FALSE}
 reject_waffle_parts <- c(`Rejection (184/186)` = rejections, 
                          `Visiting offer (1/186)` = 1, 
                          `Tenure track offer (1/186)` = 1)
@@ -465,7 +465,7 @@ fancy_map <- ggplot() +
   geom_sf(data = great_lakes, fill = "white", size = 0.25) +
   geom_sf(data = city_blob_centers, aes(size = n), 
           pch = 21, color = "white", fill = "black", show.legend = "point") +
-  scale_fill_manual(values = c("#83d6da", "#d3b3d7"), guide = FALSE) +
+  scale_fill_manual(values = c("#83d6da", "#d3b3d7"), guide = "none") +
   scale_size_continuous(range = c(2, 7), name = "Jobs applied to in 15 mile radius",
                         breaks = 1:8, 
                         guide = guide_legend(title.position = "top", 

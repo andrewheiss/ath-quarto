@@ -468,7 +468,7 @@ basic_dag_plot <- basic_dag |>
     name == "Y" ~ "Outcome",
     str_detect(name, "Z") ~ "Confounder"
   )) |> 
-  mutate(var_label = case_match(name,
+  mutate(var_label = recode_values(name,
     "X" ~ "Treatment",
     "Y" ~ "Outcome",
     "Z" ~ "Age"
@@ -553,7 +553,7 @@ dag_plot <- mosquito_dag |>
     name == "Y" ~ "Outcome",
     str_detect(name, "Z") ~ "Confounder"
   )) |> 
-  mutate(var_label = case_match(name,
+  mutate(var_label = recode_values(name,
     "X" ~ "Mosquito net",
     "Y" ~ "Malaria risk",
     "Z<sub>1</sub>" ~ "Income",
@@ -1012,7 +1012,7 @@ effect_types <- nets |>
     prop = n / sum(n),
     weighted_effect = effect * prop
   ) |> 
-  mutate(estimand = case_match(net, 0 ~ "ATU", 1 ~ "ATT"), .before = 1)
+  mutate(estimand = recode_values(net, 0 ~ "ATU", 1 ~ "ATT"), .before = 1)
 effect_types
 
 effect_types |> 
