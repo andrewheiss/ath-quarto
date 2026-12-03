@@ -29,7 +29,6 @@ csl: bib/chicago-notes-bibliography.csl
 
 format:
   html:
-    toc: true
     format-links:
       - html
 

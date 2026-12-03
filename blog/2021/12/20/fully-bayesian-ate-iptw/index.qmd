@@ -3,7 +3,6 @@ title: "How to create a(n almost) fully Bayesian outcome model with inverse prob
 date: 2021-12-20
 description: "Use a posterior distribution of inverse probability weights in a Bayesian outcome model to conduct (nearly) fully Bayesian causal inference with R, brms, and Stan"
 image: index_files/figure-html/plot-ate-posterior-1.png
-engine: knitr
 categories:
   - r
   - tidyverse

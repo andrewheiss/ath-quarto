@@ -29,7 +29,6 @@ haiku:
   - Study NGOs?
   - View behavior; policy
   - with a new framework.
-toc: true
 citation:
   title: "Internal, interactive, and institutional factors: Towards a unified theory of INGO behavior"
   type: "article-journal"
