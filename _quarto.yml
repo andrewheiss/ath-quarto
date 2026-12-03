@@ -31,7 +31,6 @@ freeze: true
 csl: files/bib/chicago-author-date.csl
 
 # Metadata stuff
-pagetitle: "{{< meta title >}}"
 canonical-url: true
 
 website:
