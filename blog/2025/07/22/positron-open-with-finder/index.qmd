@@ -40,9 +40,9 @@ Positron also has a helpful project switcher menu in the top right corner, just 
 
 ![Positron's project menu](img/project-menu.png){width="60%"}
 
-You can also use <kbd>ctrl+r</kbd> in Positron to see a list of recently opened projects/folders:
+You can also use {{< kbd Ctrl-R >}} in Positron to see a list of recently opened projects/folders:
 
-![Recent Positron projects with <kbd>ctrl+r</kbd>](img/recent-projects-ctrl-r.png){width="60%"}
+![Recent Positron projects with {{< kbd Ctrl-R >}}](img/recent-projects-ctrl-r.png){width="60%"}
 
 That's all great and wonderful and fine.
 
@@ -70,7 +70,7 @@ Using multi-root workspaces for single-directory projects works fine—it's just
 
 ### Project Manager + Raycast
 
-Another alternative [that Positron recommends](https://positron.posit.co/rstudio-rproj-file.html#launch-from-the-project-manager-extension) is to use the [Project Manager extension](https://open-vsx.org/extension/alefragnani/project-manager) in conjunction with [Raycast](https://www.raycast.com/) ([see here for more](https://positron.posit.co/rstudio-rproj-file.html#use-an-application-launcher)). This is super neat—once you set it up, you can add a keyboard shortcut in Raycast to open a list of all your saved projects. For me, I can mash <kbd>⌘⌥^⇧P</kbd> and open any of the projects that I've configured in Project Manager:^[Though note here that the saved `code-workspace` projects like "ath-quarto" and "2025 playground" get different icons, and macOS has weirdly decided to show those as Skype files???—yet another minorly annoying downside to the multi-root `code-workspace` approach.]
+Another alternative [that Positron recommends](https://positron.posit.co/rstudio-rproj-file.html#launch-from-the-project-manager-extension) is to use the [Project Manager extension](https://open-vsx.org/extension/alefragnani/project-manager) in conjunction with [Raycast](https://www.raycast.com/) ([see here for more](https://positron.posit.co/rstudio-rproj-file.html#use-an-application-launcher)). This is super neat—once you set it up, you can add a keyboard shortcut in Raycast to open a list of all your saved projects. For me, I can mash {{< kbd Command-Option-Ctrl-Shift-P >}} and open any of the projects that I've configured in Project Manager:^[Though note here that the saved `code-workspace` projects like "ath-quarto" and "2025 playground" get different icons, and macOS has weirdly decided to show those as Skype files???—yet another minorly annoying downside to the multi-root `code-workspace` approach.]
 
 ![Positron projects in Raycast](img/raycast-projects.png)
 

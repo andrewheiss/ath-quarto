@@ -17,15 +17,6 @@ categories:
 doi: 10.59350/zj8p7-7kg49
 citation: true
 
-include-in-header: 
-  - text: |
-      <style>
-      kbd {
-        /* When rendering keyboard icons on macOS, we revert the font family to the 
-        system font to ensure the icons render with the same X-height as upper case letters. */
-        font-family: inherit;
-      }
-      </style>
 ---
 
 ```{r}
@@ -480,7 +471,7 @@ connections::connection_close(con)
 
 - [My custom Raycast scripts](https://github.com/andrewheiss/raycast) (neat things like getting a random.org seed, toggling a webcam light)
 
-- My extension settings (there's no easy way to share these details other than screenshots 🤷‍♂️). The ◆ symbol here stands for <kbd>⌘⌥^⇧</kbd> (or mashing the whole corner of my keyboard).
+- My extension settings (there's no easy way to share these details other than screenshots 🤷‍♂️). The ◆ symbol here stands for {{< kbd ⌘⌥⌃⇧ >}} (or mashing the whole corner of my keyboard).
 
   ::: {.panel-tabset}
   ### First half

@@ -47,7 +47,7 @@ Tasks are still a useful way to open any other type of file in any other externa
 
 ![Tab completion list of sections in a different document](img/quarto-jump-to-section-other-file.png)
 
-That's all neat, but for long-form writing, like blog posts, articles, and book chapters, there are tools that make writing with Markdown a lot nicer, especially on macOS. Within most text editing areas, macOS has really neat writing tools and spellchecking and autocorrect features. For example, if you press <kbd>⌘^D</kbd> while your cursor is in a word, you'll get a little dictionary+thesaurus popup:
+That's all neat, but for long-form writing, like blog posts, articles, and book chapters, there are tools that make writing with Markdown a lot nicer, especially on macOS. Within most text editing areas, macOS has really neat writing tools and spellchecking and autocorrect features. For example, if you press {{< kbd Command-Ctrl-D >}} while your cursor is in a word, you'll get a little dictionary+thesaurus popup:
 
 ![Dictionary and thesaurus popup](img/dictionary-popup.png){width="60%" fig-align="center"}
 
@@ -139,7 +139,7 @@ Magical!
 
 One downside to this, though, is that it's a two-step process with the Command Palette—you need to go into "Tasks: Run Task" first, then find the exact task there. We can speed this up in a couple ways.
 
-First, we can assign a keyboard shortcut to the task ([see this for complete documentation](https://code.visualstudio.com/docs/debugtest/tasks#_binding-keyboard-shortcuts-to-tasks)). In `keybindings.json`, add an entry for `workbench.action.tasks.runTask` with the `args` argument set to whatever you used as `label` in the task definition. With this, I can mash <kbd>⌘⌥⇧^T</kbd> and open the current file in Typora:
+First, we can assign a keyboard shortcut to the task ([see this for complete documentation](https://code.visualstudio.com/docs/debugtest/tasks#_binding-keyboard-shortcuts-to-tasks)). In `keybindings.json`, add an entry for `workbench.action.tasks.runTask` with the `args` argument set to whatever you used as `label` in the task definition. With this, I can mash {{< kbd Command-Option-Shift-Ctrl-T >}} and open the current file in Typora:
 
 ```{.json filename="keybindings.json"}
 {

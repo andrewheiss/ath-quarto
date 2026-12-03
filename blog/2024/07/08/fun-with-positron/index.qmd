@@ -84,7 +84,7 @@ For instance, here's an example of a fully armed and operational layout I've bee
 
 Positron (and VS Code in general) stores all its settings in a JSON file named `settings.json` that's stored somewhere on your computer. On macOS it's in `~/Library/Application Support/Positron/User/settings.json` ([see here for other operating systems](https://code.visualstudio.com/docs/getstarted/settings#_settings-file-locations)). But you don't need to ever remember that!
 
-When you open Positron's settings (with <kbd>⌘,</kbd> on a Mac; using… something… on Windows), Positron provides a nice frontend for searching, managing, and changing settings so you don't need to edit raw JSON if you don't want to.
+When you open Positron's settings (with {{< kbd Command-, >}} on a Mac; using… something… on Windows), Positron provides a nice frontend for searching, managing, and changing settings so you don't need to edit raw JSON if you don't want to.
 
 ![Positron settings page](img/positron-settings-json-button.png)
 
@@ -95,7 +95,7 @@ If you click on the document button in the top right corner, you can open the ac
 
 Configuring and customizing Positron involved basically copying most of my settings from VS Code's `settings.json` into Positron's `settings.json`. Here's everything I have set up, with comments explaining stuff. A few things to note in particular:
 
-- I set `rstudio.keymap.enable` to `true` to enable most of [RStudio's R-related keyboard shortcuts](https://github.com/posit-dev/positron/wiki/Keyboard-Shortcuts#rstudio-keymap) (like <kbd>⌘⌥I</kbd> for a new chunk, <kbd>⌥-</kbd> to insert `<-`, etc.).
+- I set `rstudio.keymap.enable` to `true` to enable most of [RStudio's R-related keyboard shortcuts](https://github.com/posit-dev/positron/wiki/Keyboard-Shortcuts#rstudio-keymap) (like {{< kbd Command-Option-I >}} for a new chunk, {{< kbd Option-- >}} to insert `<-`, etc.).
 
 - I'm using [GitHub's Monaspace font](https://monaspace.githubnext.com/#code-ligatures) because it looks neat and it has excellent font ligatures. I've enabled [a bunch of different stylistic sets](https://github.com/githubnext/monaspace?tab=readme-ov-file#coding-ligatures) for the ligatures.
 
@@ -219,7 +219,7 @@ There are some extension-specific options at the bottom that I'll explain below 
 
 Changing keyboard shortcuts is just like changing settings. All the settings are stored in a JSON file (`keybindings.json`) located in a [special folder on your computer](https://code.visualstudio.com/docs/getstarted/settings#_settings-file-locations), but you don't have to work with raw JSON if you don't want to.
 
-The easiest way to get to the keyboard shortcut settings page is to open the Command Palette (<kbd>⌘⇧P</kbd> on macOS; <kbd>ctrl + shift + p</kbd> on Windows) and search for "Open Keyboard Shortcuts":
+The easiest way to get to the keyboard shortcut settings page is to open the Command Palette ({{< kbd Ctrl-Shift-P mac=Command-Shift-P >}}) and search for "Open Keyboard Shortcuts":
 
 ![Accessing keyboard shortcuts from the Command Palette](img/command-palette-keyboard.png){width="70%"}
 
@@ -232,11 +232,11 @@ If you click on the little document icon at the top, it will open the actual JSO
 ![Keyboard shortcuts as JSON](img/positron-keyboard-shortcuts-json.png)
 :::
 
-Enabling Positron's [RStudio Keymap option](https://github.com/posit-dev/positron/wiki/Keyboard-Shortcuts#rstudio-keymap) with `rstudio.keymap.enable` takes care of like 90% of my keyboard customization needs. Years ago when I first switched to VS Code, I changed several of RStudio's keyboard shortcuts to match VS Code's like <kbd>⌘/</kbd> for toggling commented code instead of RStudio's default <kbd>⌘⇧C</kbd>. Positron uses <kbd>⌘/</kbd> by default for comment toggling too, but when you enable the RStudio Keymap option, that gets overridden with <kbd>⌘⇧C</kbd>, so I disable that.
+Enabling Positron's [RStudio Keymap option](https://github.com/posit-dev/positron/wiki/Keyboard-Shortcuts#rstudio-keymap) with `rstudio.keymap.enable` takes care of like 90% of my keyboard customization needs. Years ago when I first switched to VS Code, I changed several of RStudio's keyboard shortcuts to match VS Code's like {{< kbd Command-/ >}} for toggling commented code instead of RStudio's default {{< kbd Command-Shift-C >}}. Positron uses {{< kbd Command-/ >}} by default for comment toggling too, but when you enable the RStudio Keymap option, that gets overridden with {{< kbd Command-Shift-C >}}, so I disable that.
 
-RStudio also uses <kbd>⌘D</kbd> for deleting a line, while VS Code uses it for adding text to a selection (i.e. if I select the word "the" in this document and then press <kbd>⌘D</kbd> a bunch of times, it'll add all those "the"s to the selection). The RStudio Keymap option adds <kbd>⌘D</kbd> to delete the current line, so I disable that shortcut too to bring things back in line with standard VS Code.
+RStudio also uses {{< kbd Command-D >}} for deleting a line, while VS Code uses it for adding text to a selection (i.e. if I select the word "the" in this document and then press {{< kbd Command-D >}} a bunch of times, it'll add all those "the"s to the selection). The RStudio Keymap option adds {{< kbd Command-D >}} to delete the current line, so I disable that shortcut too to bring things back in line with standard VS Code.
 
-Finally, I use [iTerm2](https://iterm2.com/) for macOS for my systemwide terminal, and I have it configured with a global hotkey <kbd>^\`</kbd> so I can access the terminal from everywhere. This conflicts with VS Code's and Positron's terminal toggling shortcut, which is the same, so I change it to be <kbd>^⇧\`</kbd>.
+Finally, I use [iTerm2](https://iterm2.com/) for macOS for my systemwide terminal, and I have it configured with a global hotkey {{< kbd Ctrl-` >}} so I can access the terminal from everywhere. This conflicts with VS Code's and Positron's terminal toggling shortcut, which is the same, so I change it to be {{< kbd Ctrl-Shift-` >}}.
 
 Here's my `keybindings.json` file. Like with `settings.json`, these are also accessible in the GUI.
 
@@ -308,7 +308,7 @@ Here's what I use:
   - [**Docker**](https://open-vsx.org/extension/ms-azuretools/vscode-docker): Manage Docker containers and volumes; right click on `docker-compose.yml` files to spin them up and shut them down; syntax highlighting for Dockerfiles and Docker Compose
   - [**Open Remote - SSH**](https://open-vsx.org/extension/jeanp413/open-remote-ssh): Connect to remote servers with SSH. **This is bundled with Positron and there's no need to install anything.**
 - **Text editing**
-  - [**Rewrap**](https://open-vsx.org/extension/stkb/rewrap): Automatically add line breaks in long comments or text (I have it set to wrap at 80 characters using <kbd>⌘⌥Q</kbd>)
+  - [**Rewrap**](https://open-vsx.org/extension/stkb/rewrap): Automatically add line breaks in long comments or text (I have it set to wrap at 80 characters using {{< kbd Command-Option-Q >}})
   - [**Better Comments**](https://open-vsx.org/extension/aaron-bond/better-comments): Add special syntax highlighting for some types of comments like `TODO`, `?`, `!`, and so on
   - [**Shebang Snippets**](https://open-vsx.org/extension/rpinski/shebang-snippets): Provides snippets for adding [shebang directives](https://en.wikipedia.org/wiki/Shebang_(Unix)) (e.g. type `#!python` to get `#!/usr/bin/env python`)
 - **Viewers and syntaxes**
