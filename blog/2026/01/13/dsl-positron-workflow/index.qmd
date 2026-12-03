@@ -17,9 +17,6 @@ categories:
 doi: 10.59350/zj8p7-7kg49
 citation: true
 
-filters: 
-  - details
-
 include-in-header: 
   - text: |
       <style>
@@ -74,7 +71,7 @@ This isn't a standard blog post—it's mostly just a list of the stuff we talked
 
 **My custom Positron settings** (these all live in `settings.json`):
 
-::: {.details}
+::: {.callout-note collapse="true" title="`settings.json`"}
 
 ```json
 {
@@ -272,7 +269,7 @@ This isn't a standard blog post—it's mostly just a list of the stuff we talked
 
 **My Positron keyboard shortcuts** (these all live in `keybindings.json`):
 
-::: {.details}
+::: {.callout-note collapse="true" title="`keybindings.json`"}
 
 ```json
 [
