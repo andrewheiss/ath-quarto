@@ -18,14 +18,14 @@ pub-info:
   links:
   - name: Preprint
     url: 2016-witesman-heiss-nonprofit-collaboration.pdf
-    icon: far fa-file-pdf
+    icon: fa-solid fa-file-pdf
     local: true
   - name: Final version
     url: https://doi.org/10.1007/s11266-016-9684-5
-    icon: fas fa-scroll
+    icon: fa-solid fa-scroll
   - name: Code
     url: https://github.com/andrewheiss/np-collaboration
-    icon: fab fa-github
+    icon: fa-brands fa-github
   - name: Add to Zotero
     url: https://www.zotero.org/save?type=doi&q=10.1007/s11266-016-9684-5
     icon: fa-solid fa-book-bookmark
