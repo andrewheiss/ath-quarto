@@ -2,14 +2,10 @@
 title: "Hello there!"
 pagetitle: "Andrew Heiss"
 description: "Andrew Heiss is an assistant professor at Georgetown University in Qatar, researching international NGOs and teaching data science."
-body-classes: hide-desc
+body-classes: home hide-desc
 main-photo: /files/profiles/andrew-heiss-2026.jpg
 main-photo-square: /files/profiles/andrew-heiss-2026-square.jpg
 title-block-banner: "#CF4446"
-format:
-  html:
-    quarto-template-params:
-      banner-header-class: "home"
 author-meta: "Andrew Heiss"
 image-alt: "Andrew Heiss's logo: the letters AH in white serif type over a red and orange hexagon on a dark purple background"
 ---

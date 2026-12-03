@@ -18,8 +18,7 @@ comments:
     mapping: pathname
 
 # Add blog-post class to the banner header area
-quarto-template-params:
-  banner-header-class: "blog-post"
+body-classes: blog-post
 
 # Default for table of contents
 toc: true
