@@ -1,6 +1,5 @@
 ---
 title: "Blog"
-author: ""
 description: "Andrew Heiss's blog"
 listing:
   - id: posts_2026
@@ -85,7 +84,7 @@ date-format: "MMMM D, YYYY"
 code-tools: false
 comments: false
 include-after-body: ../html/listing-filter.html
-body-classes: hide-desc
+body-classes: blog-post hide-desc hide-meta
 author-meta: "Andrew Heiss"
 image-alt: "Andrew Heiss's logo: the letters AH in white serif type over a red and orange hexagon on a dark purple background"
 ---

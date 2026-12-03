@@ -519,6 +519,16 @@ p code.sourceCode, li code.sourceCode, td code.sourceCode {
         width: 100%;
         height: 100%;
     }
+// For a long time, I could set metadata in a folder in _metadata.yml and all
+// the .qmd files would inherit the settings, and then I could override entries
+// in individual posts. But now, since PR #14996, front matter merges with
+// folder metadata, so doing something like `author: ""` to suppress the author
+// doesn't work. So instead, I've got to use CSS to hide the metadata section on
+// pages like blog/index.qmd. Use `body-classes: hide-meta` 
+.hide-meta #title-block-header.quarto-title-block.default .quarto-title-meta {
+    display: none;
+}
+
 }
 
 // Status bar for category filtering on multi-listing pages (html/listing-filter.html)
