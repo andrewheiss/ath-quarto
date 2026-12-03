@@ -63,7 +63,7 @@ Did states misuse international legal emergency provisions during the COVID-19 p
 
 ## Important figures
 
-![Figure 6: Predicted probabilities of violating human rights across states with low and high risks of democratic backsliding and derogation status](fig-hr-preds-1.png)
+![Figure 6: Predicted probabilities of violating human rights across states with low and high risks of democratic backsliding and derogation status](fig-hr-preds-1.png){fig-alt="Five panels of stacked bar charts of the cumulative predicted probabilities of human rights violation severity (none, minor, moderate, major) for discriminatory policy, violation of non-derogable rights, abusive enforcement, no time limited measures, and media restrictions. Each panel compares states with low and high backsliding risk, with and without a derogation. High-risk states have much higher chances of violations; for example, the chance of major media restrictions is 57-60% for low-risk states without a derogation but 88-100% for high-risk states."}
 
 ## Citation
 

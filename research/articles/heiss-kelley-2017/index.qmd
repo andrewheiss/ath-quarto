@@ -50,7 +50,7 @@ How do the preferences and behavior of both donor organizations and host countri
 
 Figure 2: The dual environmental constraints confronting INGOs
 
-![Figure 2: The dual environmental constraints confronting INGOs](jop-16_fig2.png)
+![Figure 2: The dual environmental constraints confronting INGOs](jop-16_fig2.png){fig-alt="Diagram with three boxes: donors, NGOs, and host countries. Solid arrows run from donors to NGOs, labeled donor norms and expectations (Bush 2015), and from host countries to NGOs, labeled regulatory environment (Teets 2014; Murdie 2014). Dashed arrows run back from NGOs to host countries, labeled reverse co-optation (Teets 2014), and from NGOs to donors, labeled with a question mark."}
 
 
 ## Books reviewed

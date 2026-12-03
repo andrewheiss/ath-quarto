@@ -50,7 +50,7 @@ Collaboration and its promotion by funders continue to accelerate. Although rese
 
 Figure 1: Simulation results
 
-![Figure 1: Simulation results](voluntas-16_fig1.png)
+![Figure 1: Simulation results](voluntas-16_fig1.png){fig-alt="Grid of eight violin plots in two rows (social and individual objectives) and four columns (baseline, market, costless collaboration, and collaboration with cost). Each panel shows the distribution of outcomes from 0% to 100% for eight simulated organization types that vary by resource prevalence, objective prevalence, and objective value, with dots marking the means. Outcomes are low and similar across types at baseline, near 100% for most types under social costless collaboration, and vary widely by type under market and costly collaboration conditions."}
 
 ## Citation
 

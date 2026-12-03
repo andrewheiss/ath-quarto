@@ -56,9 +56,9 @@ An increasing number of countries have recently cracked down on non-governmental
 
 ## Important figures
 
-![Figure 6: Marginal effects of changing levels of civil society repression on the probability of specific levels of political terror and predicted latent human rights values](plot-mfx-e2ab.png)
+![Figure 6: Marginal effects of changing levels of civil society repression on the probability of specific levels of political terror and predicted latent human rights values](plot-mfx-e2ab.png){fig-alt="Two line charts with credible interval ribbons, with civil society repression on a reversed x-axis so that more repression is on the right. The left chart shows predicted probabilities of Political Terror Scale levels: as repression increases, level 1 falls from about 56% to 9%, level 2 rises from about 43% to 74%, and level 3 or higher rises from about 1% to 16%. The right chart shows predicted latent human rights values falling steadily from about 0.39 to 0.03 as repression increases, meaning worse protection of rights."}
 
-![Figure 7: The disconnect between Egypt’s de jure 2002 law and the widespread de facto repression of civil society a decade later](plot-egypt-cs.png)
+![Figure 7: The disconnect between Egypt’s de jure 2002 law and the widespread de facto repression of civil society a decade later](plot-egypt-cs.png){fig-alt="Line chart of Egypt's de facto civil society repression score from 1990 to 2019, where lower values mean more repression. A vertical line marks the passage of Law 84 in 2002, and another marks the 2011 uprising. The score drops slightly around 2000, rises after the 2002 law to about -0.5 through 2008, then falls sharply after 2011 to about -1.2 by 2019, showing that repression worsened most long after the law was passed."}
 
 ## Citation
 

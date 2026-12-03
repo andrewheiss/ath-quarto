@@ -54,7 +54,7 @@ citation:
 
 Figure 1: 2017 CIVICUS Monitor civic space ratings
 
-![Figure 1: 2017 CIVICUS Monitor civic space ratings](output/civicus_map.png)
+![Figure 1: 2017 CIVICUS Monitor civic space ratings](output/civicus_map.png){fig-alt="Grayscale world map shading each country by its 2017 CIVICUS civic space rating, from open (lightest) through narrowed, obstructed, and repressed to closed (black). Open and narrowed space is concentrated in North America, Western Europe, Australia, and parts of South America; closed space covers much of the Middle East, North Africa, and Central and East Africa; Russia, China, and much of Asia and Africa are repressed."}
 
 ## Citation
 

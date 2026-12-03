@@ -290,13 +290,17 @@ p code.sourceCode, li code.sourceCode, td code.sourceCode {
             margin: 0.5em 0;
 
             .post-category {
-                color: $gray-600;
+                color: $gray-700;
                 border: 1px solid $gray-500;
                 border-radius: 0.25rem;
                 text-transform: uppercase;
                 font-size: 0.65em;
                 padding: 0.15em 0.5em;
-                cursor: pointer;
+
+                &:hover {
+                    text-decoration: none;
+                    border-color: $gray-700;
+                }
             }
         }
                
@@ -400,7 +404,7 @@ p code.sourceCode, li code.sourceCode, td code.sourceCode {
     
     .quarto-title .quarto-categories .quarto-category {
         background-color: shift-color($red, -75%);
-        color: $red;
+        color: shade-color($red, 20%);  // AA contrast on the tinted background
         font-size: 0.65em;
         opacity: 1;
     }
@@ -510,8 +514,7 @@ p code.sourceCode, li code.sourceCode, td code.sourceCode {
 }
 
 // Letter-sized embedded PDFs
-iframe.pdf-embed,
-.embed-container iframe {
+iframe.pdf-embed {
     width: 100%;
     aspect-ratio: 8.5 / 11;
 }

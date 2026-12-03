@@ -53,7 +53,7 @@ In an effort to combat the COVID-19 pandemic, most governments have imposed rest
 
 Figure 5: Derogation decisions across pandemic violations and pandemic backsliding
 
-![Figure 5: Derogation decisions across pandemic violations and pandemic backsliding](cssi-derogation.png)
+![Figure 5: Derogation decisions across pandemic violations and pandemic backsliding](cssi-derogation.png){fig-alt="Strip chart of V-Dem core civil society index values from 0 to 1 for countries in five groups, with diamonds marking group means. Countries that derogated as intended (mean about 0.73), derogated with measures that were not temporary, proportional, or necessary (about 0.83), or declared an emergency without formally derogating (about 0.74) mostly have open civil societies. Countries with no emergency and no derogation are spread widely (mean about 0.55), and countries that have not ratified the ICCPR have the most closed civil societies (mean about 0.25)."}
 
 ## Citation
 

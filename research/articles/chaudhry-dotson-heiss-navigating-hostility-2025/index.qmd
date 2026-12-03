@@ -67,9 +67,9 @@ Governments across the world have increasingly used laws to restrict the work of
 
 ## Important figures
 
-![Figure 1: Estimated marginal means and average marginal component effects for conjoint experiment results](fig-all-results-1.png){width="90%" fig-align="center"}
+![Figure 1: Estimated marginal means and average marginal component effects for conjoint experiment results](fig-all-results-1.png){width="90%" fig-align="center" fig-alt="Two columns of posterior distributions for six conjoint attributes: transparency, accountability, relationship with host government, organization, issue area, and funding sources. The left column shows marginal means of choice probabilities around a 25% reference line; the right shows effects in percentage points relative to a reference level. Transparency and accountability each raise the chance of being chosen by about 10 points; crackdown lowers it by about 10 points and criticism by about 7 points relative to a friendly relationship; the Red Cross is most popular at about 35%, and NGOs funded by many small donors are preferred over government grants or a handful of wealthy donors."}
 
-![Figure 3: Estimated marginal means and average marginal component effects for the interaction between transparency and crackdown](fig-transp-crackdown-1.png){width="90%" fig-align="center"}
+![Figure 3: Estimated marginal means and average marginal component effects for the interaction between transparency and crackdown](fig-transp-crackdown-1.png){width="90%" fig-align="center" fig-alt="Two-column figure of posterior distributions for three NGO-government relationships: under crackdown, criticized, or friendly. The left column shows marginal means for transparent and non-transparent NGOs: transparency raises the chance of being chosen from about 16% to 25% under crackdown, from about 19% to 29% when criticized, and from about 25% to 37% when friendly. The right column shows the effect of transparency in each relationship, about 9 to 12 percentage points, all clearly above zero."}
 
 ## Citation
 

@@ -74,7 +74,7 @@ The phenomenon of closing civic space has adversely impacted INGO funding. We ar
 
 Figure 4: Average predicted donation market shares across all personas, segmented by persona public affairs knowledge, political ideology, and social trust across different NGO–host government relationships
 
-![Figure 4: Average predicted donation market shares across all personas, segmented by persona public affairs knowledge, political ideology, and social trust across different NGO–host government relationships](who-cares_fig4.png)
+![Figure 4: Average predicted donation market shares across all personas, segmented by persona public affairs knowledge, political ideology, and social trust across different NGO–host government relationships](who-cares_fig4.png){fig-alt="Four-panel lollipop chart of average share of donations (0% to about 10%) for NGOs under crackdown, criticized by, or friendly with their host government. Columns split personas by whether they follow the news and have travelled abroad, and rows split them into liberal and conservative. In every panel, friendly NGOs get by far the largest share (about 8-10%), compared with about 1-2.5% for criticized or crackdown NGOs; more trusting, frequent donors give more than less trusting donors to criticized and crackdown NGOs but less to friendly ones."}
 
 
 ## Data and code

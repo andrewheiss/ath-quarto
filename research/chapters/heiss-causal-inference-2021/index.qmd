@@ -50,11 +50,11 @@ One of the most repeated phrases in any introductory statistics class is the war
 
 Figure 6: More complicated DAG showing the relationship between campaign spending and votes won in an election
 
-![Figure 6: More complicated DAG showing the relationship between campaign spending and votes won in an election](money-votes-complex.png)
+![Figure 6: More complicated DAG showing the relationship between campaign spending and votes won in an election](money-votes-complex.png){fig-alt="Causal diagram linking money raised (treatment) to total votes (outcome), with a direct arrow between them. Candidate quality and district both point to money raised and total votes; party connects to candidate quality and district; an unobserved history node points to party and district. Money raised also points to hiring a campaign manager, which points to total votes, and both money raised and total votes point to winning the election."}
 
 Figure 17: Adjustment set to identify the relationship between mosquito net use and malaria risk
 
-![Figure 17: Adjustment set to identify the relationship between mosquito net use and malaria risk](mosquito-dag-adjusted.png)
+![Figure 17: Adjustment set to identify the relationship between mosquito net use and malaria risk](mosquito-dag-adjusted.png){fig-alt="Causal diagram of mosquito net use and malaria risk with the adjustment set highlighted. Income, nighttime temperatures, and health are drawn as dark squares to show they are adjusted for; each has arrows into both mosquito net use and malaria risk, and income also affects health and program eligibility. Unadjusted nodes drawn as light circles are number in household and eligibility for the program, which only affect net use, and insecticide resistance, which only affects malaria risk."}
 
 ## Citation
 

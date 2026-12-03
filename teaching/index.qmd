@@ -35,7 +35,7 @@ With the power of OJS and Quarto, I've created a few interactive websites to ill
 
 ::::: {.card .g-col-12 .g-col-sm-4}
 
-[![](img/hack-your-way.svg){.card-img-top}](https://stats.andrewheiss.com/hack-your-way/)
+[![](img/hack-your-way.svg){.card-img-top alt="Hack Your Way to Scientific Glory"}](https://stats.andrewheiss.com/hack-your-way/)
 
 :::: {.card-body}
 Play with different variables until you get the p-value you want! 
@@ -51,7 +51,7 @@ Recreation of FiveThirtyEight's now-disappeared original "Hack Your Way To Scien
 
 ::::: {.card .g-col-12 .g-col-sm-4}
 
-[![](img/null-worlds.png){.card-img-top}](https://nullworlds.andrewheiss.com/)
+[![](img/null-worlds.png){.card-img-top alt="Statistical testing in null worlds"}](https://nullworlds.andrewheiss.com/)
 
 :::: {.card-body}
 Learn the intuition behind p-values through simulation
@@ -68,7 +68,7 @@ Based on [{infer}](https://infer.netlify.app/) and Allen Downey's philosophy tha
 
 ::::: {.card .g-col-12 .g-col-sm-4}
 
-[![](img/almanac.svg){.card-img-top}](https://dags.andrewheiss.com/)
+[![](img/almanac.svg){.card-img-top alt="The DAG Almanac"}](https://dags.andrewheiss.com/)
 
 :::: {.card-body}
 A practical field guide to causal graphs, *do*‑calculus, and identification

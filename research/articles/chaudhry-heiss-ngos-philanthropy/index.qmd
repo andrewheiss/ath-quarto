@@ -73,7 +73,7 @@ State restrictions on non-governmental organizations (NGOs) have become increasi
 
 Figures 2 & 3: Difference in likelihood of donation across crackdown and no crackdown groups, conditioned by other experimental frames + difference in amount donated across crackdown and no crackdown groups, conditioned by other experimental frames
 
-![Figures 2 & 3: Difference in likelihood of donation across crackdown and no crackdown groups, conditioned by other experimental frames + difference in amount donated across crackdown and no crackdown groups, conditioned by other experimental frames](ngos-philanthropy_figs23.png)
+![Figures 2 & 3: Difference in likelihood of donation across crackdown and no crackdown groups, conditioned by other experimental frames + difference in amount donated across crackdown and no crackdown groups, conditioned by other experimental frames](ngos-philanthropy_figs23.png){fig-alt="Two side-by-side figures of posterior distributions with medians and credible intervals for the difference between crackdown and no-crackdown groups. Figure 2, on the left, shows differences in the likelihood of donating; Figure 3, on the right, shows differences in the amount donated. Each has four parts: A gives overall differences for crackdown, issue area, and funding source; B splits the crackdown difference by human rights and humanitarian issues; C splits it by government and private funding; D splits it by every issue and funding combination. Most overall differences are small and uncertain, but crackdown raises donation likelihood for privately funded NGOs and lowers it for government-funded human rights NGOs."}
 
 ## Citation
 

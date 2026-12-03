@@ -44,7 +44,7 @@ Recent scholarship works to open the "black box" of international non-government
 
 Figure 1 from the paper, showing a unified framework for understanding the types of influences on INGO behavior and policy outcomes. The triangular shape conveys the specificity of the layers: from narrow "micro" phenomena at the internal layer to much wider "macro" phenomena at the institutional layer.
 
-![Figure 1: A Unified Framework for Analyzing INGO Behavior and Outputs](isr-16_fig1.png)
+![Figure 1: A Unified Framework for Analyzing INGO Behavior and Outputs](isr-16_fig1.png){fig-alt="Layered pyramid diagram. From top to bottom, the pyramid has internal traits (micro layer, such as founder ideology and organizational structure), interactions with other actors (meso layer, such as competition for funding and position in social networks), and the institutional environment (macro layer, such as legal restrictions and cultural norms). Each layer feeds into the one below, and the pyramid points down to INGO behavior and outputs (such as programming and activities), which in turn leads to policy outcomes (such as improved human rights or changed policies)."}
 
 
 ## Books reviewed

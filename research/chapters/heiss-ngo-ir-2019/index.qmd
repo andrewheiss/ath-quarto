@@ -47,7 +47,7 @@ Authoritarian restrictions on domestic and international civil society have incr
 
 Figure 2: Civil society repression and regulations
 
-![Figure 2: Civil society repression and regulations](ngos-ir-19_fig2.png)
+![Figure 2: Civil society repression and regulations](ngos-ir-19_fig2.png){fig-alt="Two-part figure. Panel A has two line charts of the share of countries with NGO regulations from 1991 to 2013, for autocracies and democracies. NGO registration is required in about 67% of autocracies and 30-43% of democracies; burdensome registration rises from about 22% to 67% of autocracies but only from about 10% to 24% of democracies. Panel B is a dot plot of mean civil society openness on a 0-4 scale: democracies cluster near 4 (no repression), while autocracies are spread across the whole range from severe to no repression."}
 
 ## Citation
 

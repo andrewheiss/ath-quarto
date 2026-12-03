@@ -54,9 +54,9 @@ The parameters of a statistical model can sometimes be difficult to interpret su
 
 ## Important figures
 
-![Figure 2: Predicted probability of impartiality by levels of equality and democracy](mfxplainer-fig2.png)
+![Figure 2: Predicted probability of impartiality by levels of equality and democracy](mfxplainer-fig2.png){fig-alt="Line chart with confidence ribbons of the predicted probability of impartiality (0 to 1) across equality scores from 0 to 100, for autocracies and democracies. Both lines are S-shaped and rise with equality, but democracies rise much faster, from about 0.27 to nearly 1 by an equality score of 50, while autocracies rise slowly from about 0.07 to about 0.87 at the top of the equality range."}
 
-![Figure 4: Tangents to the prediction function at 25 and 50](mfxplainer-fig4.png)
+![Figure 4: Tangents to the prediction function at 25 and 50](mfxplainer-fig4.png){fig-alt="Line chart of a single S-shaped prediction curve of impartiality against equality from 0 to 100, rising from about 0.27 and leveling off near 1 after an equality score of about 50. Two dashed tangent lines touch the curve at 25 and 50: the tangent at 25 is steep, while the tangent at 50 is nearly flat, showing that the slope of the curve depends on where it is measured."}
 
 ## Citation
 

@@ -50,7 +50,7 @@ The COVID-19 pandemic has been shown to disproportionately impact racial minorit
 
 ## Important figures
 
-![Figure 3: COVID-19 Mortality in Historically Redlined vs. Non-Redlined ZCTA Over Time (Note: The red line shows the average effect of time on COVID-19 mortality per 1000 people over time across all ZCTA for redlined areas while the blue line shows the same outcome over time for non-redlined areas)](fig3.png)
+![Figure 3: COVID-19 Mortality in Historically Redlined vs. Non-Redlined ZCTA Over Time (Note: The red line shows the average effect of time on COVID-19 mortality per 1000 people over time across all ZCTA for redlined areas while the blue line shows the same outcome over time for non-redlined areas)](fig3.png){fig-alt="Line chart with confidence ribbons of cumulative confirmed COVID-19 mortality per 1,000 people over about 1,000 days since the start of the analysis, for redlined and non-redlined areas. Both lines rise from zero together at first, then diverge after about 250 days: redlined areas reach about 5 deaths per 1,000 by the end, while non-redlined areas level off at about 3.4."}
 
 ## Citation
 

@@ -48,7 +48,7 @@ In addition to a ripe political environment, horrible economic conditions, and a
 
 Figure 1: NDP Leadership Organizational Chart, 2010 (based on original chart by [*The Arabist*](https://arabist.net/blog/2011/1/31/the-whos-who-of-the-has-beens.html))
 
-![Figure 1: NDP Leadership Organizational Chart, 2010](jtws-12_fig1.png)
+![Figure 1: NDP Leadership Organizational Chart, 2010](jtws-12_fig1.png){fig-alt="Organizational chart of the National Democratic Party leadership in 2010. Chairman Hosni Mubarak is at the top, above a row of nine political bureau members including Secretary-General Safwat al-Sherif. Below the secretary-general sits an assistant secretary-general committee chaired by Gamal Mubarak, with Zakariya Azmi and Moufid Shehab, alongside fifteen committee secretaries for areas such as organizational affairs (Ahmed Ezz), media, indoctrination, legal affairs, membership, business, professionals, workers, peasants, foreign affairs, finance, women, youth, and local administration."}
 
 ## Citation
 

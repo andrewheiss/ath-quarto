@@ -15,11 +15,7 @@
             <ul class="talk-links">
                 <% for (const link of talk.links) { %>
                 <li class="talk-link">
-                    <% if (link.local) { %>
-                    <a href="<%- talk.path.substring(0, talk.path.lastIndexOf('/')) %>/<%- link.url %>">
-                    <% } else { %>
                     <a href="<%- link.url %>">
-                    <% } %>
                         <i class="<%- link.icon %>"></i> <%= link.name %>
                     </a>
                 </li>

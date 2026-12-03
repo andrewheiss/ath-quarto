@@ -65,9 +65,9 @@ This research note asks whether states issuing pandemic-era human rights treaty 
 
 ## Important figures
 
-![Figure 2a: Predicted effects of imposing specific emergency public health measures over first 15 months of the COVID pandemic, split by whether states formally derogated from the ICCPR](fig-preds-mfx-policies-1.png)
+![Figure 2a: Predicted effects of imposing specific emergency public health measures over first 15 months of the COVID pandemic, split by whether states formally derogated from the ICCPR](fig-preds-mfx-policies-1.png){fig-alt="Five line charts with credible interval ribbons, one per emergency public health measure (cancel public events, gathering restrictions, close public transit, movement, and international travel), showing the predicted probability of imposing the measure from April 2020 to June 2021 for states with and without a derogation in effect. States with a derogation are consistently more likely to impose each measure, most clearly for closing public transit (about 73% vs. 49% at the start) and movement restrictions (about 90% vs. 65%). Probabilities for transit and movement decline over time for both groups."}
 
-![Figure 3a: Predicted effects of imposing specific emergency public health measures over first 15 months of the COVID pandemic, split by whether states formally derogated from the ICCPR](fig-preds-mfx-human-rights-1.png)
+![Figure 3a: Predicted effects of imposing specific emergency public health measures over first 15 months of the COVID pandemic, split by whether states formally derogated from the ICCPR](fig-preds-mfx-human-rights-1.png){fig-alt="Four panels of point-and-interval plots of predicted probabilities by quarter from 2020 Q1 to 2021 Q2 for discriminatory policy, non-derogable rights, no time limit measures, and abusive enforcement, split by whether a derogation is in effect. For discriminatory policy, abusive enforcement, and no time limit measures, lines show each level of violation severity; no severity is the most likely outcome throughout, and no-time-limit violations are much less likely when a derogation is in effect (about 10% vs. 33% moderate). Violations of non-derogable rights stay rare, around 2-3%, regardless of derogation status."}
 
 ## Citation
 

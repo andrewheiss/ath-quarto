@@ -58,7 +58,7 @@ Foreign donors routinely use nongovernmental organizations (NGOs) to deliver for
 
 Figure 5: Predicted ODA (foreign aid) across a range of differences from average number of anti-NGO laws in an average country; dark line shows average of 500 draws from posterior distribution.
 
-![Figure 5: Predicted ODA (foreign aid) across a range of differences from average number of anti-NGO laws in an average country; dark line shows average of 500 draws from posterior distribution.](ngos-aid_fig5.png)
+![Figure 5: Predicted ODA (foreign aid) across a range of differences from average number of anti-NGO laws in an average country; dark line shows average of 500 draws from posterior distribution.](ngos-aid_fig5.png){fig-alt="Four line charts, each with a thick average line over many thin posterior draws, showing predicted foreign aid in the following year across differences from a country's average number of anti-NGO barriers, for total barriers, barriers to advocacy, barriers to entry, and barriers to funding. Aid falls steeply as barriers to advocacy increase, from about 600 million dollars to about 150 million; it declines slightly with total barriers and barriers to funding, and rises slightly with barriers to entry."}
 
 ## Citation
 

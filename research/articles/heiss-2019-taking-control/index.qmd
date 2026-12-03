@@ -58,7 +58,7 @@ A wave of legislative and regulatory crackdown on international nongovernmental 
 
 Figure 1: Relationship between institutional constraints, resource configurations, programmatic flexibility, and advocacy effects
 
-![Figure 1: Relationship between institutional constraints, resource configurations, programmatic flexibility, and advocacy effects](iga-19_fig1.png)
+![Figure 1: Relationship between institutional constraints, resource configurations, programmatic flexibility, and advocacy effects](iga-19_fig1.png){fig-alt="Causal diagram. Institutional constraints point to resource configuration, and both point to programmatic flexibility. Programmatic flexibility points to advocacy effects, which in turn point with a dotted arrow to future institutional constraints."}
 
 ## Citation
 

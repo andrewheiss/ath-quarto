@@ -53,15 +53,15 @@ Amid the academic and policy critiques of the United States 15-year push to elim
 
 Figure 1: Countries where NGOs work, excluding NGOs working only in the US
 
-![Figure 1: Countries where NGOs work, excluding NGOs working only in the US](jht-16_fig1.png)
+![Figure 1: Countries where NGOs work, excluding NGOs working only in the US](jht-16_fig1.png){fig-alt="Grayscale world map shading countries by the number of surveyed anti-trafficking NGOs working there, from 1 to 10 or more. The darkest countries, with 10 or more NGOs, include Canada, Mexico, the United Kingdom, Germany, Nigeria, Kenya, India, Thailand, and the Philippines; much of Europe, South America, Russia, Australia, and parts of Africa have moderate counts."}
 
 Figure 4: Embassies or foreign governments NGOs reported as active partners in the fight against human trafficking
 
-![Figure 4: Embassies or foreign governments NGOs reported as active partners in the fight against human trafficking](jht-16_fig4.png)
+![Figure 4: Embassies or foreign governments NGOs reported as active partners in the fight against human trafficking](jht-16_fig4.png){fig-alt="Back-to-back bar chart of countries named by NGOs as partners in anti-trafficking work. The left side counts mentions as any active partner and the right side counts mentions as the most active partner. The United States dominates both, named as a partner by 76.9% of NGOs and as the most active partner by 70.1%; the next most common partners, including the United Kingdom, Netherlands, France, and Norway, are named by 4-13% as partners but rarely as most active."}
 
 Figure 7: Average importance and positivity of US anti-TIP efforts across regions
 
-![Figure 7: Average importance and positivity of US anti-TIP efforts across regions](jht-16_fig7.png)
+![Figure 7: Average importance and positivity of US anti-TIP efforts across regions](jht-16_fig7.png){fig-alt="Two dot plots with error bars of NGO ratings of the United States in anti-trafficking efforts, by region (Asia and Oceania, Africa, Americas, Europe). In the top plot, importance ratings fall between somewhat important and most important, highest in Asia and Oceania and Africa and lowest in the Americas and Europe. In the bottom plot, positivity ratings are close to positive in every region, highest in Europe and lowest in Asia and Oceania."}
 
 ## Citation
 
