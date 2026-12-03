@@ -26,7 +26,7 @@ pub-info:
       url: https://stats.andrewheiss.com/silent-skywalk/notebook/manuscript.html
       icon: fa-solid fa-file-pdf
     - name: Final version
-      url: https://doi.org/10.1080/03050629.2024.2413965
+      url: https://doi.org/10.1177/08997640251348654
       icon: fa-solid fa-scroll
     - name: Code
       url: https://github.com/andrewheiss/silent-skywalk
