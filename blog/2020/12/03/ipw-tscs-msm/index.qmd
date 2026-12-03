@@ -232,7 +232,7 @@ This is just a regular linear regression model. I could run it with `lm()`, but 
 ```{r binary-model-naive}
 model_naive <- feols(happiness_policy ~ policy + log_gdp_cap + democracy + 
                        corruption + lag_happiness_policy + lag_policy | country + year,
-                data = happiness_binary)
+                data = happiness_binary, vcov = ~country)
 tidy(model_naive)
 ```
 
@@ -360,7 +360,7 @@ As before, we'll look at the effect of vacation time is on happiness without any
 ```{r continuous-model-naive}
 model_naive <- feols(happiness_vacation ~ vacation_days + log_gdp_cap + democracy + 
                        corruption + lag_happiness_vacation + lag_vacation_days | country + year,
-                data = happiness_data)
+                data = happiness_data, vcov = ~country)
 tidy(model_naive)
 ```
 

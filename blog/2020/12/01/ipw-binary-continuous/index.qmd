@@ -418,30 +418,30 @@ The **WeightIt** package also handles continuous weights. The syntax is a lot si
 
 ```{r weights-continuous-weightit}
 weights_weightit <- weightit(grant ~ income + health,  # Model grant amount with confounders
-                             data = grant_data, 
-                             stabilize = TRUE)
+                             data = grant_data)
 weights_weightit
 
 # See even more details here
 # summary(weights_weightit)
 
-# Not the same as the other methods :(
 head(weights_weightit$weights)
 ```
 
-However(!), for mathy reasons I don't understand, the weights it generates are not the same as what we get when doing it by hand or with `ipwpoint()`. In fact, they're almost exactly twice as large as the manual and `ipwpoint()` weights:
+::: {.callout-note}
+#### Update: {WeightIt} now matches!
+
+When I first wrote this post, `weightit()` generated continuous weights that were almost exactly twice as large as the manual and `ipwpoint()` weights, for mathy reasons I didn't understand. Newer versions of {WeightIt} (2.0+) scale them differently, so they're now nearly identical to the manual weights.
+:::
 
 ```{r}
 # Manual weights
 head(grant_data_ipw$ipw)
 
-# weightit() weights / 2
-head(weights_weightit$weights) / 2
+# weightit() weights
+head(weights_weightit$weights)
 ```
 
-Surely there's an argument to `weightit()` that I'm missing somewhere.
-
-Regardless, for more mathy reasons I don't understand, the ATE is identical even though the weights are roughly doubled:
+And the ATE is essentially the same as the other methods:
 
 ```{r model-weights-continuous-weightit}
 grant_data_weightit <- grant_data %>% 

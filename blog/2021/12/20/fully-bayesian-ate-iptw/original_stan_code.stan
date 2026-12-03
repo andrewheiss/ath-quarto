@@ -1,4 +1,4 @@
-// generated with brms 2.19.0
+// generated with brms 2.23.0
 functions {
 }
 data {
@@ -7,10 +7,10 @@ data {
   vector<lower=0>[N] weights;  // model weights
   int<lower=1> K;  // number of population-level effects
   matrix[N, K] X;  // population-level design matrix
+  int<lower=1> Kc;  // number of population-level effects after centering
   int prior_only;  // should the likelihood be ignored?
 }
 transformed data {
-  int Kc = K - 1;
   matrix[N, Kc] Xc;  // centered version of X without an intercept
   vector[Kc] means_X;  // column means of X before centering
   for (i in 2:K) {
@@ -19,12 +19,13 @@ transformed data {
   }
 }
 parameters {
-  vector[Kc] b;  // population-level effects
+  vector[Kc] b;  // regression coefficients
   real Intercept;  // temporary intercept for centered predictors
   real<lower=0> sigma;  // dispersion parameter
 }
 transformed parameters {
-  real lprior = 0;  // prior contributions to the log posterior
+  // prior contributions to the log posterior
+  real lprior = 0;
   lprior += normal_lpdf(b | 0, 2.5);
   lprior += student_t_lpdf(Intercept | 3, 0, 2.5);
   lprior += student_t_lpdf(sigma | 3, 0, 14.8)

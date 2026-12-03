@@ -15,7 +15,7 @@ bibliography: references.bib
 ---
 
 ```{r setup, include=FALSE}
-knitr::opts_chunk$set(fig.align = "center", fig.retina = 3,
+knitr::opts_chunk$set(fig.align = "center", fig.retina = 3, dev = "ragg_png",
                       out.width = "75%", collapse = TRUE)
 options(digits = 3, width = 90)
 ```
@@ -353,7 +353,7 @@ AMAZING. It's the same. It worked!
 
 With everything nice and proportional, let's make this plot a little fancier for teaching purposes. Since **eulerr** uses grid-based graphics, we can use it with [**patchwork**](https://patchwork.data-imaginist.com/) to add annotations (or combine it with other ggplot objects if we really wanted to):
 
-```{r nice-plot, fig.width=5, fig.height=6}
+```{r nice-plot, fig.width=5, fig.height=6, warning=FALSE}
 library(patchwork)  # For combining ggplot and grid elements
 library(grid)       # For making custom grid grobs
 library(latex2exp)  # For writing LaTeX-like text with grid plots
@@ -362,8 +362,9 @@ nice_plot <- plot(euler(all_pieces),
                   quantities = list(labels = LETTERS[1:7],
                                     fontfamily = "Roboto Condensed Light",
                                     fontsize = 16),
+                  # eulerr fills go in this order: Y, X1, X2, F, D, E, G
                   fills = list(fill = c("#7FDBFF", "grey30", "grey80",
-                                        "#FF851B", "#FF851B", "grey50", "#FF851B"),
+                                        "grey50", "#FF851B", "#FF851B", "#FF851B"),
                                alpha = c(1, 0.5, 0.5, 0.5, 0.5, 0.5, 0.35)),
                   labels = list(fontfamily = "Roboto Condensed",
                                 fontface = "bold", fontsize = 20))
@@ -398,7 +399,8 @@ In the diagram, areas D and E are uniquely accounted for by `X1` and `X2` respec
 ```{r plot-multicollinearity}
 plot(euler(all_pieces),
      quantities = LETTERS[1:7],
-     fills = c(rep("white", 5), rep("#FF4136", 2)))
+     # eulerr fills go in this order: Y, X1, X2, F, D, E, G
+     fills = c(rep("white", 3), "#FF4136", "white", "white", "#FF4136"))
 ```
 
 

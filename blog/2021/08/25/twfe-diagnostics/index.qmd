@@ -280,13 +280,13 @@ tidy(model_lm_robust)
 glance(model_lm_robust)
 ```
 
-The `feols()` function from [the **fixest** package](https://lrberge.github.io/fixest/) also works well, though you need to change one of the default settings to get the same SEs as Stata when you have a small sample with nested fixed effects like we have here. By default, `feols()` will nest the fixed effect errors (which is also what [Stata's `reghdfe` package](http://scorreia.com/software/reghdfe/) does), but you can tell it to use the full set of country and year fixed effect errors with the `dof` argument (thanks to [Grant McDermott](https://grantmcdermott.com/) for pointing this out!):
+The `feols()` function from [the **fixest** package](https://lrberge.github.io/fixest/) also works well, though you need to change one of the default settings to get the same SEs as Stata when you have a small sample with nested fixed effects like we have here. By default, `feols()` will nest the fixed effect errors (which is also what [Stata's `reghdfe` package](http://scorreia.com/software/reghdfe/) does), but you can tell it to use the full set of country and year fixed effect errors with the `ssc` argument (thanks to [Grant McDermott](https://grantmcdermott.com/) for pointing this out!):
 
 ```{r twfe-feols}
 model_feols <- feols(primary ~ treatment | country + year,
                      data = fpe_primary,
                      cluster = ~ country,
-                     dof = dof(fixef.K = "full"))
+                     ssc = ssc(fixef.K = "full"))
 tidy(model_feols)
 glance(model_feols)
 ```
@@ -315,7 +315,7 @@ model_lm_robust_sec <- lm_robust(secondary ~ treatment,
 model_feols_sec <- feols(secondary ~ treatment | country + year,
                          data = fpe_secondary,
                          cluster = ~ country,
-                         dof = dof(fixef.K = "full"))
+                         ssc = ssc(fixef.K = "full"))
 
 # Define the goodness-of-fit stats to include
 gof_stuff <- tribble(
@@ -682,7 +682,7 @@ For primary schools, if we cut the data off at 2000, the treatment effect is 31.
 
 For secondary schools, the treatment effect hovers around 0 is never statistically significant regardless of the cutoff year.
 
-```{r robust-exclude-later-years, fig.width=12, fig.height=5, out.width="100%"}
+```{r robust-exclude-later-years, fig.width=12, fig.height=5, out.width="100%", warning=FALSE}
 #| code-fold: true
 #| column: page-inset-right
 different_max_years_primary <- tibble(end_year = 2000:2015) %>%

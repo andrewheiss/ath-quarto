@@ -348,7 +348,7 @@ frac_logit_pred <- predictions(model_frac_logit3, newdata = data_to_predict)
 frac_logit_pred
 ```
 
-The `estimate` column here tells us the predicted or fitted value. When countries don't have a quota, the average proportion of women MPs is `r round(frac_logit_pred$estimate[[1]], 3)`; when they do have a quota, the average predicted proportion is `r round(frac_logit_pred$estimate[[1]], 3)`. That's a `r round((frac_logit_pred$estimate[[2]] - frac_logit_pred$estimate[[1]]) * 100, 2)` percentage point difference, which is really similar to what we found from Model 1. We can plot these marginal effects too and see that this difference is statistically significant:
+The `estimate` column here tells us the predicted or fitted value. When countries don't have a quota, the average proportion of women MPs is `r round(frac_logit_pred$estimate[[1]], 3)`; when they do have a quota, the average predicted proportion is `r round(frac_logit_pred$estimate[[2]], 3)`. That's a `r round((frac_logit_pred$estimate[[2]] - frac_logit_pred$estimate[[1]]) * 100, 2)` percentage point difference, which is really similar to what we found from Model 1. We can plot these marginal effects too and see that this difference is statistically significant:
 
 ```{r frac-logit-plot-predictions, warning=FALSE}
 ggplot(frac_logit_pred, aes(x = quota, y = estimate)) +
@@ -401,7 +401,7 @@ Finally, how do these fractional logistic regression coefficients compare to wha
 ```{r frac-logit-summary}
 modelsummary(list("OLS" = model_ols3,
                   "Fractional logit" = model_frac_logit3,
-                  "Fractional logit<br>(marginal effects)" = marginaleffects(model_frac_logit3)),
+                  "Fractional logit<br>(marginal effects)" = avg_slopes(model_frac_logit3)),
              gof_map = gof_stuff,
              fmt = 4,
              escape = FALSE)
@@ -467,7 +467,7 @@ In a beta distribution, the $a$ and the $b$ in that equation correspond to the `
 ggplot() +
   geom_function(fun = dbeta, args = list(shape1 = 6, shape2 = 4),
                 aes(color = "Beta(shape1 = 6, shape2 = 4)"),
-                size = 1) +
+                linewidth = 1) +
   scale_color_viridis_d(option = "plasma", name = "") +
   theme_clean() +
   theme(legend.position = "bottom")
@@ -479,16 +479,16 @@ The magic of—and most confusing part about—beta distributions is that you ca
 ggplot() +
   geom_function(fun = dbeta, args = list(shape1 = 6, shape2 = 4),
                 aes(color = "Beta(shape1 = 6, shape2 = 4)"),
-                size = 1) +
+                linewidth = 1) +
   geom_function(fun = dbeta, args = list(shape1 = 60, shape2 = 40),
                 aes(color = "Beta(shape1 = 60, shape2 = 40)"),
-                size = 1) +
+                linewidth = 1) +
   geom_function(fun = dbeta, args = list(shape1 = 9, shape2 = 1),
                 aes(color = "Beta(shape1 = 9, shape2 = 1)"),
-                size = 1) +
+                linewidth = 1) +
   geom_function(fun = dbeta, args = list(shape1 = 2, shape2 = 11),
                 aes(color = "Beta(shape1 = 2, shape2 = 11)"),
-                size = 1) +
+                linewidth = 1) +
   scale_color_viridis_d(option = "plasma", end = 0.8, name = "",
                         guide = guide_legend(nrow = 2)) +
   theme_clean() +
@@ -597,16 +597,16 @@ R has built-in support for the shape-based beta distribution with things like `d
 beta_shapes <- ggplot() +
   geom_function(fun = dbeta, args = list(shape1 = 6, shape2 = 4),
                 aes(color = "dbeta(shape1 = 6, shape2 = 4)"),
-                size = 1) +
+                linewidth = 1) +
   geom_function(fun = dbeta, args = list(shape1 = 60, shape2 = 40),
                 aes(color = "dbeta(shape1 = 60, shape2 = 40)"),
-                size = 1) +
+                linewidth = 1) +
   geom_function(fun = dbeta, args = list(shape1 = 9, shape2 = 1),
                 aes(color = "dbeta(shape1 = 9, shape2 = 1)"),
-                size = 1) +
+                linewidth = 1) +
   geom_function(fun = dbeta, args = list(shape1 = 2, shape2 = 11),
                 aes(color = "dbeta(shape1 = 2, shape2 = 11)"),
-                size = 1) +
+                linewidth = 1) +
   scale_color_viridis_d(option = "plasma", end = 0.8, name = "",
                         guide = guide_legend(ncol = 1)) +
   labs(title = "Shape-based beta distributions") +
@@ -616,16 +616,16 @@ beta_shapes <- ggplot() +
 beta_mu_phi <- ggplot() +
   geom_function(fun = dprop, args = list(mean = 0.6, size = 10),
                 aes(color = "dprop(mean = 0.6, size = 10)"),
-                size = 1) +
+                linewidth = 1) +
   geom_function(fun = dprop, args = list(mean = 0.6, size = 100),
                 aes(color = "dprop(mean = 0.6, size = 100)"),
-                size = 1) +
+                linewidth = 1) +
   geom_function(fun = dprop, args = list(mean = 0.9, size = 10),
                 aes(color = "dprop(mean = 0.9, size = 10)"),
-                size = 1) +
+                linewidth = 1) +
   geom_function(fun = dprop, args = list(mean = 0.154, size = 13),
                 aes(color = "dprop(mean = 0.154, size = 13)"),
-                size = 1) +
+                linewidth = 1) +
   scale_color_viridis_d(option = "plasma", end = 0.8, name = "",
                         guide = guide_legend(ncol = 1)) +
   labs(title = "Mean- and precision-based beta distributions") +
@@ -716,11 +716,11 @@ quota_title <- paste0("dprop(mean = plogis(", round(beta_mu_intercept, 2),
 ggplot(data = tibble(x = 0:1), aes(x = x)) +
   geom_density(data = vdem_2015_fake0, 
                aes(x = prop_fem, fill = quota), alpha = 0.5, color = NA) +
-  stat_function(fun = dprop, size = 1,
+  stat_function(fun = dprop, linewidth = 1,
                 args = list(size = exp(beta_phi_intercept), 
                             mean = plogis(beta_mu_intercept)),
                 aes(color = no_quota_title)) +
-  stat_function(fun = dprop, size = 1,
+  stat_function(fun = dprop, linewidth = 1,
                 args = list(size = exp(beta_phi_intercept + beta_phi_quota), 
                             mean = plogis(beta_mu_intercept + beta_mu_quota)),
                 aes(color = quota_title)) +
@@ -763,11 +763,11 @@ quota_title <- paste0("dprop(mean = plogis(", round(beta_mu_intercept, 2),
 ggplot(data = tibble(x = 0:1), aes(x = x)) +
   geom_density(data = vdem_2015_fake0, 
                aes(x = prop_fem, fill = quota), alpha = 0.5, color = NA) +
-  stat_function(fun = dprop, size = 1,
+  stat_function(fun = dprop, linewidth = 1,
                 args = list(size = beta_phi, 
                             mean = plogis(beta_mu_intercept)),
                 aes(color = no_quota_title)) +
-  stat_function(fun = dprop, size = 1,
+  stat_function(fun = dprop, linewidth = 1,
                 args = list(size = beta_phi, 
                             mean = plogis(beta_mu_intercept + beta_mu_quota)),
                 aes(color = quota_title)) +
@@ -907,7 +907,7 @@ But it would be great if we could visualize these predictions! What do the poste
 ::: {.callout-note}
 ### marginaleffects
 
-**marginaleffects** can also handle all this with its [`comparisons()`](https://marginaleffects.com/articles/comparisons.html) and [`hypotheses()`](https://marginaleffects.com/articles/hypothesis.html) functions—[even with Bayesian models](https://marginaleffects.com/articles/brms.html)!
+**marginaleffects** can also handle all this with its [`comparisons()`](https://marginaleffects.com/chapters/comparisons.html) and [`hypotheses()`](https://marginaleffects.com/chapters/hypothesis.html) functions—[even with Bayesian models](https://marginaleffects.com/bonus/brms.html)!
 :::
 
 We'll use `epred_draws()` from **tidybayes** to plug in a hypothetical dataset and generate predictions, as we did with previous models. Only this time, instead of getting a single predicted value for each level of `quota`, we'll get 4,000. The `epred_draws()` (like all **tidybayes** functions) returns a long tidy data frame, so it's really easy to plot with ggplot:
@@ -1310,7 +1310,7 @@ A 1%/99% value is 4.6 as a logit, while 0.01%/99.99% is 9. Most of the proportio
 tibble(x = seq(-8, 8, by = 0.1)) %>% 
   mutate(y = plogis(x)) %>% 
   ggplot(aes(x = x, y = y)) +
-  geom_line(size = 1) +
+  geom_line(linewidth = 1) +
   labs(x = "Logit scale", y = "Probability scale") +
   theme_clean()
 ```

@@ -903,13 +903,7 @@ mfx_sq |>
   summarize(avg_slope = mean(estimate))
 ```
 
-Or we can feed a `marginaleffects` object to `summary()`, which will calculate the correct uncertainty statistics, like the standard errors:
-
-```{r ame-mfx-3}
-summary(mfx_sq)
-```
-
-Alternatively, we can use `avg_slopes()` instead of `slopes(...) |> summary()` to do the averaging automatically:
+Or we can use `avg_slopes()` to do the averaging automatically, which will also calculate the correct uncertainty statistics, like the standard errors:
 
 ```{r ame-mfx-avg-slopes}
 avg_slopes(model_sq)
@@ -1190,7 +1184,7 @@ Because we're working with the AME, we have an `estimate` column with instantane
 ```{r game-mfx}
 # We'll specify variables = "public_sector_corruption" here to filter the
 # marginal effects results. If we don't we'll get dozens of separate marginal
-# effects later when using summary() for each of the coefficients, interactions,
+# effects later when averaging them with `by` for each of the coefficients, interactions,
 # and cross-region contrasts
 mfx_logit_fancy <- model_logit_fancy |> 
   slopes(variables = "public_sector_corruption")
@@ -1614,8 +1608,8 @@ We've already seen two different functions for generating predictions when we pl
 
 I won't go into a ton of detail here about the differences between the two approaches to predictions and contrasts, mostly because pretty much everything we've looked at so far applies to both. Instead, you should look at Vincent's excellent vignettes for **marginaleffects**:
 
-- [Predictions](https://marginaleffects.com/articles/predictions.html)
-- [Comparisons](https://marginaleffects.com/articles/comparisons.html)
+- [Predictions](https://marginaleffects.com/chapters/predictions.html)
+- [Comparisons](https://marginaleffects.com/chapters/comparisons.html)
 
 And the equally excellent vignettes for **emmeans**:
 
