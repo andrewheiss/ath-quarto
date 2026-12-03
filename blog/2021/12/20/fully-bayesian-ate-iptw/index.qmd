@@ -202,7 +202,7 @@ make_stancode(
 
 Next we need to make some minor adjustments to the Stan code. You can also download a complete version of all these changes in this .zip file:
 
-- [<i class="fas fa-file-archive"></i>&ensp;`modified-stan-stuff.zip`](modified-stan-stuff.zip)
+- [{{< fa file-zipper >}}&ensp;`modified-stan-stuff.zip`](modified-stan-stuff.zip)
 
 Here's what needs to change:
 
