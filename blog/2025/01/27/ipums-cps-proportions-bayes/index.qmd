@@ -30,7 +30,6 @@ resources:
   - "synthetic_data.csv"
 
 bibliography: references.bib
-csl: chicago-author-date.csl
 
 doi: 10.59350/8ws3f-1fd56
 citation: true

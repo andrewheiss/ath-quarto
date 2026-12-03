@@ -12,7 +12,6 @@ categories:
 resources:
   - "mosquito_nets_v2.csv"
 bibliography: references.bib
-csl: chicago-author-date.csl
 format:
   html: 
     shift-heading-level-by: 1
