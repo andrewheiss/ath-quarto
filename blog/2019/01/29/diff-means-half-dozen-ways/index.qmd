@@ -373,7 +373,7 @@ Writing Stan code by hand is tricky since it requires that you essentially learn
 
 There aren’t really any cool front end packages for running non-regression analyses with Stan from R (there is [Rasmus Bååth’s Bayesian First Aid package](http://www.sumsar.net/blog/2014/02/bayesian-first-aid-one-sample-t-test/), but it uses JAGS and hasn’t been updated in a while and I want to use Stan like the cool kids), but you can actually calculate differences in means with regression, which means we can approximate frequentist t-tests without writing any Stan code.
 
-[This blog post by Matti Vuorre](https://vuorre.netlify.com/post/2017/01/02/how-to-compare-two-groups-with-robust-bayesian-estimation-using-r-stan-and-brms/) is a masterpiece and clearly explains the rationale behind how and why you can use regression for t-tests. This code here is adapted from his stuff.
+[This blog post by Matti Vuorre](https://vuorre.com/posts/how-to-compare-two-groups-with-robust-bayesian-estimation-using-r-stan-and-brms/) is a masterpiece and clearly explains the rationale behind how and why you can use regression for t-tests. This code here is adapted from his stuff.
 
 First, we’ll set a bunch of Monte Carlo parameters:
 
@@ -480,7 +480,7 @@ knitr::include_graphics("dists-ggplot-1.png")
 
 ### Regression, assuming unequal variances
 
-We can also use regression to estimate the difference in means under the assumption that group variances are different. Here, following [Matti Vuorre](https://vuorre.netlify.com/post/2017/01/02/how-to-compare-two-groups-with-robust-bayesian-estimation-using-r-stan-and-brms/#equal-variances-model), we need to model the variance (or sigma) in each group, and we need to specify a prior for that term (I chose `cauchy(0, 1`). We do this by specifying two formulas in `brm()`.
+We can also use regression to estimate the difference in means under the assumption that group variances are different. Here, following [Matti Vuorre](https://vuorre.com/posts/how-to-compare-two-groups-with-robust-bayesian-estimation-using-r-stan-and-brms/#equal-variances-model), we need to model the variance (or sigma) in each group, and we need to specify a prior for that term (I chose `cauchy(0, 1`). We do this by specifying two formulas in `brm()`.
 
 ``` r
 brms_uneq <- brm(
@@ -509,7 +509,7 @@ brms_uneq_tidy
 ## 4 b_sigma_genreAction  -0.0199    0.0702   -0.161     0.113
 ```
 
-For mathy reasons (again, [see Matti Vourre’s post](https://vuorre.netlify.com/post/2017/01/02/how-to-compare-two-groups-with-robust-bayesian-estimation-using-r-stan-and-brms/#unequal-variances-model)), the sigma terms are on a log scale, so we need to exponentiate them back to the scale of the data.
+For mathy reasons (again, [see Matti Vourre’s post](https://vuorre.com/posts/how-to-compare-two-groups-with-robust-bayesian-estimation-using-r-stan-and-brms/#unequal-variances-model)), the sigma terms are on a log scale, so we need to exponentiate them back to the scale of the data.
 
 ``` r
 brms_uneq_tidy %>% 
@@ -529,7 +529,7 @@ Here, the interpretation for the intercept and action coefficients are the same 
 
 ### Regression, BEST
 
-A more robust way of estimating group differences Bayesianly is to use John Kruschke’s [Bayesian Estimation Supersedes the t Test (BEST)](https://psycnet.apa.org/doi/10.1037/a0029146) method. I’m 100% not going into the nitty gritty details of this ([Matti Vuorre has, though](https://vuorre.netlify.com/post/2017/01/02/how-to-compare-two-groups-with-robust-bayesian-estimation-using-r-stan-and-brms/#robust-bayesian-estimation)). In the most simplest terms, the only difference between BEST and the unequal variance regression above is that we model the data with a t distribution, which means we have a new parameter, $\nu$ (nu), that changes the normality of the distribution (i.e. the degrees of freedom parameter in a t distribution). Kruschke uses an exponential prior with a rate of 1/29 in his paper, so we do too. It looks like this:
+A more robust way of estimating group differences Bayesianly is to use John Kruschke’s [Bayesian Estimation Supersedes the t Test (BEST)](https://psycnet.apa.org/doi/10.1037/a0029146) method. I’m 100% not going into the nitty gritty details of this ([Matti Vuorre has, though](https://vuorre.com/posts/how-to-compare-two-groups-with-robust-bayesian-estimation-using-r-stan-and-brms/#robust-bayesian-estimation)). In the most simplest terms, the only difference between BEST and the unequal variance regression above is that we model the data with a t distribution, which means we have a new parameter, $\nu$ (nu), that changes the normality of the distribution (i.e. the degrees of freedom parameter in a t distribution). Kruschke uses an exponential prior with a rate of 1/29 in his paper, so we do too. It looks like this:
 
 ``` r
 ggplot(data = tibble(x = c(0, 100)), aes(x = x)) +

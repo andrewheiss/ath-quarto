@@ -237,7 +237,7 @@ tidy(model_net_weightit)
 
 Inverse probability weights work with continuous treatment variables too, but the math is a ~~little~~ lot trickier. For this example, we'll generate a DAG for a hypothetical program where poorer families are given cash grants that they can spend on malaria prevention supplies, like mosquito nets, chemical treatments, and medication. It's a voluntary program—people self select into it, and we'll assume that people with lower health scores and lower income will sign up. The amount of the grant depends on income.
 
-The treatment here is continuous: people get different amounts of anti-malaria grant money. For the sake of simplicity here, everyone gets some grant money. I'm not even going to try multilevel zero-inflated models or anything ([though those are cool!](https://vuorre.netlify.app/post/2019/02/18/analyze-analog-scale-ratings-with-zero-one-inflated-beta-models/)).
+The treatment here is continuous: people get different amounts of anti-malaria grant money. For the sake of simplicity here, everyone gets some grant money. I'm not even going to try multilevel zero-inflated models or anything ([though those are cool!](https://vuorre.com/posts/analyze-analog-scale-ratings-with-zero-one-inflated-beta-models/)).
 
 The DAG looks the same as before (since we're trying to keep things super simple here):
 
