@@ -16,8 +16,6 @@ categories:
     - NGO regulations
     - Human rights
 pub-info:
-  reference: >-
-    <a href="http://www.suparnachaudhry.com/">Suparna Chaudhry</a> and <strong>Andrew Heiss</strong>, “Closing Space and the Restructuring of Global Activism: Causes and Consequences of the Global Crackdown on NGOs,” chap. 2 in <em>Beyond the Boomerang: New Patterns in Transcalar Advocacy</em>, eds. Christopher L. Pallas and Elizabeth Bloodgood (Tuscaloosa, AL: University of Alabama Press, 2022).
   links:
   - name: Preprint (PDF)
     url: 2021-chaudhry-heiss-closing-space.pdf
@@ -36,11 +34,23 @@ pub-info:
     icon: fa-brands fa-github
   - name: Add to Zotero
     url: https://www.zotero.org/save?type=isbn&q=9780817321147
-    icon: ai ai-zotero
+    icon: fa-solid fa-book-bookmark
 haiku:
   - Governments threatened—
   - NGO regulations
   - shift funding; missions.
+citation:
+  title: "Closing space and the restructuring of global activism: Causes and consequences of the global crackdown on NGOs"
+  type: "chapter"
+  container-title: "Beyond the boomerang: New patterns in transcalar advocacy"
+  chapter-number: 2
+  editor:
+    - "Christopher L. Pallas"
+    - "Elizabeth Bloodgood"
+  publisher: "University of Alabama Press"
+  publisher-place: "Tuscaloosa, AL"
+  isbn: "9780817321147"
+  issued: 2022
 ---
 
 ## Important figure
@@ -48,22 +58,3 @@ haiku:
 Figure 1: 2017 CIVICUS Monitor civic space ratings
 
 ![Figure 1: 2017 CIVICUS Monitor civic space ratings](output/civicus_map.png)
-
-
-## Citation
-
-<p class="buttons" style="text-align:center;">
-<a class="btn btn-danger" target="_blank" href="https://www.zotero.org/save?type=isbn&q=9780817321147">{{< ai zotero >}}&emsp;Add to Zotero {{< fa square-arrow-up-right >}}</a>
-</p>
-
-```bibtex
-@incollection{ChaudhryHeiss:2022,
-    Address = {Tuscaloosa, AL},
-    Author = {Suparna Chaudhry and Andrew Heiss},
-    Booktitle = {Beyond the Boomerang: New Patterns in Transcalar Advocacy},
-    Editor = {Christopher L. Pallas and Elizabeth Bloodgood},
-    Publisher = {University of Alabama Press},
-    Title = {Closing Space and the Restructuring of Global Activism: Causes and Consequences of the Global Crackdown on {NGOs}},
-    Chapter = {2},
-    Year = {2022}}
-```

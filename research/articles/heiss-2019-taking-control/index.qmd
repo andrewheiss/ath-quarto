@@ -15,8 +15,6 @@ categories:
   - Mixed methods
   - Survey
 pub-info:
-  reference: >-
-    <strong>Andrew Heiss</strong>, “Taking Control of Regulations: How International Advocacy NGOs Shape the Regulatory Environments of their Target Countries,” <em>Interest Groups and Advocacy</em> 8, no. 3 (September 2019): 356–75, doi: <a href="https://doi.org/10.1057/s41309-019-00061-0"><code>10.1057/s41309-019-00061-0</code></a>
   links:
   - name: Preprint
     url: 2019-heiss-taking-control-of-regulations.pdf
@@ -31,9 +29,12 @@ pub-info:
   - name: Data
     url: https://github.com/andrewheiss/taking-control-of-regulations/tree/master/data
     icon: fa-solid fa-table
+  - name: Read-only PDF
+    url: https://rdcu.be/bRhne
+    icon: fa-solid fa-file-pdf
   - name: Add to Zotero
     url: https://www.zotero.org/save?type=doi&q=10.1057/s41309-019-00061-0
-    icon: ai ai-zotero
+    icon: fa-solid fa-book-bookmark
   extra: >-
     Presented at the workshop on Interest Groups, International Organizations, and Global Problem-Solving Capacity, Stockholm University, Sweden, June 2018, organized by Elizabeth Bloodgood and Lisa Dellmuth
 doi: 10.1057/s41309-019-00061-0
@@ -41,14 +42,15 @@ haiku:
   - Flexibility—
   - what lets NGOs reshape
   - host environment.
+citation:
+  title: "Taking control of regulations: How international advocacy NGOs shape the regulatory environments of their target countries"
+  type: "article-journal"
+  container-title: "Interest Groups and Advocacy"
+  volume: 8
+  issue: 3
+  page: "356-375"
+  issued: "2019-09"
 ---
-
-## Important links
-
-- [Paper (preprint)](2019-heiss-taking-control-of-regulations.pdf)
-- [GitHub repository](https://github.com/andrewheiss/taking-control-of-regulations)
-- [Read-only PDF](https://rdcu.be/bRhne)
-
 
 ## Abstract
 
@@ -60,23 +62,3 @@ A wave of legislative and regulatory crackdown on international nongovernmental 
 Figure 1: Relationship between institutional constraints, resource configurations, programmatic flexibility, and advocacy effects
 
 ![Figure 1: Relationship between institutional constraints, resource configurations, programmatic flexibility, and advocacy effects](iga-19_fig1.png)
-
-
-## Citation
-
-<p class="buttons" style="text-align:center;">
-<a class="btn btn-danger" target="_blank" href="https://www.zotero.org/save?type=doi&q=10.1057/s41309-019-00061-0">{{< ai zotero >}}&emsp;Add to Zotero {{< fa square-arrow-up-right >}}</a>
-</p>
-
-```bibtex
-@article{Heiss:2019,
-    Author = {Andrew Heiss},
-    Doi = {10.1057/s41309-019-00061-0},
-    Journal = {Interest Groups and Advocacy},
-    Month = {9},
-    Number = {3},
-    Pages = {356--375},
-    Title = {Taking Control of Regulations: How International Advocacy {NGOs} Shape the Regulatory Environments of their Target Countries},
-    Volume = {8},
-    Year = {2019}}
-```

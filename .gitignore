@@ -10,6 +10,10 @@ _site/
 **/*_cache/*
 /_freeze/
 
+# Ignore these generated metadata files (made by 
+# html/research/build-references.lua)
+/research/*/*/_metadata.yml
+
 # Miscellaneous stuff
 design-assets/*
 static/etc/*

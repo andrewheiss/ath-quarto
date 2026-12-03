@@ -1,7 +1,13 @@
 project:
   type: website
 
-  preview: 
+  # Use citeproc to build each research item's correctly formatted reference
+  # from its `citation:` metadata so I don't have to manually make these
+  # anymore. This writes gitignored research/*/*/_metadata.yml files that Quarto
+  # then looks at when building the site
+  pre-render: html/research/build-references.lua
+
+  preview:
     port: 5555
     browser: true
     watch-inputs: true

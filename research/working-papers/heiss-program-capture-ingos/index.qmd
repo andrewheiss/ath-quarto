@@ -15,8 +15,6 @@ categories:
   - Mixed methods
   - Survey
 pub-info:
-  reference: >-
-    <strong>Andrew Heiss</strong>, “‘Some State Officials Want Your Services’: International NGO Responses to Authoritarian Program Capture Regulation”
   links:
   - name: Code
     url: https://github.com/andrewheiss/program-capture-ingos
@@ -25,8 +23,10 @@ pub-status:
   status: Revising
   class: info
   icon: fa-solid fa-rotate
+citation:
+  title: "‘Some state officials want your services’: International NGO responses to authoritarian program capture regulations"
+  type: "manuscript"
+  genre: "Working paper"
+  issued: "2023-02"
 ---
 
-## Important links
-
-- [GitHub repository](https://github.com/andrewheiss/program-capture-ingos)

@@ -26,9 +26,12 @@ pub-info:
     url: 2013-seminar-heiss-undemocratic-leaders-poster.pdf
     icon: fa-solid fa-square
     local: true
-  reference: >-
-    “Explaining Support for Undemocratic Leaders in Democracies in the Middle East”<br>Replication and extension of Amaney Jamal and Mark Tessler. 2008. <a href="https://www.princeton.edu/~ajamal/Jamal_Tessler.97-110.pdf">“Attitudes in the Arab World."</a> <em>Journal of Democracy</em> 19, no. 1 (January): 97–110.
   extra: >-
-    Prepared for PolSci 733, Maximum Likelihood Estimation, Duke University (taught by <a href="http://mdwardlab.com/">Mike Ward</a>)
+    Replication and extension of Amaney Jamal and Mark Tessler. 2008. <a href="https://www.princeton.edu/~ajamal/Jamal_Tessler.97-110.pdf">“Attitudes in the Arab World."</a> <em>Journal of Democracy</em> 19, no. 1 (January): 97–110.<br>Prepared for PolSci 733, Maximum Likelihood Estimation, Duke University (taught by <a href="http://mdwardlab.com/">Mike Ward</a>)
+citation:
+  title: "Explaining support for undemocratic leaders in democracies in the Middle East"
+  type: "manuscript"
+  genre: "Seminar paper"
+  issued: "2013-04"
 ---
 

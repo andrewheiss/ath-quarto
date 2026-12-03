@@ -15,8 +15,6 @@ categories:
   - Topic modeling
   - NGOs
 pub-info:
-  reference: >-
-    "Discovering Discourse: The Relationship between Media and NGOs in Egypt between 2011–13" (with Ken Rogerson, Duke University)
   links:
   - name: PDF
     url: 2014-heiss-rogerson-discourse.pdf
@@ -27,4 +25,9 @@ pub-info:
     icon: fa-brands fa-github
   extra: >-
     Presented at the annual meetings of the Southern Political Science Association (SPSA), New Orleans, LA, January 2014; and the International Studies Association (ISA), Toronto, Canada, March 2014
+citation:
+  title: "Discovering discourse: The relationship between media and NGOs in Egypt between 2011–13"
+  type: "manuscript"
+  genre: "Working paper"
+  issued: "2014-03"
 ---

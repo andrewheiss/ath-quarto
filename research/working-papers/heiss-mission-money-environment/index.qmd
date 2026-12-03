@@ -15,8 +15,6 @@ categories:
   - Mixed methods
   - Survey
 pub-info:
-  reference: >-
-    <strong>Andrew Heiss</strong>, “‘We Changed Our Strategy… Without Losing Our Values, Vision and Mission’: Mission, Money, and the Practical Operating Environment for International NGOs”
   links:
   - name: Code
     url: https://github.com/andrewheiss/mission-money-environment
@@ -25,8 +23,10 @@ pub-status:
   status: Revising
   class: info
   icon: fa-solid fa-rotate
+citation:
+  title: "‘We changed our strategy… without losing our values, vision and mission’: Mission, money, and the practical operating environment for international NGOs"
+  type: "manuscript"
+  genre: "Working paper"
+  issued: "2023-02"
 ---
 
-## Important links
-
-- [GitHub repository](https://github.com/andrewheiss/mission-money-environment)

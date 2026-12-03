@@ -35,7 +35,9 @@
     $if(pub-info)$
     <div class="project-details">
         <div class="publication-content">
-            <p>$pub-info.reference$</p>
+            $if(pub-reference)$
+            <p>$pub-reference$</p>
+            $endif$
         </div>
         $if(pub-info.links)$
         <ul class="project-links">

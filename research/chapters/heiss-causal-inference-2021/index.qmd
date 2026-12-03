@@ -11,8 +11,6 @@ categories:
   - Causal inference
   - Methods
 pub-info:
-  reference: >-
-    <strong>Andrew Heiss</strong>, “Causal Inference,” chap. 10 in <em>R for Political Data Science: A Practical Guide</em>, ed. Francisco Urdinez and Andrés Cruz (Boca Raton, Florida: Chapman and Hall / CRC, 2021), 235–274, doi: <a href="https://doi.org/10.1201/9781003010623-10"><code>10.1201/9781003010623-10</code></a>.
   links:
   - name: Preprint
     url: "10-causal-inference.pdf"
@@ -26,11 +24,24 @@ pub-info:
     icon: fa-brands fa-github
   - name: Add to Zotero
     url: https://www.zotero.org/save?type=doi&q=10.1201/9781003010623-10
-    icon: ai ai-zotero
+    icon: fa-solid fa-book-bookmark
 haiku:
   - DAGs, inference, R!
   - Observational data?
   - Tell causal stories!
+citation:
+  title: "Causal inference"
+  doi: "10.1201/9781003010623-10"
+  type: "chapter"
+  container-title: "R for political data science: A practical guide"
+  chapter-number: 10
+  editor:
+    - "Francisco Urdinez"
+    - "Andrés Cruz"
+  page: "235-274"
+  publisher: "Chapman and Hall/CRC"
+  publisher-place: "Boca Raton, FL"
+  issued: 2021
 ---
 
 ## Abstract
@@ -47,24 +58,3 @@ Figure 6: More complicated DAG showing the relationship between campaign spendin
 Figure 17: Adjustment set to identify the relationship between mosquito net use and malaria risk
 
 ![Figure 17: Adjustment set to identify the relationship between mosquito net use and malaria risk](mosquito-dag-adjusted.png)
-
-
-## Citation
-
-<p class="buttons" style="text-align:center;">
-<a class="btn btn-danger" target="_blank" href="https://www.zotero.org/save?type=doi&q=10.1201/9781003010623-10">{{< ai zotero >}}&emsp;Add to Zotero {{< fa square-arrow-up-right >}}</a>
-</p>
-
-```bibtex
-@incollection{Heiss:2021,
-    address = {Boca Raton, Florida},
-    author = {Andrew Heiss},
-    booktitle = {R for Political Data Science: A Practical Guide},
-    chapter = {10},
-    doi = {10.1201/9781003010623-10},
-    editor = {Francisco Urdinez and Andr{\'e}s Cruz},
-    pages = {235--274},
-    publisher = {{Chapman and Hall} / CRC},
-    title = {Causal Inference},
-    year = {2021}}
-```

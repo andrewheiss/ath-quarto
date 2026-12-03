@@ -15,8 +15,6 @@ categories:
   - Survey
   - Human trafficking
 pub-info:
-  reference: >-
-    <strong>Andrew Heiss</strong> and Judith G. Kelley, “From the Trenches: A Global Survey of Anti-TIP NGOs and their Views of US Efforts,” <em>Journal of Human Trafficking</em> 3, no. 3 (2017): 1500–1528, doi: <a href="http://doi.org/10.1080/23322705.2016.1199241"><code>10.1080/23322705.2016.1199241</code></a>.
   links:
   - name: Preprint
     url: 2016-heiss-kelley-anti-tip-ngos.pdf
@@ -33,12 +31,20 @@ pub-info:
     icon: fa-solid fa-table
   - name: Add to Zotero
     url: https://www.zotero.org/save?type=doi&q=10.1080/23322705.2016.1199241
-    icon: ai ai-zotero
+    icon: fa-solid fa-book-bookmark
 doi: 10.1080/23322705.2016.1199241
 haiku:
   - Big sector survey—
   - NGOs like U.S. work
   - fighting trafficking.
+citation:
+  title: "From the trenches: A global survey of anti-TIP NGOs and their views of US efforts"
+  type: "article-journal"
+  container-title: "Journal of Human Trafficking"
+  volume: 3
+  issue: 3
+  page: "231-254"
+  issued: 2017
 ---
 
 ## Abstract
@@ -59,22 +65,3 @@ Figure 4: Embassies or foreign governments NGOs reported as active partners in t
 Figure 7: Average importance and positivity of US anti-TIP efforts across regions
 
 ![Figure 7: Average importance and positivity of US anti-TIP efforts across regions](jht-16_fig7.png)
-
-
-## Citation
-
-<p class="buttons" style="text-align:center;">
-<a class="btn btn-danger" target="_blank" href="https://www.zotero.org/save?type=doi&q=10.1080/23322705.2016.1199241">{{< ai zotero >}}&emsp;Add to Zotero {{< fa square-arrow-up-right >}}</a>
-</p>
-
-```bibtex
-@article{HeissKelley:2017,
-  Author = {Andrew Heiss and Judith G. Kelley},
-  Doi = {10.1080/23322705.2016.1199241},
-  Journal = {Journal of Human Trafficking},
-  Number = {3},
-  Pages = {231--254},
-  Title = {From the Trenches: A Global Survey of Anti-{TIP} {NGOs} and their Views of {US} Efforts},
-  Volume = {3},
-  Year = {2017}}
-```

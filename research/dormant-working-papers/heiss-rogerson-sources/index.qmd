@@ -15,8 +15,6 @@ categories:
   - Topic modeling
   - NGOs
 pub-info:
-  reference: >-
-    "Sources of Advocacy: When Does the Media Give Voice to Egyptian Advocacy NGOs?" (with Ken Rogerson, Duke University)
   links:
   - name: PDF
     url: 2014-heiss-rogerson-sources.pdf
@@ -27,4 +25,9 @@ pub-info:
     icon: fa-brands fa-github
   extra: >-
     Presented at the annual meeting of the American Political Science Association (APSA), Washington, DC, August 2014
+citation:
+  title: "Sources of advocacy: When does the media give voice to Egyptian advocacy NGOs?"
+  type: "manuscript"
+  genre: "Working paper"
+  issued: "2014-08"
 ---

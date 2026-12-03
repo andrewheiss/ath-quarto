@@ -15,8 +15,6 @@ categories:
   - NGO regulations
   - Civil society
 pub-info:
-  reference: >-
-    <strong>Andrew Heiss</strong> and Judith G. Kelley, “Between a Rock and a Hard Place: International NGOs and the Dual Pressures of Donors and Host Governments,” <em>Journal of Politics</em> 79, no. 2 (April 2017): 732–41, doi: <a href="http://doi.org/10.1086/691218"><code>10.1086/691218</code></a>.
   links:
   - name: Preprint
     url: 2017-heiss-kelley-ingos-donors-governments.pdf
@@ -30,12 +28,20 @@ pub-info:
     icon: fa-brands fa-github
   - name: Add to Zotero
     url: https://www.zotero.org/save?type=doi&q=10.1086/691218
-    icon: ai ai-zotero
+    icon: fa-solid fa-book-bookmark
 doi: 10.1086/691218
 haiku:
   - "Donors and targets:"
   - "institutional constraints"
   - "limit NGOs."
+citation:
+  title: "Between a rock and a hard place: International NGOs and the dual pressures of donors and host governments"
+  type: "article-journal"
+  container-title: "Journal of Politics"
+  volume: 79
+  issue: 2
+  page: "732-741"
+  issued: "2017-04"
 ---
 
 ## Abstract
@@ -55,23 +61,3 @@ Figure 2: The dual environmental constraints confronting INGOs
 - Sarah Sunn Bush, *The Taming of Democracy Assistance: Why Democracy Promotion Does Not Confront Dictators* (Cambridge, UK: Cambridge University Press, 2015), doi: [`10.1017/cbo9781107706934`](https://doi.org/10.1017/cbo9781107706934).
 - Jessica C. Teets, *Civil Society under Authoritarianism: The China Model* (New York: Cambridge University Press, 2014), doi: [`10.1017/cbo9781139839396`](https://doi.org/10.1017/cbo9781139839396).
 - Amanda Murdie, *Help or Harm: The Human Security Effects of International NGOs* (Stanford: Stanford University Press, 2014), doi: [`10.2307/j.ctvqsdpq8`](https://doi.org/10.2307/j.ctvqsdpq8).
-
-
-## Citation
-
-<p class="buttons" style="text-align:center;">
-<a class="btn btn-danger" target="_blank" href="https://www.zotero.org/save?type=doi&q=10.1086/691218">{{< ai zotero >}}&emsp;Add to Zotero {{< fa square-arrow-up-right >}}</a>
-</p>
-
-```bibtex
-@article{HeissKelley:2017,
-    Author = {Andrew Heiss and Judith G. Kelley},
-    Doi = {10.1086/691218},
-    Journal = {Journal of Politics},
-    Month = {4},
-    Number = {2},
-    Pages = {732--41},
-    Title = {Between a Rock and a Hard Place: International {NGOs} and the Dual Pressures of Donors and Host Governments},
-    Volume = {79},
-    Year = {2017}}
-```

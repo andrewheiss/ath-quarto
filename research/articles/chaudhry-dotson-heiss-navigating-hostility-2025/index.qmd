@@ -21,8 +21,6 @@ categories:
   - Bayes
   - INGOs
 pub-info:
-  reference: >-
-    <a href="http://www.suparnachaudhry.com/">Suparna Chaudhry</a>, <a href="https://occasionaldivergences.com/">Marc Dotson</a>, and <strong>Andrew Heiss</strong>, “Navigating Hostility: The Effect of Nonprofit Transparency and Accountability on Donor Preferences in the Face of Shrinking Civic Space,” <em>Nonprofit and Voluntary Sector Quarterly</em> (2025), doi: <a href="https://doi.org/10.1177/08997640251348654"><code>10.1177/08997640251348654</code></a>
   links:
     - name: Preprint
       url: https://stats.andrewheiss.com/silent-skywalk/notebook/manuscript.html
@@ -42,24 +40,27 @@ pub-info:
     - name: Replication Docker container
       url: https://github.com/andrewheiss/silent-skywalk/tree/main/docker
       icon: fa-brands fa-docker
+    - name: Appendix
+      url: https://stats.andrewheiss.com/silent-skywalk/notebook/appendix.html
+      icon: fa-solid fa-file-lines
+    - name: Preregistration
+      url: https://osf.io/hsbyd
+      icon: fa-solid fa-clipboard-check
     - name: Add to Zotero
       url: https://www.zotero.org/save?type=doi&q=10.1177/08997640251348654
-      icon: ai ai-zotero
+      icon: fa-solid fa-book-bookmark
 doi: 10.1177/08997640251348654
 haiku: 
   - Donors unhappy
   - when states restrict NGOs—
   - ‘cept when transparent.
+citation:
+  title: "Navigating hostility: The effect of nonprofit transparency and accountability on donor preferences in the face of shrinking civic space"
+  type: "article-journal"
+  container-title: "Nonprofit and Voluntary Sector Quarterly"
+  page: "1-27"
+  issued: 2025
 ---
-
-
-## Important links
-
-- [Paper (preprint)](https://stats.andrewheiss.com/silent-skywalk/notebook/manuscript.html)
-- [Appendix (preprint)](https://stats.andrewheiss.com/silent-skywalk/notebook/appendix.html)
-- [Statistical analysis notebook](https://stats.andrewheiss.com/silent-skywalk/)
-- [GitHub repository](https://github.com/andrewheiss/silent-skywalk)
-- [Experiment preregistration](https://osf.io/hsbyd) (research question #1)
 
 
 ## Abstract
@@ -72,20 +73,3 @@ Governments across the world have increasingly used laws to restrict the work of
 ![Figure 1: Estimated marginal means and average marginal component effects for conjoint experiment results](fig-all-results-1.png){width="90%" fig-align="center"}
 
 ![Figure 3: Estimated marginal means and average marginal component effects for the interaction between transparency and crackdown](fig-transp-crackdown-1.png){width="90%" fig-align="center"}
-
-
-## Citation
-
-<p class="buttons" style="text-align:center;">
-<a class="btn btn-danger" target="_blank" href="https://www.zotero.org/save?type=doi&q=10.1177/08997640251348654">{{< ai zotero >}}&emsp;Add to Zotero {{< fa square-arrow-up-right >}}</a>
-</p>
-
-```bibtex
-@article{ChaudhryDotsonHeiss:2025,
-    Author = {Suparna Chaudhry and Marc Dotson and Andrew Heiss},
-    Doi = {10.1177/08997640251348654},
-    Journal = {Nonprofit and Voluntary Sector Quarterly},
-    Pages = {1--27},
-    Title = {Navigating Hostility: The Effect of Nonprofit Transparency and Accountability on Donor Preferences in the Face of Shrinking Civic Space},
-    Year = {2025}}
-```

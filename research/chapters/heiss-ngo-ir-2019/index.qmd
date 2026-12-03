@@ -13,8 +13,6 @@ categories:
   - Institutions
   - Authoritarianism
 pub-info:
-  reference: >-
-    <strong>Andrew Heiss</strong>, “NGOs and Authoritarianism,” chap. 38 in <em>Routledge Handbook of NGOs and International Relations</em>, ed. Thomas Davies (London: Routledge, 2019).
   links:
   - name: Preprint
     url: heiss-2019-ngos-authoritarianism.pdf
@@ -25,11 +23,22 @@ pub-info:
     icon: fa-brands fa-github
   - name: Add to Zotero
     url: https://www.zotero.org/save?type=isbn&q=9780367783860
-    icon: ai ai-zotero
+    icon: fa-solid fa-book-bookmark
 haiku:
   - It’s complicated.
   - Dictators love NGOs,
   - but also they don’t.
+citation:
+  title: "NGOs and authoritarianism"
+  type: "chapter"
+  container-title: "Routledge handbook of NGOs and international relations"
+  chapter-number: 38
+  editor:
+    - "Thomas Davies"
+  publisher: "Routledge"
+  publisher-place: "London"
+  isbn: "9780367783860"
+  issued: 2019
 ---
 
 ## Abstract
@@ -42,22 +51,3 @@ Authoritarian restrictions on domestic and international civil society have incr
 Figure 2: Civil society repression and regulations
 
 ![Figure 2: Civil society repression and regulations](ngos-ir-19_fig2.png)
-
-
-## Citation
-
-<p class="buttons" style="text-align:center;">
-<a class="btn btn-danger" target="_blank" href="https://www.zotero.org/save?type=isbn&q=9780367783860">{{< ai zotero >}}&emsp;Add to Zotero {{< fa square-arrow-up-right >}}</a>
-</p>
-
-```bibtex
-@incollection{Heiss:2019,
-    Address = {London},
-    Author = {Andrew Heiss},
-    Booktitle = {Routledge Handbook of {NGOs} and International Relations},
-    Editor = {Thomas Davies},
-    Publisher = {Routledge},
-    Title = {{NGOs} and Authoritarianism},
-    Chapter = {38},
-    Year = {2019}}
-```

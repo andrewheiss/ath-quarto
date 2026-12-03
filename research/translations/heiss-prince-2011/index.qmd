@@ -16,8 +16,21 @@ pub-info:
     url: 2011-heiss-prince.pdf
     icon: fa-solid fa-file-pdf
     local: true
-  reference: >-
-    Prince, Mona. 2011. "Three Suitcases for Departure (<em>Thalatha Haqaʾib lil-Safar</em> / <span class="rtl">ثلاثة حقائب للسفر</span>)." In <em>The Literary Life of Cairo: One Hundred Years in the Heart of the City</em>, edited by Samia Mehrez, translated by Andrew Heiss, 212–13. Cairo: American University in Cairo Press.
+citation:
+  title: "Three suitcases for departure"
+  type: "chapter"
+  author:
+    - name: "Mona Prince"
+  container-title: "The literary life of Cairo: One hundred years in the heart of the city"
+  editor:
+    - "Samia Mehrez"
+  translator:
+    - "Andrew Heiss"
+  publisher: "American University in Cairo Press"
+  publisher-place: "Cairo"
+  issued: 2011
+  page: "212-213"
+  original-title: "Thalatha haqaʾib lil-safar / ثلاثة حقائب للسفر"
 ---
 
 

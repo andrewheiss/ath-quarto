@@ -10,8 +10,6 @@ author:
 categories: 
   - Civil society
 pub-info:
-  reference: >-
-    <strong>Andrew Heiss</strong>, review of Taco Brandsen, Willem Trommel, and Bram Verschuere (eds.), <em>Manufacturing Civil Society: Principles, Practices, and Effects</em>, <em>Voluntas: International Journal of Voluntary and Nonprofit Organizations</em> 26, no. 2 (April 2014): 728–30, doi: <a href="https://doi.org/10.1007/s11266-014-9541-3"><code>10.1007/s11266-014-9541-3</code></a>.
   links:
   - name: Preprint
     url: 2015-heiss-voluntas-review.pdf
@@ -22,23 +20,19 @@ pub-info:
     icon: fa-solid fa-scroll
   - name: Add to Zotero
     url: https://www.zotero.org/save?type=doi&q=10.1007/s11266-014-9541-3
-    icon: ai ai-zotero
+    icon: fa-solid fa-book-bookmark
 doi: 10.1007/s11266-014-9541-3
+citation:
+  title: "Manufacturing civil society: Principles, practices, and effects"
+  type: "article-journal"
+  container-title: "Voluntas: International Journal of Voluntary and Nonprofit Organizations"
+  volume: 26
+  page: "728-730"
+  issued: 2015
+  issue: 2
+  reviewed-author:
+    - name: "Taco Brandsen"
+    - name: "Willem Trommel"
+    - name: "Bram Verschuere"
 ---
 
-## Citation
-
-<p class="buttons" style="text-align:center;">
-<a class="btn btn-danger" target="_blank" href="https://www.zotero.org/save?type=doi&q=10.1007/s11266-014-9541-3">{{< ai zotero >}}&emsp;Add to Zotero {{< fa square-arrow-up-right >}}</a>
-</p>
-
-```bibtex
-@article{Heiss:2015,
-    author = {Andrew Heiss},
-    doi = {10.1007/s11266-014-9541-3},
-    journal = {Voluntas: International Journal of Voluntary and Nonprofit Organizations},
-    pages = {728--730},
-    titleaddon = {\bibstring{reviewof} Taco Brandsen, Willem Trommel, and Bram Verschuere (eds.), \mkbibemph{Manufacturing Civil Society: Principles, Practices, and Effects}},
-    volume = {26},
-    year = {2015}}
-```

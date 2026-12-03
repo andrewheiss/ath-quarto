@@ -15,8 +15,6 @@ categories:
   - Simulation
   - Institutions
 pub-info:
-  reference: >-
-    Eva Witesman and <strong>Andrew Heiss</strong>, “Nonprofit Collaboration and the Resurrection of Market Failure: How a Resource-Sharing Environment Can Suppress Social Objectives,” <em>Voluntas: International Journal of Voluntary and Nonprofit Organizations</em> 28, no. 4 (August 2017): 1500–1528, doi: <a href="http://doi.org/10.1007/s11266-016-9684-5"><code>10.1007/s11266-016-9684-5</code></a>.
   links:
   - name: Preprint
     url: 2016-witesman-heiss-nonprofit-collaboration.pdf
@@ -30,12 +28,20 @@ pub-info:
     icon: fab fa-github
   - name: Add to Zotero
     url: https://www.zotero.org/save?type=doi&q=10.1007/s11266-016-9684-5
-    icon: ai ai-zotero
+    icon: fa-solid fa-book-bookmark
 doi: 10.1007/s11266-016-9684-5
 haiku:
   - When money is scarce;
   - when objectives are not shared—
   - don’t collaborate.
+citation:
+  title: "Nonprofit collaboration and the resurrection of market failure: How a resource-sharing environment can suppress social objectives"
+  type: "article-journal"
+  container-title: "Voluntas: International Journal of Voluntary and Nonprofit Organizations"
+  volume: 28
+  issue: 4
+  page: "1500-1528"
+  issued: "2016-08"
 ---
 
 ## Abstract
@@ -48,23 +54,3 @@ Collaboration and its promotion by funders continue to accelerate. Although rese
 Figure 1: Simulation results
 
 ![Figure 1: Simulation results](voluntas-16_fig1.png)
-
-
-## Citation
-
-<p class="buttons" style="text-align:center;">
-<a class="btn btn-danger" target="_blank" href="https://www.zotero.org/save?type=doi&q=10.1007/s11266-016-9684-5">{{< ai zotero >}}&emsp;Add to Zotero {{< fa square-arrow-up-right >}}</a>
-</p>
-
-```bibtex
-@article{WitesmanHeiss:2016,
-    Author = {Eva Witesman and Andrew Heiss},
-    Doi = {10.1007/s11266-016-9684-5},
-    Journal = {Voluntas: International Journal of Voluntary and Nonprofit Organizations},
-    Month = {8},
-    Number = {4},
-    Pages = {1500--1528},
-    Title = {Nonprofit Collaboration and the Resurrection of Market Failure: How a Resource-Sharing Environment Can Suppress Social Objectives},
-    Volume = {28},
-    Year = {2016}}
-```

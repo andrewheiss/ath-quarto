@@ -1,5 +1,5 @@
 ---
-title: "Derogations and Democratic Backsliding: Exploring the Pandemic's Effects on Civic Spaces"
+title: "Derogations and Democratic Backsliding: Exploring the Pandemic’s Effects on Civic Spaces"
 description: "Exploring how COVID-19 emergency restrictions and human rights treaty derogations affected civic space and democratic backsliding."
 date: 2021-03-26
 author:
@@ -17,8 +17,6 @@ categories:
   - NGO regulations
   - COVID-19
 pub-info:
-  reference: >-
-    <a href="http://www.suparnachaudhry.com/">Suparna Chaudhry</a> and <strong>Andrew Heiss</strong>, “Derogations and Democratic Backsliding: Exploring the Pandemic’s Effects on Civic Spaces”
   links:
     - name: PDF
       url: chaudhry-heiss-derogations.pdf
@@ -27,6 +25,9 @@ pub-info:
     - name: Code
       url: https://github.com/andrewheiss/covid-derogations
       icon: fa-brands fa-github
+    - name: Analysis notebook
+      url: https://stats.andrewheiss.com/covid-derogations/
+      icon: fa-solid fa-chart-simple
   extra: >-
     Presented at a workshop on “The Implications of COVID-19 for Civic Spaces: Assessing Data, Patterns and Trends,” Leibniz-Institut Hessische Stiftung Friedens- und Konfliktforschung (HSFK), online, March 2021
 pub-status: 
@@ -36,14 +37,12 @@ pub-status:
 #   status: Under review
 #   class: success
 #   icon: fas fa-glasses
+citation:
+  title: "Derogations and democratic backsliding: Exploring the pandemic’s effects on civic spaces"
+  type: "manuscript"
+  genre: "Working paper"
+  issued: "2021-03"
 ---
-
-## Important links
-
-- [Paper (preprint)](chaudhry-heiss-derogations.pdf)
-- [Statistical analysis notebook](https://stats.andrewheiss.com/covid-derogations/)
-- [GitHub repository](https://github.com/andrewheiss/covid-derogations)
-
 
 ## Abstract
 
@@ -55,14 +54,3 @@ In an effort to combat the COVID-19 pandemic, most governments have imposed rest
 Figure 5: Derogation decisions across pandemic violations and pandemic backsliding
 
 ![Figure 5: Derogation decisions across pandemic violations and pandemic backsliding](cssi-derogation.png)
-
-
-## BibTeX citation
-
-```bibtex
-@unpublished{ChaudhryHeiss:2021,
-    Author = {Suparna Chaudhry and Andrew Heiss},
-    Note = {Working paper},
-    Title = {Derogations and Democratic Backsliding: Exploring the Pandemic's Effects on Civic Spaces},
-    Year = {2021}}
-```

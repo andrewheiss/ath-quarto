@@ -22,8 +22,6 @@ categories:
   - Bayes
   - INGOs
 pub-info:
-  reference: >-
-    <a href="http://www.suparnachaudhry.com/">Suparna Chaudhry</a>, <a href="https://marriottschool.byu.edu/directory/details?id=50683">Marc Dotson</a>, and <strong>Andrew Heiss</strong>, “Who Cares About Crackdowns? Exploring the Role of Trust in Individual Philanthropy,” <em>Global Policy</em> 12, no. S5 (July 2021): 45–58, doi: <a href="https://doi.org/10.1111/1758-5899.12984"><code>10.1111/1758-5899.12984</code></a>
   links:
     - name: Preprint
       url: chaudhry-dotson-heiss-who-cares-crackdowns.pdf
@@ -38,9 +36,19 @@ pub-info:
     - name: Data
       url: "#data-and-code"
       icon: fa-solid fa-table
+    - name: Appendix
+      url: chaudhry-dotson-heiss-who-cares-crackdowns-appendix.pdf
+      icon: fa-solid fa-file-pdf
+      local: true
+    - name: Analysis notebook
+      url: https://stats.andrewheiss.com/who-cares-about-crackdowns/
+      icon: fa-solid fa-chart-simple
+    - name: Preregistration
+      url: https://osf.io/hsbyd
+      icon: fa-solid fa-clipboard-check
     - name: Add to Zotero
       url: https://www.zotero.org/save?type=doi&q=10.1111/1758-5899.12984
-      icon: ai ai-zotero
+      icon: fa-solid fa-book-bookmark
   extra: >-
     Presented at a workshop for a special issue of *Global Policy* entitled “Restricting NGOs: From Pushback to Accommodation,” University of Amsterdam, The Netherlands, June 2020 (held online due to COVID-19)
 doi: 10.1111/1758-5899.12984
@@ -48,18 +56,17 @@ haiku:
   - When seeing crackdown,
   - people with low social trust
   - are fairweather friends.
+citation:
+  title: "Who cares about crackdowns? Exploring the role of trust in individual philanthropy"
+  type: "article-journal"
+  container-title: "Global Policy"
+  volume: 12
+  issue: "S5"
+  page: "45-58"
+  issued: "2021-07"
 ---
 
 ![Preregistered](preregistered_large_color.png) &emsp; ![Open data](data_large_color.png) &emsp; ![Open](materials_large_color.png)
-
-## Important links
-
-- [Paper (preprint)](chaudhry-dotson-heiss-who-cares-crackdowns.pdf)
-- [Appendix (preprint)](chaudhry-dotson-heiss-who-cares-crackdowns-appendix.pdf)
-- [Statistical analysis notebook](https://stats.andrewheiss.com/who-cares-about-crackdowns/)
-- [GitHub repository](https://github.com/andrewheiss/who-cares-about-crackdown)
-- [Experiment preregistration](https://osf.io/hsbyd) (research question #2)
-
 
 ## Abstract
 
@@ -84,23 +91,3 @@ This project includes the following data files:
 - [**`data/derived_data/survey_results.yaml`**](https://github.com/andrewheiss/who-cares-about-crackdown/blob/master/data/derived_data/survey_results.yaml): [YAML metadata](https://csvy.org/) describing the syntax of the survey data.
 - [**`data/raw_data/posterior_draws/public_political_social_charity_demo.rds`**](https://osf.io/msaz8/): Gamma (Γ) coefficients from our multilevel Bayesian model. This is [hosted at OSF](https://osf.io/msaz8/) because of its size. Running `targets::tar_make(gamma_draws_file)` will download the `.rds` file from OSF and place it in `data/raw_data/posterior_draws`. The [code for running this model is part of a separate project, "Why Donors Donate"](https://github.com/andrewheiss/why-donors-donate).
 - [**`data/raw_data/Market Simulator Version 01.xlsx`**](https://github.com/andrewheiss/who-cares-about-crackdown/blob/master/data/raw_data/Market%20Simulator%20Version%2001.xlsx): An interactive Excel version of the market simulator to help demonstrate the intuition behind all the moving parts of the simulation.
-
-
-## Citation
-
-<p class="buttons" style="text-align:center;">
-<a class="btn btn-danger" target="_blank" href="https://www.zotero.org/save?type=doi&q=10.1111/1758-5899.12984">{{< ai zotero >}}&emsp;Add to Zotero {{< fa square-arrow-up-right >}}</a>
-</p>
-
-```bibtex
-@article{ChaudhryDotsonHeiss:2021,
-    Author = {Suparna Chaudhry and Marc Dotson and Andrew Heiss},
-    Doi = {10.1111/1758-5899.12984},
-    Journal = {Global Policy},
-    Month = {7},
-    Number = {S5},
-    Pages = {45--58},
-    Title = {Who Cares About Crackdowns? Exploring the Role of Trust in Individual Philanthropy},
-    Volume = {12},
-    Year = {2021}}
-```

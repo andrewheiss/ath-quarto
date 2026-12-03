@@ -1,5 +1,5 @@
 ---
-title: "The Failed Management of a Dying Regime: Hosni Mubarak, Egypt's National Democratic Party, and the January 25 Revolution"
+title: "The Failed Management of a Dying Regime: Hosni Mubarak, Egypt’s National Democratic Party, and the January 25 Revolution"
 description: "Mubarak's fall in Egypt's January 25 revolution analyzed as a failure of public management, tracing his strategy with the National Democratic Party over 30 years."
 date: 2012-04-01
 author:
@@ -11,8 +11,6 @@ categories:
   - Management
   - Egypt
 pub-info:
-  reference: >-
-    <strong>Andrew Heiss</strong>, “The Failed Management of a Dying Regime: Hosni Mubarak, Egypt’s National Democratic Party, and the January 25 Revolution,” <em>Journal of Third World Studies</em> 28, no. 1 (Spring 2012): 155–171, no doi.
   links:
   - name: Preprint
     url: 2011-heiss-failed-management-arab-spring.pdf
@@ -29,6 +27,14 @@ haiku:
   - "Management theory"
   - "meets political science:"
   - "Mubarak messed up."
+citation:
+  title: "The failed management of a dying regime: Hosni Mubarak, Egypt’s National Democratic Party, and the January 25 Revolution"
+  type: "article-journal"
+  container-title: "Journal of Third World Studies"
+  volume: 28
+  issue: 1
+  page: "155-171"
+  issued: 2012
 ---
 
 ## Abstract
@@ -43,18 +49,3 @@ In addition to a ripe political environment, horrible economic conditions, and a
 Figure 1: NDP Leadership Organizational Chart, 2010 (based on original chart by [*The Arabist*](https://arabist.net/blog/2011/1/31/the-whos-who-of-the-has-beens.html))
 
 ![Figure 1: NDP Leadership Organizational Chart, 2010](jtws-12_fig1.png)
-
-
-## Citation
-
-```bibtex
-@article{Heiss:2012,
-    Author = {Andrew Heiss},
-    Issue = {Spring},
-    Journal = {Journal of Third World Studies},
-    Number = {1},
-    Pages = {155-171},
-    Title = {The Failed Management of a Dying Regime: {Hosni Mubarak}, {Egypt's National Democratic Party}, and the {January} 25 Revolution},
-    Volume = {28},
-    Year = {2012}}
-```

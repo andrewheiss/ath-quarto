@@ -26,20 +26,24 @@ categories:
   - Mortality
   - Health equity
 pub-info:
-  reference: >-
-    Nikita Rao, Karen Nielsen, <strong>Andrew Heiss</strong>, Therese Pigott, and Daniel Whitaker, “Historical Redlining and COVID-19 Outcomes in Atlanta, Georgia: A Multilevel Approach to Place-Based Research,” <em>Race and Social Problems</em> (2025), doi: <a href="https://doi.org/10.1007/s12552-025-09447-z"><code>10.1007/s12552-025-09447-z</code></a>.
   links:
     - name: Final version
       url: https://doi.org/10.1007/s12552-025-09447-z
       icon: fa-solid fa-scroll
     - name: Add to Zotero
       url: https://www.zotero.org/save?type=doi&q=10.1007/s12552-025-09447-z
-      icon: ai ai-zotero
+      icon: fa-solid fa-book-bookmark
 doi: 10.1007/s12552-025-09447-z
 haiku:
   - Redlining in past
   - linked to worse COVID outcomes—
   - deep disparities.
+citation:
+  title: "Historical redlining and COVID-19 outcomes in Atlanta, Georgia: A multilevel approach to place-based research"
+  type: "article-journal"
+  container-title: "Race and Social Problems"
+  page: "1-23"
+  issued: 2025
 ---
 
 ## Abstract
@@ -50,20 +54,3 @@ The COVID-19 pandemic has been shown to disproportionately impact racial minorit
 ## Important figures
 
 ![Figure 3: COVID-19 Mortality in Historically Redlined vs. Non-Redlined ZCTA Over Time (Note: The red line shows the average effect of time on COVID-19 mortality per 1000 people over time across all ZCTA for redlined areas while the blue line shows the same outcome over time for non-redlined areas)](fig3.png)
-
-
-## Citation
-
-<p class="buttons" style="text-align:center;">
-<a class="btn btn-danger" target="_blank" href="https://www.zotero.org/save?type=doi&q=10.1007/s12552-025-09447-z">{{< ai zotero >}}&emsp;Add to Zotero {{< fa square-arrow-up-right >}}</a>
-</p>
-
-```bibtex
-@article{RaoNielsenHeiss:2025,
-    title = {Historical Redlining and {COVID-19} Outcomes in {Atlanta}, {Georgia}: {A} Multilevel Approach to Place-Based Research},
-    author = {Nikita Rao and Karen Nielsen and Andrew Heiss and Therese Pigott and Daniel Whitaker},
-    doi = {10.1007/s12552-025-09447-z},
-    journal = {Race and Social Problems},
-    year = {2025},
-    pages = {1–23}}
-```

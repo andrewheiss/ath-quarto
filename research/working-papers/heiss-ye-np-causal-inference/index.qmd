@@ -8,6 +8,7 @@ author:
     orcid: 0000-0002-3948-3914
     affiliation: Andrew Young School of Policy Studies, Georgia State University
   - name: Meng Ye
+    url: https://aysps.gsu.edu/phd-student/ye-meng/
     orcid: 0000-0002-6552-8338
     affiliation: Andrew Young School of Policy Studies, Georgia State University
 categories: 
@@ -15,8 +16,6 @@ categories:
   - Nonprofits
   - Methods
 pub-info:
-  reference: >-
-    <strong>Andrew Heiss</strong> and <a href="https://aysps.gsu.edu/phd-student/ye-meng/">Meng Ye</a>, “Clarifying Correlation and Causation: A Guide to Modern Quantitative Causal Inference in Nonprofit Studies”
   links:
   - name: Code
     url: https://github.com/andrewheiss/corrupt-caterpillar
@@ -28,12 +27,12 @@ pub-status:
 #   status: Under review
 #   class: success
 #   icon: fas fa-glasses
+citation:
+  title: "Clarifying correlation and causation: A guide to modern quantitative causal inference in nonprofit studies"
+  type: "manuscript"
+  genre: "Working paper"
+  issued: "2021-10"
 ---
-
-## Important links
-
-- [GitHub repository](https://github.com/andrewheiss/corrupt-caterpillar)
-
 
 ## Abstract
 

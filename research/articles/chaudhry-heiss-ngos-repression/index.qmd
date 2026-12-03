@@ -18,8 +18,6 @@ categories:
   - Bayes
   - NGO regulations
 pub-info:
-  reference: >-
-    <a href="http://www.suparnachaudhry.com/">Suparna Chaudhry</a> and <strong>Andrew Heiss</strong>, “NGO Repression as a Predictor of Worsening Human Rights Abuses,” <em>Journal of Human Rights</em> 21, no. 2 (2022): 123–140, doi: <a href="https://doi.org/10.1080/14754835.2022.2030205"><code>10.1080/14754835.2022.2030205</code></a>
   links:
   - name: Preprint
     url: chaudhry-heiss-ngos-repression.pdf
@@ -31,9 +29,12 @@ pub-info:
   - name: Code and data
     url: https://github.com/andrewheiss/cautioning-canary
     icon: fa-brands fa-github
+  - name: Analysis notebook
+    url: https://stats.andrewheiss.com/cautioning-canary/
+    icon: fa-solid fa-chart-simple
   - name: Add to Zotero
     url: https://www.zotero.org/save?type=doi&q=10.1080/14754835.2022.2030205
-    icon: ai ai-zotero
+    icon: fa-solid fa-book-bookmark
   extra: >-
     Presented at the annual meeting of the International Studies Association (ISA), online, April 2021; and at the "Human Rights on the Edge: The Future of International Human Rights Law and Practice" workshop at Arizona State University, online, April 29, 2021
 doi: 10.1080/14754835.2022.2030205
@@ -41,14 +42,15 @@ haiku:
   - Look at state actions
   - —not formal NGO laws—
   - to predict abuse.
+citation:
+  title: "NGO repression as a predictor of worsening human rights abuses"
+  type: "article-journal"
+  container-title: "Journal of Human Rights"
+  volume: 21
+  issue: 2
+  page: "123-140"
+  issued: 2022
 ---
-
-## Important links
-
-- [Paper (preprint)](chaudhry-heiss-ngos-repression.pdf)
-- [Statistical analysis notebook](https://stats.andrewheiss.com/cautioning-canary/)
-- [GitHub repository](https://github.com/andrewheiss/cautioning-canary)
-
 
 ## Abstract
 
@@ -60,22 +62,3 @@ An increasing number of countries have recently cracked down on non-governmental
 ![Figure 6: Marginal effects of changing levels of civil society repression on the probability of specific levels of political terror and predicted latent human rights values](plot-mfx-e2ab.png)
 
 ![Figure 7: The disconnect between Egypt’s de jure 2002 law and the widespread de facto repression of civil society a decade later](plot-egypt-cs.png)
-
-
-## Citation
-
-<p class="buttons" style="text-align:center;">
-<a class="btn btn-danger" target="_blank" href="https://www.zotero.org/save?type=doi&q=10.1080/14754835.2022.2030205">{{< ai zotero >}}&emsp;Add to Zotero {{< fa square-arrow-up-right >}}</a>
-</p>
-
-```bibtex
-@article{ChaudhryHeiss:2022,
-    Author = {Suparna Chaudhry and Andrew Heiss},
-    Doi = {10.1080/14754835.2022.2030205},
-    Journal = {Journal of Human Rights},
-    Number = {2},
-    Pages = {123--140},
-    Title = {NGO Repression as a Predictor of Worsening Human Rights Abuses},
-    Volume = {21},
-    Year = {2022}}
-```

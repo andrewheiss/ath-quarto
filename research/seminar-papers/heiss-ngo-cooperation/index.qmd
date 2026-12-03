@@ -11,8 +11,6 @@ categories:
   - INGOs
   - NGOs
 pub-info:
-  reference : >-
-    “Do Democracies Discourage NGO Cooperation?"<br>Replication and extension of Amanda Murdie. 2014. <a href="http://link.springer.com/article/10.1007/s11558-013-9180-2">“Scrambling for Contact: The Determinants of Inter-NGO Cooperation in Non-Western Countries."</a> <em>Review of International Organizations</em> 9, no. 3 (September): 309–31.
   links:
   - name: PDF
     url: 2014-seminar-heiss-ngo-cooperation.pdf
@@ -22,7 +20,12 @@ pub-info:
     url: https://github.com/andrewheiss/democracy-ngo-cooperation
     icon: fa-brands fa-github
   extra: >-
-    Prepared for PolSci 618, The Politics of Institutional Change, Duke University (taught by <a href="http://polisci.duke.edu/people?Gurl=&amp;Uil=1557&amp;subpage=profile">Karen Remmer</a>)
+    Replication and extension of Amanda Murdie. 2014. <a href="http://link.springer.com/article/10.1007/s11558-013-9180-2">“Scrambling for Contact: The Determinants of Inter-NGO Cooperation in Non-Western Countries."</a> <em>Review of International Organizations</em> 9, no. 3 (September): 309–31.<br>Prepared for PolSci 618, The Politics of Institutional Change, Duke University (taught by <a href="http://polisci.duke.edu/people?Gurl=&amp;Uil=1557&amp;subpage=profile">Karen Remmer</a>)
+citation:
+  title: "Do democracies discourage NGO cooperation?"
+  type: "manuscript"
+  genre: "Seminar paper"
+  issued: "2014-04"
 ---
 
 

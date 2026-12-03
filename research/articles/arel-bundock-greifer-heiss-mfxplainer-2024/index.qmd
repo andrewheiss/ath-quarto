@@ -1,5 +1,5 @@
 ---
-title: "How to Interpret Statistical Models Using {marginaleffects} in R and Python"
+title: "How to Interpret Statistical Models Using marginaleffects for R and Python"
 description: "A simple framework for interpreting statistical models through predictions, comparisons, and slopes, with the {marginaleffects} package for R and Python."
 date: 2024-10-01
 author:
@@ -21,8 +21,8 @@ categories:
   - Slope
   - Prediction
 pub-info:
-  reference: >-
-    <a href="https://arelbundock.com/">Vincent Arel-Bundock</a>, <a href="https://ngreifer.github.io/">Noah Greifer</a>, and <strong>Andrew Heiss</strong>, “How to Interpret Statistical Models Using {marginaleffects} in R and Python,” <em>Journal of Statistical Software</em> forthcoming (2024), doi: <a href="https://doi.org/10.18637/jss.v111.i09"><code>10.18637/jss.v111.i09</code></a>
+  # Keep lowercase in the generated reference (html/research/build-references.lua)
+  # title-nocase: [marginaleffects]
   links:
     - name: Preprint
       url: mfxplainer.pdf
@@ -36,19 +36,21 @@ pub-info:
       icon: fa-brands fa-github
     - name: Add to Zotero
       url: https://www.zotero.org/save?type=doi&q=10.18637/jss.v111.i09
-      icon: ai ai-zotero
+      icon: fa-solid fa-book-bookmark
 doi: 10.18637/jss.v111.i09
 haiku:
   - Raw model results?
   - Stop! Hard to understand! Use
   - "{marginaleffects}."
+citation:
+  title: "How to interpret statistical models using marginaleffects for R and Python"
+  type: "article-journal"
+  container-title: "Journal of Statistical Software"
+  volume: 111
+  issue: 9
+  page: "1-32"
+  issued: 2024
 ---
-
-## Important links
-
-- [Paper (preprint)](mfxplainer.pdf)
-- [GitHub repository](https://github.com/vincentarelbundock/mfxplainer)
-
 
 ## Abstract
 
@@ -60,22 +62,3 @@ The parameters of a statistical model can sometimes be difficult to interpret su
 ![Figure 2: Predicted probability of impartiality by levels of equality and democracy](mfxplainer-fig2.png)
 
 ![Figure 4: Tangents to the prediction function at 25 and 50](mfxplainer-fig4.png)
-
-
-## Citation
-
-<p class="buttons" style="text-align:center;">
-<a class="btn btn-danger" target="_blank" href="https://www.zotero.org/save?type=doi&q=10.18637/jss.v111.i09">{{< ai zotero >}}&emsp;Add to Zotero {{< fa square-arrow-up-right >}}</a>
-</p>
-
-```bibtex
-@article{Arel-BundockGreiferHeiss:2024,
-    title = {How to Interpret Statistical Models Using {marginaleffects} in {R} and {Python}},
-    author = {Vincent Arel-Bundock and Noah Greifer and Andrew Heiss},
-    doi = {10.18637/jss.v111.i09},
-    journal = {Journal of Statistical Software},
-    year = {2024},
-    volume = {111},
-    number = {9},
-    pages = {1–32}}
-```

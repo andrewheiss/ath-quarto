@@ -16,6 +16,19 @@ pub-info:
     url: 2011-heiss-abdel-samad.pdf
     icon: fa-solid fa-file-pdf
     local: true
-  reference: >-
-    Abdel Samad, Hamid. 2011. "Farewell, Heaven (<em>Wadaʿan Ayatuha al-Samaaʾ</em> / <span class="rtl">وداعا أيتها السماء</span>)." In <em>The Literary Life of Cairo: One Hundred Years in the Heart of the City</em>, edited by Samia Mehrez, translated by Andrew Heiss, 347–50. Cairo: American University in Cairo Press.
+citation:
+  title: "Farewell, heaven"
+  type: "chapter"
+  author:
+    - name: "Hamid Abdel Samad"
+  container-title: "The literary life of Cairo: One hundred years in the heart of the city"
+  editor:
+    - "Samia Mehrez"
+  translator:
+    - "Andrew Heiss"
+  publisher: "American University in Cairo Press"
+  publisher-place: "Cairo"
+  issued: 2011
+  page: "347-350"
+  original-title: "Wadaʿan ayatuha al-samaaʾ / وداعا أيتها السماء"
 ---

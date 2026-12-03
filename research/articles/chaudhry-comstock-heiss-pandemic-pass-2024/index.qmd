@@ -21,8 +21,6 @@ categories:
   - Emergency policies
   - COVID-19
 pub-info:
-  reference: >-
-    <a href="http://www.suparnachaudhry.com/">Suparna Chaudhry</a>, <a href="https://audreylcomstock.weebly.com/">Audrey L. Comstock</a>, and <strong>Andrew Heiss</strong>, “Pandemic Pass? Treaty Derogations and Human Rights Practices During COVID-19,” <em>International Interactions</em> (2024): 1–23, doi: <a href="https://doi.org/10.1080/03050629.2024.2413965"><code>10.1080/03050629.2024.2413965</code></a>
   links:
     - name: Preprint
       url: https://stats.andrewheiss.com/mountainous-mackerel/analysis/paper.html
@@ -42,9 +40,12 @@ pub-info:
     - name: Replication Docker container
       url: https://github.com/andrewheiss/mountainous-mackerel-docker
       icon: fa-brands fa-docker
+    - name: Appendix
+      url: https://stats.andrewheiss.com/mountainous-mackerel/analysis/appendix.html
+      icon: fa-solid fa-file-lines
     - name: Add to Zotero
       url: https://www.zotero.org/save?type=doi&q=10.1080/03050629.2024.2413965
-      icon: ai ai-zotero
+      icon: fa-solid fa-book-bookmark
   extra: >-
     Presented at the annual meeting of the Peace Science Society in Denver, Colorado, November 2022; and the annual meeting of the International Studies Association (ISA), Montréal, Canada, March 2023
 doi: 10.1080/03050629.2024.2413965
@@ -52,15 +53,13 @@ haiku:
   - COVID policies.
   - Bad news for human rights? No.
   - Used as intended.
+citation:
+  title: "Pandemic pass? Treaty derogations and human rights practices during COVID-19"
+  type: "article-journal"
+  container-title: "International Interactions"
+  page: "1-23"
+  issued: 2024
 ---
-
-## Important links
-
-- [Paper (preprint)](https://stats.andrewheiss.com/mountainous-mackerel/analysis/paper.html)
-- [Appendix (preprint)](https://stats.andrewheiss.com/mountainous-mackerel/analysis/appendix.html)
-- [Statistical analysis notebook](https://stats.andrewheiss.com/mountainous-mackerel/)
-- [GitHub repository](https://github.com/andrewheiss/mountainous-mackerel)
-
 
 ## Abstract
 
@@ -72,20 +71,3 @@ This research note asks whether states issuing pandemic-era human rights treaty 
 ![Figure 2a: Predicted effects of imposing specific emergency public health measures over first 15 months of the COVID pandemic, split by whether states formally derogated from the ICCPR](fig-preds-mfx-policies-1.png)
 
 ![Figure 3a: Predicted effects of imposing specific emergency public health measures over first 15 months of the COVID pandemic, split by whether states formally derogated from the ICCPR](fig-preds-mfx-human-rights-1.png)
-
-
-## Citation
-
-<p class="buttons" style="text-align:center;">
-<a class="btn btn-danger" target="_blank" href="https://www.zotero.org/save?type=doi&q=10.1080/03050629.2024.2413965">{{< ai zotero >}}&emsp;Add to Zotero {{< fa square-arrow-up-right >}}</a>
-</p>
-
-```bibtex
-@article{ChaudhryComstockHeiss:2024,
-    Author = {Suparna Chaudhry and Audrey L. Comstock and Andrew Heiss},
-    Doi = {10.1080/03050629.2024.2413965},
-    Journal = {International Interactions},
-    Pages = {1--23},
-    Title = {Pandemic Pass? Treaty Derogations and Human Rights Practices During COVID-19},
-    Year = {2024}}
-```
