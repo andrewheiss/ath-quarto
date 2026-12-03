@@ -46,9 +46,6 @@ pub-info:
     - name: Preregistration
       url: https://osf.io/hsbyd
       icon: fa-solid fa-clipboard-check
-    - name: Add to Zotero
-      url: https://www.zotero.org/save?type=doi&q=10.1177/08997640251348654
-      icon: fa-solid fa-book-bookmark
 doi: 10.1177/08997640251348654
 haiku: 
   - Donors unhappy
@@ -73,3 +70,7 @@ Governments across the world have increasingly used laws to restrict the work of
 ![Figure 1: Estimated marginal means and average marginal component effects for conjoint experiment results](fig-all-results-1.png){width="90%" fig-align="center"}
 
 ![Figure 3: Estimated marginal means and average marginal component effects for the interaction between transparency and crackdown](fig-transp-crackdown-1.png){width="90%" fig-align="center"}
+
+## Citation
+
+{{< bibtex >}}

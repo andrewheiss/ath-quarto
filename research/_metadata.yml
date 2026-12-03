@@ -29,12 +29,10 @@ image-alt: "Andrew Heiss's logo: the letters AH in white serif type over a red a
 # item's `citation:` front matter)
 google-scholar: true
 
-# Build a "Citation" section (Zotero button + BibTeX from `citation:`) in the
-# body, so it's in the TOC and the bibtex code block gets a copy button. I have
-# to turn off Quarto's native citation appendix thing off since it does
-# something similar, but not quite what I want (it builds the bibtex, but
-# doesn't put a copy button on it, and it uses an h3 for the heading instead of
-# h2, so it doesn't work well in the TOC) that.
-filters:
-  - ../html/research/research-sections.lua
+# This {{< bibtex >}} shortcode builds a copyable BibTeX chunk from `citation:`
+# instead of using Quarto's native citation appendix thing. The native one is
+# nice, but it is omitted from the TOC and its BibTeX output can mangle
+# sentence-case titles and names with initials
+shortcodes:
+  - ../html/research/bibtex.lua
 appendix-cite-as: false

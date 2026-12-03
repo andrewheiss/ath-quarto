@@ -59,3 +59,7 @@ Foreign donors routinely use nongovernmental organizations (NGOs) to deliver for
 Figure 5: Predicted ODA (foreign aid) across a range of differences from average number of anti-NGO laws in an average country; dark line shows average of 500 draws from posterior distribution.
 
 ![Figure 5: Predicted ODA (foreign aid) across a range of differences from average number of anti-NGO laws in an average country; dark line shows average of 500 draws from posterior distribution.](ngos-aid_fig5.png)
+
+## Citation
+
+{{< bibtex >}}

@@ -29,9 +29,6 @@ pub-info:
   - name: Data
     url: https://github.com/andrewheiss/From-the-Trenches-Anti-TIP-NGOs-and-US/tree/master/data
     icon: fa-solid fa-table
-  - name: Add to Zotero
-    url: https://www.zotero.org/save?type=doi&q=10.1080/23322705.2016.1199241
-    icon: fa-solid fa-book-bookmark
 doi: 10.1080/23322705.2016.1199241
 haiku:
   - Big sector survey—
@@ -65,3 +62,7 @@ Figure 4: Embassies or foreign governments NGOs reported as active partners in t
 Figure 7: Average importance and positivity of US anti-TIP efforts across regions
 
 ![Figure 7: Average importance and positivity of US anti-TIP efforts across regions](jht-16_fig7.png)
+
+## Citation
+
+{{< bibtex >}}

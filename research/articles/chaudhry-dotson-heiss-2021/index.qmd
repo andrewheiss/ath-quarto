@@ -46,9 +46,6 @@ pub-info:
     - name: Preregistration
       url: https://osf.io/hsbyd
       icon: fa-solid fa-clipboard-check
-    - name: Add to Zotero
-      url: https://www.zotero.org/save?type=doi&q=10.1111/1758-5899.12984
-      icon: fa-solid fa-book-bookmark
   extra: >-
     Presented at a workshop for a special issue of *Global Policy* entitled “Restricting NGOs: From Pushback to Accommodation,” University of Amsterdam, The Netherlands, June 2020 (held online due to COVID-19)
 doi: 10.1111/1758-5899.12984
@@ -91,3 +88,7 @@ This project includes the following data files:
 - [**`data/derived_data/survey_results.yaml`**](https://github.com/andrewheiss/who-cares-about-crackdown/blob/master/data/derived_data/survey_results.yaml): [YAML metadata](https://csvy.org/) describing the syntax of the survey data.
 - [**`data/raw_data/posterior_draws/public_political_social_charity_demo.rds`**](https://osf.io/msaz8/): Gamma (Γ) coefficients from our multilevel Bayesian model. This is [hosted at OSF](https://osf.io/msaz8/) because of its size. Running `targets::tar_make(gamma_draws_file)` will download the `.rds` file from OSF and place it in `data/raw_data/posterior_draws`. The [code for running this model is part of a separate project, "Why Donors Donate"](https://github.com/andrewheiss/why-donors-donate).
 - [**`data/raw_data/Market Simulator Version 01.xlsx`**](https://github.com/andrewheiss/who-cares-about-crackdown/blob/master/data/raw_data/Market%20Simulator%20Version%2001.xlsx): An interactive Excel version of the market simulator to help demonstrate the intuition behind all the moving parts of the simulation.
+
+## Citation
+
+{{< bibtex >}}

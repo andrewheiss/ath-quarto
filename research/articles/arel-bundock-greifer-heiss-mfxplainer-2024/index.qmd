@@ -32,9 +32,6 @@ pub-info:
     - name: Code
       url: https://github.com/vincentarelbundock/mfxplainer
       icon: fa-brands fa-github
-    - name: Add to Zotero
-      url: https://www.zotero.org/save?type=doi&q=10.18637/jss.v111.i09
-      icon: fa-solid fa-book-bookmark
 doi: 10.18637/jss.v111.i09
 haiku:
   - Raw model results?
@@ -60,3 +57,7 @@ The parameters of a statistical model can sometimes be difficult to interpret su
 ![Figure 2: Predicted probability of impartiality by levels of equality and democracy](mfxplainer-fig2.png)
 
 ![Figure 4: Tangents to the prediction function at 25 and 50](mfxplainer-fig4.png)
+
+## Citation
+
+{{< bibtex >}}

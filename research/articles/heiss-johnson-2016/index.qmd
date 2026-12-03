@@ -21,9 +21,6 @@ pub-info:
   - name: Final version
     url: https://doi.org/10.1093/isr/viv014
     icon: fa-solid fa-scroll
-  - name: Add to Zotero
-    url: https://www.zotero.org/save?type=doi&q=10.1093/isr/viv014
-    icon: fa-solid fa-book-bookmark
 doi: 10.1093/isr/viv014
 haiku: 
   - Study NGOs?
@@ -55,3 +52,7 @@ Figure 1 from the paper, showing a unified framework for understanding the types
 - Sarah S. Stroup, *Borders among Activists: International NGOs in the United States, Britain, and France* (Ithaca, New York: Cornell University Press, 2012), doi: [`10.7591/9780801464256`](https://doi.org/10.7591/9780801464256).
 - Jonas Tallberg, Thomas Sommerer, Theresa Squatrito, and Christer Jönsson, *The Opening Up of International Organizations: Transnational Access in Global Governance* (Cambridge: Cambridge University Press, 2013), doi: [`10.1017/cbo9781107325135`](https://doi.org/10.1017/cbo9781107325135).
 - Wendy H. Wong, *Internal Affairs: How the Structure of NGOs Transforms Human Rights* (Ithaca: Cornell University Press, 2012), doi: [`10.7591/9780801466069`](https://doi.org/10.7591/9780801466069).
+
+## Citation
+
+{{< bibtex >}}

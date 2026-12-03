@@ -22,9 +22,6 @@ pub-info:
   - name: Final version
     url: https://doi.org/10.4324/9781315301914
     icon: fa-solid fa-scroll
-  - name: Add to Zotero
-    url: https://www.zotero.org/save?type=doi&q=10.4324/9781315301914
-    icon: fa-solid fa-book-bookmark
 doi: 10.4324/9781315301914
 haiku:
   - Stuck between “ism”s,
@@ -48,3 +45,7 @@ citation:
 ## Abstract
 
 Liberal institutionalism presumes that domestic and international institutions play central roles in facilitating cooperation and peace between states. But currently, this influential approach to thinking and practice appears to be in jeopardy. The United Kingdom seeks to be the first state ever to withdraw from the European Union (EU). The United States threatens to renegotiate or leave several international arrangements that it has recently signed or long supported. Meanwhile, China hints that it would be happy to take on greater global leadership if the United States retreats from this traditional role.
+
+## Citation
+
+{{< bibtex >}}

@@ -54,3 +54,7 @@ In an effort to combat the COVID-19 pandemic, most governments have imposed rest
 Figure 5: Derogation decisions across pandemic violations and pandemic backsliding
 
 ![Figure 5: Derogation decisions across pandemic violations and pandemic backsliding](cssi-derogation.png)
+
+## Citation
+
+{{< bibtex >}}

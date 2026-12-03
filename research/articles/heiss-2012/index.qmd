@@ -49,3 +49,7 @@ In addition to a ripe political environment, horrible economic conditions, and a
 Figure 1: NDP Leadership Organizational Chart, 2010 (based on original chart by [*The Arabist*](https://arabist.net/blog/2011/1/31/the-whos-who-of-the-has-beens.html))
 
 ![Figure 1: NDP Leadership Organizational Chart, 2010](jtws-12_fig1.png)
+
+## Citation
+
+{{< bibtex >}}

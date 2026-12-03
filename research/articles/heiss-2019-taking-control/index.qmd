@@ -32,9 +32,6 @@ pub-info:
   - name: Read-only PDF
     url: https://rdcu.be/bRhne
     icon: fa-solid fa-file-pdf
-  - name: Add to Zotero
-    url: https://www.zotero.org/save?type=doi&q=10.1057/s41309-019-00061-0
-    icon: fa-solid fa-book-bookmark
   extra: >-
     Presented at the workshop on Interest Groups, International Organizations, and Global Problem-Solving Capacity, Stockholm University, Sweden, June 2018, organized by Elizabeth Bloodgood and Lisa Dellmuth
 doi: 10.1057/s41309-019-00061-0
@@ -62,3 +59,7 @@ A wave of legislative and regulatory crackdown on international nongovernmental 
 Figure 1: Relationship between institutional constraints, resource configurations, programmatic flexibility, and advocacy effects
 
 ![Figure 1: Relationship between institutional constraints, resource configurations, programmatic flexibility, and advocacy effects](iga-19_fig1.png)
+
+## Citation
+
+{{< bibtex >}}

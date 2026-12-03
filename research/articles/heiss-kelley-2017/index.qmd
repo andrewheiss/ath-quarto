@@ -26,9 +26,6 @@ pub-info:
   - name: Code
     url: https://github.com/andrewheiss/Between-rock-and-hard-place
     icon: fa-brands fa-github
-  - name: Add to Zotero
-    url: https://www.zotero.org/save?type=doi&q=10.1086/691218
-    icon: fa-solid fa-book-bookmark
 doi: 10.1086/691218
 haiku:
   - "Donors and targets:"
@@ -61,3 +58,7 @@ Figure 2: The dual environmental constraints confronting INGOs
 - Sarah Sunn Bush, *The Taming of Democracy Assistance: Why Democracy Promotion Does Not Confront Dictators* (Cambridge, UK: Cambridge University Press, 2015), doi: [`10.1017/cbo9781107706934`](https://doi.org/10.1017/cbo9781107706934).
 - Jessica C. Teets, *Civil Society under Authoritarianism: The China Model* (New York: Cambridge University Press, 2014), doi: [`10.1017/cbo9781139839396`](https://doi.org/10.1017/cbo9781139839396).
 - Amanda Murdie, *Help or Harm: The Human Security Effects of International NGOs* (Stanford: Stanford University Press, 2014), doi: [`10.2307/j.ctvqsdpq8`](https://doi.org/10.2307/j.ctvqsdpq8).
+
+## Citation
+
+{{< bibtex >}}

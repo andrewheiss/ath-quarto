@@ -30,3 +30,6 @@ citation:
   issued: "2023-02"
 ---
 
+## Citation
+
+{{< bibtex >}}

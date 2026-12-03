@@ -41,9 +41,6 @@ pub-info:
     - name: Preregistration
       url: https://osf.io/dx973/register/565fb3678c5e4a66b5582f67
       icon: fa-solid fa-clipboard-check
-    - name: Add to Zotero
-      url: https://www.zotero.org/save?type=doi&q=10.1177/0899764020971045
-      icon: fa-solid fa-book-bookmark
   extra: >-
     Presented at the annual meeting of the International Studies Association (ISA), San Francisco, California, April 2018; and the annual meeting of ISA, Toronto, Canada, March 2019
 doi: 10.1177/0899764020971045
@@ -77,3 +74,7 @@ State restrictions on non-governmental organizations (NGOs) have become increasi
 Figures 2 & 3: Difference in likelihood of donation across crackdown and no crackdown groups, conditioned by other experimental frames + difference in amount donated across crackdown and no crackdown groups, conditioned by other experimental frames
 
 ![Figures 2 & 3: Difference in likelihood of donation across crackdown and no crackdown groups, conditioned by other experimental frames + difference in amount donated across crackdown and no crackdown groups, conditioned by other experimental frames](ngos-philanthropy_figs23.png)
+
+## Citation
+
+{{< bibtex >}}

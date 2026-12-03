@@ -22,9 +22,6 @@ pub-info:
   - name: Code
     url: "https://github.com/andrewheiss/heiss-causal-inference"
     icon: fa-brands fa-github
-  - name: Add to Zotero
-    url: https://www.zotero.org/save?type=doi&q=10.1201/9781003010623-10
-    icon: fa-solid fa-book-bookmark
 haiku:
   - DAGs, inference, R!
   - Observational data?
@@ -58,3 +55,7 @@ Figure 6: More complicated DAG showing the relationship between campaign spendin
 Figure 17: Adjustment set to identify the relationship between mosquito net use and malaria risk
 
 ![Figure 17: Adjustment set to identify the relationship between mosquito net use and malaria risk](mosquito-dag-adjusted.png)
+
+## Citation
+
+{{< bibtex >}}

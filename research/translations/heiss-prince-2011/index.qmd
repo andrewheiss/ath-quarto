@@ -33,4 +33,6 @@ citation:
   original-title: "Thalatha haqaʾib lil-safar / ثلاثة حقائب للسفر"
 ---
 
+## Citation
 
+{{< bibtex >}}

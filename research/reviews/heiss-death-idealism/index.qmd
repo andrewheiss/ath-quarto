@@ -26,9 +26,6 @@ pub-info:
   - name: Code
     url: https://github.com/andrewheiss/review-death-idealism
     icon: fa-brands fa-github
-  - name: Add to Zotero
-    url: https://www.zotero.org/save?type=doi&q=10.1177/00943061211050046g
-    icon: fa-solid fa-book-bookmark
 doi: 10.1177/00943061211050046g
 citation:
   title: "What kills idealism?"
@@ -43,3 +40,6 @@ citation:
     - name: "Meghan Elizabeth Kallman"
 ---
 
+## Citation
+
+{{< bibtex >}}

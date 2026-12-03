@@ -35,3 +35,6 @@ citation:
   issued: "2013-04"
 ---
 
+## Citation
+
+{{< bibtex >}}

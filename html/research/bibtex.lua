@@ -1,10 +1,11 @@
--- Build the "Citation" section on research pages from front matter, so the
--- citation details live in one place: `citation:` (plus `title`, `author`,
--- `doi`) feeds Quarto's citation_* meta tags and the "## Citation" section here
--- (Zotero button from pub-info.links + copyable BibTeX).
+-- Shortcode that builds a BibTeX block for research pages from front matter, so
+-- the citation details live in one place: `citation:` (plus `title`, `author`,
+-- `doi`) feeds both Quarto's citation_* meta tags and the BibTeX here.
 --
 -- Quarto's own citation appendix is turned off with `appendix-cite-as: false`
--- in research/_metadata.yml since it isn't in the TOC and has no copy button.
+-- in research/_metadata.yml since Quarto keeps appendix sections out of the TOC,
+-- and its BibTeX converts titles to title case and misparses middle initials
+-- ("Judith G. Kelley" -> "G. Kelley, Judith").
 --
 -- BibTeX conventions (matching what Zotero/Better BibTeX export):
 -- - titles are whatever `citation.title` says, which should be sentence case;
@@ -147,27 +148,14 @@ local function bibtex(meta)
   return table.concat(lines, "\n")
 end
 
-local function citation_section(meta)
-  local blocks = { pandoc.Header(2, "Citation", pandoc.Attr("citation")) }
-
-  local links = meta["pub-info"] and meta["pub-info"].links or {}
-  for _, link in ipairs(links) do
-    if str(link.name) == "Add to Zotero" then
-      table.insert(blocks, pandoc.RawBlock("html",
-        '<p class="buttons" style="text-align:center;">' ..
-        '<a class="btn btn-danger" target="_blank" href="' .. str(link.url) .. '">' ..
-        '<i class="fa-solid fa-book-bookmark"></i>&emsp;Add to Zotero ' ..
-        '</a></p>'))
+-- {{< bibtex >}}: emit a copyable BibTeX code block for the page; the heading
+-- (usually `## Citation`) goes in the markdown wherever it should be
+return {
+  ["bibtex"] = function(args, kwargs, meta)
+    if not meta.citation then
+      quarto.log.warning("{{< bibtex >}} used on a page without `citation:` metadata")
+      return pandoc.Null()
     end
+    return pandoc.Blocks({ pandoc.CodeBlock(bibtex(meta), pandoc.Attr("", { "bibtex" })) })
   end
-
-  table.insert(blocks, pandoc.CodeBlock(bibtex(meta), pandoc.Attr("", { "bibtex" })))
-  return blocks
-end
-
-function Pandoc(doc)
-  if doc.meta.citation then
-    doc.blocks:extend(citation_section(doc.meta))
-  end
-  return doc
-end
+}

@@ -43,9 +43,6 @@ pub-info:
     - name: Appendix
       url: https://stats.andrewheiss.com/mountainous-mackerel/analysis/appendix.html
       icon: fa-solid fa-file-lines
-    - name: Add to Zotero
-      url: https://www.zotero.org/save?type=doi&q=10.1080/03050629.2024.2413965
-      icon: fa-solid fa-book-bookmark
   extra: >-
     Presented at the annual meeting of the Peace Science Society in Denver, Colorado, November 2022; and the annual meeting of the International Studies Association (ISA), Montréal, Canada, March 2023
 doi: 10.1080/03050629.2024.2413965
@@ -71,3 +68,7 @@ This research note asks whether states issuing pandemic-era human rights treaty 
 ![Figure 2a: Predicted effects of imposing specific emergency public health measures over first 15 months of the COVID pandemic, split by whether states formally derogated from the ICCPR](fig-preds-mfx-policies-1.png)
 
 ![Figure 3a: Predicted effects of imposing specific emergency public health measures over first 15 months of the COVID pandemic, split by whether states formally derogated from the ICCPR](fig-preds-mfx-human-rights-1.png)
+
+## Citation
+
+{{< bibtex >}}

@@ -21,9 +21,6 @@ pub-info:
   - name: Code
     url: https://github.com/andrewheiss/ngos-authoritarianism
     icon: fa-brands fa-github
-  - name: Add to Zotero
-    url: https://www.zotero.org/save?type=isbn&q=9780367783860
-    icon: fa-solid fa-book-bookmark
 haiku:
   - It’s complicated.
   - Dictators love NGOs,
@@ -51,3 +48,7 @@ Authoritarian restrictions on domestic and international civil society have incr
 Figure 2: Civil society repression and regulations
 
 ![Figure 2: Civil society repression and regulations](ngos-ir-19_fig2.png)
+
+## Citation
+
+{{< bibtex >}}

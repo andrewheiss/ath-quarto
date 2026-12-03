@@ -31,3 +31,7 @@ citation:
   genre: "Working paper"
   issued: "2014-03"
 ---
+
+## Citation
+
+{{< bibtex >}}

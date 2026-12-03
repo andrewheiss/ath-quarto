@@ -30,9 +30,6 @@ pub-info:
     - name: Final version
       url: https://doi.org/10.1007/s12552-025-09447-z
       icon: fa-solid fa-scroll
-    - name: Add to Zotero
-      url: https://www.zotero.org/save?type=doi&q=10.1007/s12552-025-09447-z
-      icon: fa-solid fa-book-bookmark
 doi: 10.1007/s12552-025-09447-z
 haiku:
   - Redlining in past
@@ -54,3 +51,7 @@ The COVID-19 pandemic has been shown to disproportionately impact racial minorit
 ## Important figures
 
 ![Figure 3: COVID-19 Mortality in Historically Redlined vs. Non-Redlined ZCTA Over Time (Note: The red line shows the average effect of time on COVID-19 mortality per 1000 people over time across all ZCTA for redlined areas while the blue line shows the same outcome over time for non-redlined areas)](fig3.png)
+
+## Citation
+
+{{< bibtex >}}

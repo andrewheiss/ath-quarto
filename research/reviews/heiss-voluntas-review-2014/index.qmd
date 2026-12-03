@@ -18,9 +18,6 @@ pub-info:
   - name: Final version
     url: https://doi.org/10.1007/s11266-014-9541-3
     icon: fa-solid fa-scroll
-  - name: Add to Zotero
-    url: https://www.zotero.org/save?type=doi&q=10.1007/s11266-014-9541-3
-    icon: fa-solid fa-book-bookmark
 doi: 10.1007/s11266-014-9541-3
 citation:
   title: "Manufacturing civil society: Principles, practices, and effects"
@@ -36,3 +33,6 @@ citation:
     - name: "Bram Verschuere"
 ---
 
+## Citation
+
+{{< bibtex >}}

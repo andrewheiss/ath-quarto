@@ -44,9 +44,6 @@ pub-info:
     - name: Appendix
       url: https://stats.andrewheiss.com/lemon-lucifer/analysis/appendix.html
       icon: fa-solid fa-file-lines
-    - name: Add to Zotero
-      url: https://www.zotero.org/save?type=doi&q=10.1080/14754835.2024.2446854
-      icon: fa-solid fa-book-bookmark
 doi: 10.1080/14754835.2024.2446854
 haiku: 
   - Pandemic human rights.
@@ -67,3 +64,7 @@ Did states misuse international legal emergency provisions during the COVID-19 p
 ## Important figures
 
 ![Figure 6: Predicted probabilities of violating human rights across states with low and high risks of democratic backsliding and derogation status](fig-hr-preds-1.png)
+
+## Citation
+
+{{< bibtex >}}

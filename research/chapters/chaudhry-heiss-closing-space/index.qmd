@@ -32,9 +32,6 @@ pub-info:
   - name: Code
     url: https://github.com/andrewheiss/Closing-space
     icon: fa-brands fa-github
-  - name: Add to Zotero
-    url: https://www.zotero.org/save?type=isbn&q=9780817321147
-    icon: fa-solid fa-book-bookmark
 haiku:
   - Governments threatened—
   - NGO regulations
@@ -58,3 +55,7 @@ citation:
 Figure 1: 2017 CIVICUS Monitor civic space ratings
 
 ![Figure 1: 2017 CIVICUS Monitor civic space ratings](output/civicus_map.png)
+
+## Citation
+
+{{< bibtex >}}
