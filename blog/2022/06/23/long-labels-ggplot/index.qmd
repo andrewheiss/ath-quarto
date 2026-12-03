@@ -298,5 +298,19 @@ p_original + p_wide + p_swap + p_manual + p_rotate + p_dodge + p_auto +
   plot_layout(design = layout)
 ```
 
-```{r, child=here::here("blog", "_footer.qmd")}
+::: {.callout-note collapse="true" title="Session info"}
+```{r}
+#| echo: false
+library(sessioninfo)
+# save the session info as an object
+pkg_sesh <- session_info(pkgs = "attached")
+# inject the quarto info
+pkg_sesh$platform$quarto <- paste(
+  quarto::quarto_version(),
+  "@",
+  quarto::quarto_path()
+  )
+# print it out
+pkg_sesh
 ```
+:::
