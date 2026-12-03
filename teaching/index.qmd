@@ -23,17 +23,6 @@ toc: true
 toc-location: right
 toc-title: Contents
 toc-expand: 3
-format:
-  html:
-    include-in-header: 
-      - text: |
-          <style>
-          .card-description {
-            font-size: 0.85em;
-            font-weight: 300;
-            color: #343a40;
-          }
-          </style>
 author-meta: "Andrew Heiss"
 image-alt: "Andrew Heiss's logo: the letters AH in white serif type over a red and orange hexagon on a dark purple background"
 ---

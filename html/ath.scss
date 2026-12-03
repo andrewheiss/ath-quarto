@@ -707,6 +707,13 @@ iframe.pdf-embed,
     }
 }
 
+// Short descriptions under the cards on the teaching page
+.card-description {
+    font-size: 0.85em;
+    font-weight: 300;
+    color: $gray-800;
+}
+
 // Research publication status badges (`pub-status:` in working papers). Same
 // shape as the listing category tags, but tinted with the status color
 .publication-content p.pub-status {
