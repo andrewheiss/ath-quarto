@@ -11,19 +11,6 @@ categories:
 format:
   html: 
     shift-heading-level-by: 1
-    include-in-header:
-      - text: |
-          <style type="text/css">
-          hr.dinkus {
-              width: 50px;
-              margin: 2em auto 2em;
-              border-top: 5px dotted #454545;
-          }
-          
-          div.column-margin+hr.dinkus {
-              margin: 1em auto 2em;
-          }
-          </style>
 doi: 10.59350/r419r-zqj73
 citation: true
 ---

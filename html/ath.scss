@@ -707,6 +707,17 @@ iframe.pdf-embed,
     }
 }
 
+// Dinkus section breaks in blog posts (<hr class="dinkus">)
+hr.dinkus {
+    width: 50px;
+    margin: 2em auto 2em;
+    border-top: 5px dotted #454545;
+}
+
+div.column-margin + hr.dinkus {
+    margin: 1em auto 2em;
+}
+
 // Short descriptions under the cards on the teaching page
 .card-description {
     font-size: 0.85em;
