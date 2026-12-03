@@ -18,7 +18,5 @@ image-alt: "Andrew Heiss's logo: the letters AH in white serif type over a red a
   </a>
 </p>
 
-<div class="embed-container">
-  <iframe src="{{< meta cv.pdf >}}" style="border: 0.5px"></iframe>
-</div>
+<iframe class="pdf-embed" src="{{< meta cv.pdf >}}" style="border: 0.5px"></iframe>
 ```

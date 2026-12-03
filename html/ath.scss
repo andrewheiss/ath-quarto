@@ -499,23 +499,6 @@ p code.sourceCode, li code.sourceCode, td code.sourceCode {
     display: none;
 }
 
-// Responsive PDF embed on the CV page
-.embed-container {
-    position: relative;
-    padding-bottom: 129%;
-    height: 0;
-    overflow: hidden;
-    max-width: 100%;
-
-    iframe,
-    object,
-    embed {
-        position: absolute;
-        top: 0;
-        left: 0;
-        width: 100%;
-        height: 100%;
-    }
 // For a long time, I could set metadata in a folder in _metadata.yml and all
 // the .qmd files would inherit the settings, and then I could override entries
 // in individual posts. But now, since PR #14996, front matter merges with
@@ -526,6 +509,11 @@ p code.sourceCode, li code.sourceCode, td code.sourceCode {
     display: none;
 }
 
+// Letter-sized embedded PDFs
+iframe.pdf-embed,
+.embed-container iframe {
+    width: 100%;
+    aspect-ratio: 8.5 / 11;
 }
 
 // Status bar for category filtering on multi-listing pages (html/listing-filter.html)
