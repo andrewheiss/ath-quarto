@@ -85,6 +85,8 @@ code-tools: false
 comments: false
 include-after-body: ../html/listing-filter.html
 body-classes: blog-post hide-desc hide-meta
+# Don't inherit the "Reuse" appendix from _metadata.yml (that's just for posts)
+license: ""
 author-meta: "Andrew Heiss"
 image-alt: "Andrew Heiss's logo: the letters AH in white serif type over a red and orange hexagon on a dark purple background"
 ---
