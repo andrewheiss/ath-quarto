@@ -21,7 +21,7 @@ citation: true
 <a href="#downloads">Jump to the downloads</a> and get your own free pattern and template files!
 :::
 
-Apparently I now only produce [cross stitch content](/blog/tags/cross-stitch/). Thanks, pandemic.
+Apparently I now only produce [cross stitch content](/blog/#category=cross%20stitch). Thanks, pandemic.
 
 In preparation for season 2 of the incredible *Ted Lasso*, I made a cross stitch version of the AFC Richmond crest, and I'm really happy with how it turned out!
 

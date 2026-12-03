@@ -54,7 +54,7 @@ You can insert alternate glyphs and ligatures too:
 
 If you use a decorative Arabic font, like Microsoft's Diwani family (found in the [arafonts.exe](http://www.tucows.com/preview/872760/Arabic-Font-Pack) font package), you can use the decorative swashes as well. You can even change the font after inserting the letters to another Arabic font and maintain the letters.
 
-In the end, you'll have real Arabic text that can be manipulated just like normal InDesign text. It's a clunky method, but it works, as seen [here](/other-projects/arabian-nights/).
+In the end, you'll have real Arabic text that can be manipulated just like normal InDesign text. It's a clunky method, but it works.
 
 This could all probably be automated with a script of sorts, but I'm no programmer.
 

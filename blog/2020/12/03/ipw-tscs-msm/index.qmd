@@ -123,7 +123,7 @@ In my world of public policy and political science, though, MSMs are far rarer, 
 
 - Matthew Blackwell and Adam N. Glynn, "How to Make Causal Inferences with Time-Series Cross-Sectional Data under Selection on Observables," [@BlackwellGlynn:2018]
 
-The basic intuition behind MSMs is similar to [simpler inverse probability weighting](blog/2020/12/01/ipw-binary-continuous/):
+The basic intuition behind MSMs is similar to [simpler inverse probability weighting](/blog/2020/12/01/ipw-binary-continuous/):
 
 - Calculate weights using confounders and the time structure
 - Calculate the average treatment effect using the weights and the time structure
